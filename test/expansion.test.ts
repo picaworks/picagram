@@ -28,8 +28,8 @@ describe("standalone first mount", () => {
 });
 
 describe("release filters", () => {
-  it("selects the current pixel worlds batch", () => {
-    expect(CURRENT_RELEASE).toBe("pixel-worlds-2026-11-15");
+  it("selects the current Fieldwork batch", () => {
+    expect(CURRENT_RELEASE).toBe("fieldwork-2026-12-09");
     expect(readRelease(CURRENT_RELEASE)).toBe(CURRENT_RELEASE);
   });
   const item: CatalogItem = { ...items[0]!, slug: "test-section", title: "Forum Rome", description: "Civic exhibition.", release: CURRENT_RELEASE, category: "sections", facets: ["static", "text"], tags: ["rome"] };

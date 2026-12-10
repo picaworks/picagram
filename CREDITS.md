@@ -26,6 +26,10 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Bubble Level (`ascii-bubble-level`)
+
+Original to Picagram.
+
 ## ASCII Cam Follower (`ascii-cam-follower`)
 
 Original to Picagram.
@@ -47,6 +51,10 @@ Original to Picagram.
 Original to Picagram.
 
 ## Circuit Board (`ascii-circuit-board`)
+
+Original to Picagram.
+
+## Clock Correction (`ascii-clock-correction`)
 
 Original to Picagram.
 
@@ -172,7 +180,15 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Page Imposition (`ascii-page-imposition`)
+
+Original to Picagram.
+
 ## ASCII Piano Roll (`ascii-piano-roll`)
+
+Original to Picagram.
+
+## Plotter Queue (`ascii-plotter-queue`)
 
 Original to Picagram.
 
@@ -185,6 +201,10 @@ Original to Picagram.
 Original to Picagram.
 
 ## Process map (`ascii-process-map`)
+
+Original to Picagram.
+
+## Proofreader's Margin (`ascii-proofreaders-margin`)
 
 Original to Picagram.
 
@@ -217,6 +237,14 @@ Original to Picagram.
 Original to Picagram.
 
 ## ASCII Screw Conveyor (`ascii-screw-conveyor`)
+
+Original to Picagram.
+
+## Seam Allowance (`ascii-seam-allowance`)
+
+Original to Picagram.
+
+## Semaphore Pair (`ascii-semaphore-pair`)
 
 Original to Picagram.
 
@@ -258,6 +286,10 @@ Original to Picagram.
 - Technique from [Simplex noise demystified](https://weber.itn.liu.se/~stegu/simplexnoise/simplexnoise.pdf) by Stefan Gustavson (Public domain).
 
 ## ASCII Tree Rings (`ascii-tree-rings`)
+
+Original to Picagram.
+
+## Vacuum Former (`ascii-vacuum-former`)
 
 Original to Picagram.
 
@@ -639,6 +671,10 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Deicing Bay (`deicing-bay`)
+
+Original to Picagram.
+
 ## Elliott Bay Ferry Pier (`elliott-bay-ferry-pier`)
 
 Original to Picagram.
@@ -652,6 +688,10 @@ Original to Picagram.
 Original to Picagram.
 
 ## Freight Siding (`freight-siding`)
+
+Original to Picagram.
+
+## Gas Works Kite Hill (`gas-works-kite-hill`)
 
 Original to Picagram.
 
@@ -671,12 +711,24 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Night Bakery (`night-bakery`)
+
+Original to Picagram.
+
 ## Orbit View (`orbit-view`)
 
 - Technique from [Map Projections: A Working Manual](https://doi.org/10.3133/pp1395) by John P. Snyder, USGS Professional Paper 1395 (Public domain).
 - Port of [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) by Tom Patterson and Nathaniel Vaughn Kelso (Public domain).
 
+## Orchard Hoist (`orchard-hoist`)
+
+Original to Picagram.
+
 ## Paper theatre (`paper-theatre`)
+
+Original to Picagram.
+
+## Parcel Switchyard (`parcel-switchyard`)
 
 Original to Picagram.
 
@@ -700,7 +752,19 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Heron Blind (`pixel-heron-blind`)
+
+Original to Picagram.
+
+## Kelp Canyon (`pixel-kelp-canyon`)
+
+Original to Picagram.
+
 ## Lily Pond (`pixel-lily-pond`)
+
+Original to Picagram.
+
+## Snowline Traverse (`pixel-snowline-traverse`)
 
 Original to Picagram.
 
@@ -1140,7 +1204,15 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Bristle Nap (`bristle-nap`)
+
+Original to Picagram.
+
 ## Brushed Alloy (`brushed-alloy`)
+
+Original to Picagram.
+
+## Capillary Ink (`capillary-ink`)
 
 Original to Picagram.
 
@@ -1202,6 +1274,10 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Frost Front (`frost-front`)
+
+Original to Picagram.
+
 ## Frosted Block (`frosted-block`)
 
 Original to Picagram.
@@ -1241,6 +1317,10 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Peel Test (`peel-test`)
+
+Original to Picagram.
+
 ## Perforated Screen (`perforated-screen`)
 
 Original to Picagram.
@@ -1255,6 +1335,10 @@ Original to Picagram.
 Original to Picagram.
 
 ## Prismatic Tiles (`prismatic-tiles`)
+
+Original to Picagram.
+
+## Pumice Section (`pumice-section`)
 
 Original to Picagram.
 
@@ -1291,6 +1375,14 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Smocked Cloth (`smocked-cloth`)
+
+Original to Picagram.
+
+## Soap Film Drain (`soap-film-drain`)
+
+Original to Picagram.
+
 ## Stippled Silk (`stippled-silk`)
 
 Original to Picagram.
@@ -1314,6 +1406,10 @@ Original to Picagram.
 ## Voronoi Drift (`voronoi-drift`)
 
 - Technique from [A cellular texture basis function](https://doi.org/10.1145/237170.237267) by Steven Worley (Paper).
+
+## Worn Enamel (`worn-enamel`)
+
+Original to Picagram.
 
 ## ASCII Frame (`ascii-frame`)
 

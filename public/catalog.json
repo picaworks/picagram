@@ -868,6 +868,134 @@
     "gzipBytes": 4805
   },
   {
+    "slug": "ascii-bubble-level",
+    "title": "Bubble Level",
+    "category": "ascii",
+    "description": "A spirit level bubble slides past fixed reference marks and settles after each simulated tilt.",
+    "tags": [
+      "instrument",
+      "level",
+      "alignment",
+      "mechanism",
+      "glyph-grid"
+    ],
+    "facets": [
+      "animated"
+    ],
+    "wave": 20,
+    "release": "fieldwork-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "palette": [
+      "fg",
+      "bg",
+      "accent",
+      "muted"
+    ],
+    "capture": 430,
+    "controls": {
+      "layout": {
+        "type": "select",
+        "options": [
+          "bench",
+          "twin",
+          "incline"
+        ],
+        "label": "Instrument layout"
+      },
+      "tilt": {
+        "type": "number",
+        "min": 0.2,
+        "max": 0.9,
+        "step": 0.05,
+        "label": "Tilt amplitude"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.5,
+        "max": 1.75,
+        "step": 0.05,
+        "label": "Response speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause demonstration"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Bench Vial",
+        "description": "One long horizontal vial sits over two feet in a wide bench level.",
+        "props": {
+          "layout": "bench",
+          "tilt": 0.65,
+          "speed": 1
+        }
+      },
+      {
+        "name": "Twin Axis",
+        "description": "A secondary vertical vial shares an instrument body with the main horizontal scale.",
+        "props": {
+          "layout": "twin",
+          "tilt": 0.7,
+          "speed": 0.9
+        }
+      },
+      {
+        "name": "Incline Scale",
+        "description": "A diagonal vial rides over a short scale inside a square instrument frame.",
+        "props": {
+          "layout": "incline",
+          "tilt": 0.7,
+          "speed": 0.8
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiBubbleLevel",
+    "defaults": {
+      "layout": "bench",
+      "tilt": 0.65,
+      "speed": 1,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "layout": "The instrument body and arrangement of its vials.",
+      "tilt": "Tilt amplitude of the demonstration from 0.2 to 0.9 of the safe travel.",
+      "speed": "Rate of the settling sequence, from 0.5 to 1.75."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "layout": "\"bench\" | \"twin\" | \"incline\"",
+      "tilt": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 4909
+  },
+  {
     "slug": "ascii-cam-follower",
     "title": "ASCII Cam Follower",
     "category": "ascii",
@@ -1726,6 +1854,133 @@
       }
     },
     "gzipBytes": 3324
+  },
+  {
+    "slug": "ascii-clock-correction",
+    "title": "Clock Correction",
+    "category": "ascii",
+    "description": "A correction scale drifts from a fixed clock reference, then catches up until both index marks align.",
+    "tags": [
+      "clock",
+      "timing",
+      "calibration",
+      "scale",
+      "glyph-grid"
+    ],
+    "facets": [
+      "animated"
+    ],
+    "wave": 20,
+    "release": "fieldwork-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "palette": [
+      "fg",
+      "bg",
+      "accent",
+      "muted"
+    ],
+    "controls": {
+      "layout": {
+        "type": "select",
+        "options": [
+          "linear",
+          "split",
+          "coarse-fine"
+        ],
+        "label": "Scale arrangement"
+      },
+      "offset": {
+        "type": "number",
+        "min": 3,
+        "max": 9,
+        "step": 1,
+        "label": "Maximum drift"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.5,
+        "max": 1.75,
+        "step": 0.05,
+        "label": "Correction speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause clocks"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Linear Sync",
+        "description": "Two full graduations show the index separation across one central guide.",
+        "props": {
+          "layout": "linear",
+          "offset": 7,
+          "speed": 1
+        }
+      },
+      {
+        "name": "Split Index",
+        "description": "Separated tick groups leave a wide opening around the index marks.",
+        "props": {
+          "layout": "split",
+          "offset": 8,
+          "speed": 0.9
+        }
+      },
+      {
+        "name": "Coarse Fine",
+        "description": "A fine correction scale tracks against broad reference divisions.",
+        "props": {
+          "layout": "coarse-fine",
+          "offset": 6,
+          "speed": 1.1
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiClockCorrection",
+    "defaults": {
+      "layout": "linear",
+      "offset": 7,
+      "speed": 1,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "layout": "Arrangement and graduation of the two clock scales.",
+      "offset": "Greatest drift in glyph columns, from 3 to 9.",
+      "speed": "Speed of the drift and correction cycle, from 0.5 to 1.75."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "layout": "\"linear\" | \"split\" | \"coarse-fine\"",
+      "offset": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 4402
   },
   {
     "slug": "ascii-comparison-grid",
@@ -6195,6 +6450,123 @@
     "gzipBytes": 3110
   },
   {
+    "slug": "ascii-page-imposition",
+    "title": "Page Imposition",
+    "category": "ascii",
+    "description": "A printed sheet folds around fixed creases to show how numbered panels become a booklet or accordion.",
+    "tags": [
+      "print",
+      "booklet",
+      "folio",
+      "fold",
+      "diagram"
+    ],
+    "facets": [
+      "animated"
+    ],
+    "wave": 20,
+    "release": "fieldwork-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "palette": [
+      "fg",
+      "bg",
+      "accent",
+      "muted"
+    ],
+    "controls": {
+      "layout": {
+        "type": "select",
+        "options": [
+          "four-page",
+          "eight-page",
+          "accordion"
+        ],
+        "label": "Sheet arrangement"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.5,
+        "max": 1.75,
+        "step": 0.05,
+        "label": "Fold speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause folds"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Four Page Folio",
+        "description": "A single upright crease closes an open spread into a small booklet.",
+        "props": {
+          "layout": "four-page",
+          "speed": 1,
+          "seed": 1
+        }
+      },
+      {
+        "name": "Eight Page Signature",
+        "description": "Four panels fold along a crosswise crease first and an upright crease second.",
+        "props": {
+          "layout": "eight-page",
+          "speed": 0.95,
+          "seed": 5
+        }
+      },
+      {
+        "name": "Three Panel Accordion",
+        "description": "Two outer leaves close on opposite sides of the fixed center panel.",
+        "props": {
+          "layout": "accordion",
+          "speed": 0.9,
+          "seed": 7
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiPageImposition",
+    "defaults": {
+      "layout": "four-page",
+      "speed": 1,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "layout": "Printed sheet arrangement and fold sequence.",
+      "speed": "Fold and return speed, from 0.5 to 1.75."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "layout": "\"four-page\" | \"eight-page\" | \"accordion\"",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 4904
+  },
+  {
     "slug": "ascii-piano-roll",
     "title": "ASCII Piano Roll",
     "category": "ascii",
@@ -6414,6 +6786,134 @@
       }
     },
     "gzipBytes": 3624
+  },
+  {
+    "slug": "ascii-plotter-queue",
+    "title": "Plotter Queue",
+    "category": "ascii",
+    "description": "A mechanical carriage draws paths in stroke order, lifts the pen between lines, and feeds the finished sheet through its rollers.",
+    "tags": [
+      "plotter",
+      "print",
+      "drawing",
+      "braille",
+      "diagram"
+    ],
+    "facets": [
+      "animated"
+    ],
+    "wave": 20,
+    "release": "fieldwork-2026-12-09",
+    "animated": true,
+    "capture": 5300,
+    "decorative": true,
+    "palette": [
+      "fg",
+      "bg",
+      "accent",
+      "muted"
+    ],
+    "controls": {
+      "drawing": {
+        "type": "select",
+        "options": [
+          "contours",
+          "plan",
+          "lettering"
+        ],
+        "label": "Drawing"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.5,
+        "max": 2,
+        "step": 0.05,
+        "label": "Cycle speed"
+      },
+      "progress": {
+        "type": "number",
+        "min": -1,
+        "max": 100,
+        "step": 1,
+        "label": "Completion percent or -1 for live motion"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause plotter"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Contour Survey",
+        "description": "Three nested contours bend around a narrow saddle.",
+        "props": {
+          "drawing": "contours",
+          "speed": 1,
+          "seed": 1
+        }
+      },
+      {
+        "name": "Floor Plan",
+        "description": "A perimeter and interior partitions leave deliberate openings at doorways.",
+        "props": {
+          "drawing": "plan",
+          "speed": 0.85,
+          "seed": 4
+        }
+      },
+      {
+        "name": "Lettering Specimen",
+        "description": "Four single stroke letterforms emerge in order across the sheet.",
+        "props": {
+          "drawing": "lettering",
+          "speed": 0.95,
+          "seed": 3
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiPlotterQueue",
+    "defaults": {
+      "drawing": "contours",
+      "speed": 1,
+      "progress": -1,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "drawing": "Drawing sent to the plotter.",
+      "speed": "Drawing and paper feed speed, from 0.5 to 2.",
+      "progress": "Drawing completion from 0 to 100, or -1 to run the plotter continuously."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "drawing": "\"contours\" | \"plan\" | \"lettering\"",
+      "speed": "number",
+      "progress": "number"
+    },
+    "events": {},
+    "gzipBytes": 5204
   },
   {
     "slug": "ascii-pointer-ripple",
@@ -6859,6 +7359,133 @@
       }
     },
     "gzipBytes": 4860
+  },
+  {
+    "slug": "ascii-proofreaders-margin",
+    "title": "Proofreader's Margin",
+    "category": "ascii",
+    "description": "Carets lead to proofreading corrections in the margins of a fixed printed specimen.",
+    "tags": [
+      "editorial",
+      "proofreading",
+      "specimen",
+      "typography",
+      "glyph-grid"
+    ],
+    "facets": [
+      "animated"
+    ],
+    "wave": 20,
+    "release": "fieldwork-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "palette": [
+      "fg",
+      "bg",
+      "accent",
+      "muted"
+    ],
+    "controls": {
+      "layout": {
+        "type": "select",
+        "options": [
+          "outer",
+          "facing",
+          "footnote"
+        ],
+        "label": "Annotation layout"
+      },
+      "marks": {
+        "type": "number",
+        "min": 2,
+        "max": 4,
+        "step": 1,
+        "label": "Number of corrections"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.5,
+        "max": 1.75,
+        "step": 0.05,
+        "label": "Correction speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause corrections"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Outer Margin",
+        "description": "One column leaves its right margin open for corrections.",
+        "props": {
+          "layout": "outer",
+          "marks": 4,
+          "speed": 1
+        }
+      },
+      {
+        "name": "Facing Margins",
+        "description": "Two facing pages send corrections away from a shared gutter.",
+        "props": {
+          "layout": "facing",
+          "marks": 4,
+          "speed": 0.9
+        }
+      },
+      {
+        "name": "Footnote Strip",
+        "description": "Long leaders connect carets to a strip of notes below the specimen.",
+        "props": {
+          "layout": "footnote",
+          "marks": 3,
+          "speed": 1.1
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiProofreadersMargin",
+    "defaults": {
+      "layout": "outer",
+      "marks": 4,
+      "speed": 1,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "layout": "Placement of the specimen and its corrections.",
+      "marks": "Number of corrections the cycle reveals, from 2 to 4.",
+      "speed": "Correction sequence speed, from 0.5 to 1.75."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "layout": "\"outer\" | \"facing\" | \"footnote\"",
+      "marks": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 4786
   },
   {
     "slug": "ascii-radial-dial",
@@ -8033,6 +8660,260 @@
     },
     "events": {},
     "gzipBytes": 4403
+  },
+  {
+    "slug": "ascii-seam-allowance",
+    "title": "Seam Allowance",
+    "category": "ascii",
+    "description": "A stitching point follows a dashed inset seam inside a notched paper sewing pattern.",
+    "tags": [
+      "sewing",
+      "textile",
+      "pattern",
+      "braille",
+      "diagram"
+    ],
+    "facets": [
+      "animated"
+    ],
+    "wave": 20,
+    "release": "fieldwork-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "palette": [
+      "fg",
+      "bg",
+      "accent",
+      "muted"
+    ],
+    "controls": {
+      "pattern": {
+        "type": "select",
+        "options": [
+          "pocket",
+          "collar",
+          "sleeve"
+        ],
+        "label": "Paper pattern"
+      },
+      "allowance": {
+        "type": "number",
+        "min": 1,
+        "max": 3,
+        "step": 0.25,
+        "label": "Seam allowance"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.5,
+        "max": 1.75,
+        "step": 0.05,
+        "label": "Stitch speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause stitch"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Pocket",
+        "description": "A tapered pocket has a wide opening and matching side notches.",
+        "props": {
+          "pattern": "pocket",
+          "allowance": 2,
+          "speed": 1
+        }
+      },
+      {
+        "name": "Collar",
+        "description": "A low curved collar places its grain line across a shallow central band.",
+        "props": {
+          "pattern": "collar",
+          "allowance": 1.5,
+          "speed": 0.8
+        }
+      },
+      {
+        "name": "Sleeve Panel",
+        "description": "A high curved cap distinguishes one front notch from two back notches.",
+        "props": {
+          "pattern": "sleeve",
+          "allowance": 2.5,
+          "speed": 1.1
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiSeamAllowance",
+    "defaults": {
+      "pattern": "pocket",
+      "allowance": 2,
+      "speed": 1,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "pattern": "Cut shape of the paper pattern.",
+      "allowance": "Distance between the cut edge and stitch line, from 1 to 3.",
+      "speed": "Stitch travel speed, from 0.5 to 1.75."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "pattern": "\"pocket\" | \"collar\" | \"sleeve\"",
+      "allowance": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 5247
+  },
+  {
+    "slug": "ascii-semaphore-pair",
+    "title": "Semaphore Pair",
+    "category": "ascii",
+    "description": "Two signal blades take turns moving around fixed bearings on a gantry, shore mast, or pair of posts.",
+    "tags": [
+      "signal",
+      "semaphore",
+      "mechanism",
+      "rail",
+      "glyph-grid"
+    ],
+    "facets": [
+      "animated"
+    ],
+    "wave": 20,
+    "release": "fieldwork-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "palette": [
+      "fg",
+      "bg",
+      "accent",
+      "muted"
+    ],
+    "controls": {
+      "layout": {
+        "type": "select",
+        "options": [
+          "gantry",
+          "mast",
+          "posts"
+        ],
+        "label": "Support structure"
+      },
+      "reach": {
+        "type": "number",
+        "min": 8,
+        "max": 12,
+        "step": 1,
+        "label": "Blade length"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.5,
+        "max": 1.75,
+        "step": 0.05,
+        "label": "Signal speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause signals"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Rail Gantry",
+        "description": "A pair of fixed bearings rises over one wide trussed gantry.",
+        "props": {
+          "layout": "gantry",
+          "reach": 11,
+          "speed": 1
+        }
+      },
+      {
+        "name": "Shore Mast",
+        "description": "Staggered signal blades share a tall mast and low plinth.",
+        "props": {
+          "layout": "mast",
+          "reach": 12,
+          "speed": 0.8
+        }
+      },
+      {
+        "name": "Twin Posts",
+        "description": "Two independent posts leave a clear space under the signals.",
+        "props": {
+          "layout": "posts",
+          "reach": 10,
+          "speed": 1.15
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiSemaphorePair",
+    "defaults": {
+      "layout": "gantry",
+      "reach": 11,
+      "speed": 1,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "layout": "Structure supporting the two signal pivots.",
+      "reach": "Length of each blade in glyph columns, from 8 to 12.",
+      "speed": "Speed of the signaling sequence, from 0.5 to 1.75."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "layout": "\"gantry\" | \"mast\" | \"posts\"",
+      "reach": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 4707
   },
   {
     "slug": "ascii-shuttle-loom",
@@ -9354,6 +10235,133 @@
     },
     "events": {},
     "gzipBytes": 4323
+  },
+  {
+    "slug": "ascii-vacuum-former",
+    "title": "Vacuum Former",
+    "category": "ascii",
+    "description": "A marked sheet lowers between guide rails and bends over the shoulders of a fixed forming die.",
+    "tags": [
+      "forming",
+      "mold",
+      "tooling",
+      "mechanism",
+      "glyph-grid"
+    ],
+    "facets": [
+      "animated"
+    ],
+    "wave": 20,
+    "release": "fieldwork-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "palette": [
+      "fg",
+      "bg",
+      "accent",
+      "muted"
+    ],
+    "controls": {
+      "die": {
+        "type": "select",
+        "options": [
+          "low",
+          "ribs",
+          "dome"
+        ],
+        "label": "Die profile"
+      },
+      "stroke": {
+        "type": "number",
+        "min": 0.75,
+        "max": 1,
+        "step": 0.05,
+        "label": "Press stroke"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.5,
+        "max": 1.75,
+        "step": 0.05,
+        "label": "Cycle speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause former"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Low Former",
+        "description": "A broad flat mold top gives the clamped sheet two clean shoulders.",
+        "props": {
+          "die": "low",
+          "stroke": 1,
+          "speed": 1
+        }
+      },
+      {
+        "name": "Twin Ribs",
+        "description": "Two offset ribs shape separate crests in one continuous sheet.",
+        "props": {
+          "die": "ribs",
+          "stroke": 1,
+          "speed": 0.85
+        }
+      },
+      {
+        "name": "High Dome",
+        "description": "The film stretches over a tall dome with a shorter press stroke.",
+        "props": {
+          "die": "dome",
+          "stroke": 0.9,
+          "speed": 1
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiVacuumFormer",
+    "defaults": {
+      "die": "low",
+      "stroke": 1,
+      "speed": 1,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "die": "Shape of the die bolted to the base.",
+      "stroke": "Depth of the press stroke, from 0.75 to 1 of its available travel.",
+      "speed": "Press and release rate, from 0.5 to 1.75."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "die": "\"low\" | \"ribs\" | \"dome\"",
+      "stroke": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 4650
   },
   {
     "slug": "ascii-video",
@@ -22481,6 +23489,133 @@
     "gzipBytes": 6372
   },
   {
+    "slug": "deicing-bay",
+    "title": "Deicing Bay",
+    "category": "immersive",
+    "description": "A truck's articulated boom sweeps a narrow spray across the wing of a parked plane.",
+    "tags": [
+      "pixel",
+      "isometric",
+      "airport",
+      "airplane",
+      "deicing"
+    ],
+    "facets": [
+      "animated",
+      "canvas"
+    ],
+    "wave": 20,
+    "release": "fieldwork-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "controls": {
+      "apron": {
+        "type": "select",
+        "options": [
+          "nose",
+          "side",
+          "split"
+        ],
+        "label": "Apron layout"
+      },
+      "sweep": {
+        "type": "number",
+        "min": 0.35,
+        "max": 0.85,
+        "step": 0.05,
+        "label": "Sweep extent"
+      },
+      "cycleSeconds": {
+        "type": "number",
+        "min": 6,
+        "max": 18,
+        "step": 1,
+        "label": "Sweep seconds"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Sweep phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Nose In",
+        "description": "The stationary plane sits in a straight marked service bay with a close truck position.",
+        "props": {
+          "apron": "nose",
+          "sweep": 0.7,
+          "cycleSeconds": 9
+        }
+      },
+      {
+        "name": "Side Stand",
+        "description": "A diagonal aircraft and near truck sit beside a rear equipment block.",
+        "props": {
+          "apron": "side",
+          "sweep": 0.6,
+          "cycleSeconds": 11
+        }
+      },
+      {
+        "name": "Split Pad",
+        "description": "A separate truck pad borders the angled aircraft stand and leaves a painted gap.",
+        "props": {
+          "apron": "split",
+          "sweep": 0.8,
+          "cycleSeconds": 10
+        }
+      }
+    ],
+    "exportName": "DeicingBay",
+    "defaults": {
+      "apron": "side",
+      "sweep": 0.6,
+      "cycleSeconds": 11,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "apron": "Axial bay, diagonal side stand or divided service apron.",
+      "sweep": "Portion of the near wing that the deicing boom covers.",
+      "cycleSeconds": "Seconds for the boom to sweep out and back."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "apron": "\"nose\" | \"side\" | \"split\"",
+      "sweep": "number",
+      "cycleSeconds": "number"
+    },
+    "events": {},
+    "gzipBytes": 7364
+  },
+  {
     "slug": "elliott-bay-ferry-pier",
     "title": "Elliott Bay Ferry Pier",
     "category": "immersive",
@@ -23487,6 +24622,133 @@
     "gzipBytes": 6811
   },
   {
+    "slug": "gas-works-kite-hill",
+    "title": "Gas Works Kite Hill",
+    "category": "immersive",
+    "description": "A diamond kite leans into the wind over a cutaway Seattle park with preserved gasworks and a low lake shore.",
+    "tags": [
+      "pixel",
+      "isometric",
+      "seattle",
+      "kite",
+      "park"
+    ],
+    "facets": [
+      "animated",
+      "canvas"
+    ],
+    "wave": 20,
+    "release": "fieldwork-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "controls": {
+      "layout": {
+        "type": "select",
+        "options": [
+          "hill",
+          "shore",
+          "court"
+        ],
+        "label": "Park layout"
+      },
+      "kiteSize": {
+        "type": "number",
+        "min": 5,
+        "max": 8,
+        "step": 0.5,
+        "label": "Kite size"
+      },
+      "gust": {
+        "type": "number",
+        "min": 0.15,
+        "max": 1,
+        "step": 0.05,
+        "label": "Gust strength"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Hill Crest",
+        "description": "A raised lawn gives the flyer a clear stance above the lake and retired equipment.",
+        "props": {
+          "layout": "hill",
+          "kiteSize": 7,
+          "gust": 0.65
+        }
+      },
+      {
+        "name": "Shore Slope",
+        "description": "A low wide slope follows a broader lake frontage below the kite.",
+        "props": {
+          "layout": "shore",
+          "kiteSize": 8,
+          "gust": 0.8
+        }
+      },
+      {
+        "name": "Works Court",
+        "description": "A stepped civic court puts the flyer close to the preserved plant.",
+        "props": {
+          "layout": "court",
+          "kiteSize": 6,
+          "gust": 0.45
+        }
+      }
+    ],
+    "exportName": "GasWorksKiteHill",
+    "defaults": {
+      "layout": "hill",
+      "kiteSize": 7,
+      "gust": 0.65,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "layout": "Hilltop, sloping shore or brick court layout.",
+      "kiteSize": "Half span of the kite in scene units.",
+      "gust": "Strength of the wind across the kite and tail."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "layout": "\"hill\" | \"shore\" | \"court\"",
+      "kiteSize": "number",
+      "gust": "number"
+    },
+    "events": {},
+    "gzipBytes": 7008
+  },
+  {
     "slug": "geodesic-shell",
     "title": "Geodesic Shell",
     "category": "immersive",
@@ -24164,6 +25426,134 @@
     "gzipBytes": 7102
   },
   {
+    "slug": "night-bakery",
+    "title": "Night Bakery",
+    "category": "immersive",
+    "description": "An oven door opens onto a lit chamber and loaves roll out along a rail onto a low workbench.",
+    "tags": [
+      "pixel",
+      "isometric",
+      "bakery",
+      "bread",
+      "oven"
+    ],
+    "facets": [
+      "animated",
+      "canvas"
+    ],
+    "wave": 20,
+    "release": "fieldwork-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "capture": 2200,
+    "controls": {
+      "bakery": {
+        "type": "select",
+        "options": [
+          "corner",
+          "deep",
+          "double"
+        ],
+        "label": "Bakery layout"
+      },
+      "reach": {
+        "type": "number",
+        "min": 0.65,
+        "max": 1,
+        "step": 0.05,
+        "label": "Tray travel"
+      },
+      "cycleSeconds": {
+        "type": "number",
+        "min": 7,
+        "max": 15,
+        "step": 1,
+        "label": "Delivery seconds"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Delivery phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Corner Shop",
+        "description": "An open shop corner leaves the oven and delivery bench in clear view.",
+        "props": {
+          "bakery": "corner",
+          "reach": 0.85,
+          "cycleSeconds": 9
+        }
+      },
+      {
+        "name": "Deep Oven",
+        "description": "A taller chimney and deep oven chamber rise behind a separate preparation bench.",
+        "props": {
+          "bakery": "deep",
+          "reach": 0.95,
+          "cycleSeconds": 12
+        }
+      },
+      {
+        "name": "Double Bench",
+        "description": "A turned oven feeds a side landing with a second parallel workbench.",
+        "props": {
+          "bakery": "double",
+          "reach": 0.9,
+          "cycleSeconds": 10
+        }
+      }
+    ],
+    "exportName": "NightBakery",
+    "defaults": {
+      "bakery": "corner",
+      "reach": 0.85,
+      "cycleSeconds": 9,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "bakery": "Corner shop, vaulted oven room or a pair of workbenches.",
+      "reach": "How far the bread tray travels from the oven.",
+      "cycleSeconds": "Seconds for one opening, delivery and return."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "bakery": "\"corner\" | \"deep\" | \"double\"",
+      "reach": "number",
+      "cycleSeconds": "number"
+    },
+    "events": {},
+    "gzipBytes": 7251
+  },
+  {
     "slug": "orbit-view",
     "title": "Orbit View",
     "category": "immersive",
@@ -24339,6 +25729,133 @@
     },
     "events": {},
     "gzipBytes": 7505
+  },
+  {
+    "slug": "orchard-hoist",
+    "title": "Orchard Hoist",
+    "category": "immersive",
+    "description": "A turning pulley lifts one fruit crate from an orchard path to a raised loading deck.",
+    "tags": [
+      "pixel",
+      "isometric",
+      "orchard",
+      "fruit",
+      "pulley"
+    ],
+    "facets": [
+      "animated",
+      "canvas"
+    ],
+    "wave": 20,
+    "release": "fieldwork-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "controls": {
+      "orchard": {
+        "type": "select",
+        "options": [
+          "wall",
+          "loft",
+          "split"
+        ],
+        "label": "Orchard layout"
+      },
+      "rise": {
+        "type": "number",
+        "min": 4.4,
+        "max": 7.2,
+        "step": 0.2,
+        "label": "Lift height"
+      },
+      "cycleSeconds": {
+        "type": "number",
+        "min": 7,
+        "max": 16,
+        "step": 1,
+        "label": "Round trip seconds"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Trip phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Field Wall",
+        "description": "An open orchard path meets a broad layered retaining wall and loading ledge.",
+        "props": {
+          "orchard": "wall",
+          "rise": 5.8,
+          "cycleSeconds": 10
+        }
+      },
+      {
+        "name": "Packing Loft",
+        "description": "The upper deck is open underneath and has a covered packing counter.",
+        "props": {
+          "orchard": "loft",
+          "rise": 6.6,
+          "cycleSeconds": 12
+        }
+      },
+      {
+        "name": "Split Terrace",
+        "description": "An intermediate orchard shelf and a stair lead to the upper loading deck.",
+        "props": {
+          "orchard": "split",
+          "rise": 5.2,
+          "cycleSeconds": 9
+        }
+      }
+    ],
+    "exportName": "OrchardHoist",
+    "defaults": {
+      "orchard": "wall",
+      "rise": 5.8,
+      "cycleSeconds": 10,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "orchard": "Retaining wall, supported packing loft or stepped orchard.",
+      "rise": "Height of the upper loading deck above the orchard path.",
+      "cycleSeconds": "Seconds for one rise and return."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "orchard": "\"wall\" | \"loft\" | \"split\"",
+      "rise": "number",
+      "cycleSeconds": "number"
+    },
+    "events": {},
+    "gzipBytes": 7569
   },
   {
     "slug": "paper-theatre",
@@ -24637,6 +26154,134 @@
     },
     "events": {},
     "gzipBytes": 7567
+  },
+  {
+    "slug": "parcel-switchyard",
+    "title": "Parcel Switchyard",
+    "category": "immersive",
+    "description": "A hinged guide routes one parcel at a time from a roller bed into two covered receivers.",
+    "tags": [
+      "pixel",
+      "isometric",
+      "conveyor",
+      "parcel",
+      "factory"
+    ],
+    "facets": [
+      "animated",
+      "canvas"
+    ],
+    "wave": 20,
+    "release": "fieldwork-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "capture": 2050,
+    "controls": {
+      "conveyor": {
+        "type": "select",
+        "options": [
+          "fork",
+          "dogleg",
+          "parallel"
+        ],
+        "label": "Conveyor layout"
+      },
+      "parcelSize": {
+        "type": "number",
+        "min": 4.3,
+        "max": 5.8,
+        "step": 0.1,
+        "label": "Parcel size"
+      },
+      "cycleSeconds": {
+        "type": "number",
+        "min": 6,
+        "max": 14,
+        "step": 1,
+        "label": "Seconds per parcel"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "First receiver seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Y Split",
+        "description": "Two balanced branches end at separated receivers.",
+        "props": {
+          "conveyor": "fork",
+          "parcelSize": 5.3,
+          "cycleSeconds": 8
+        }
+      },
+      {
+        "name": "Dogleg",
+        "description": "The near branch bends later and leaves a working bench in the far corner.",
+        "props": {
+          "conveyor": "dogleg",
+          "parcelSize": 5.5,
+          "cycleSeconds": 10
+        }
+      },
+      {
+        "name": "Parallel Bins",
+        "description": "Short bends feed twin lanes beneath a common receiver enclosure.",
+        "props": {
+          "conveyor": "parallel",
+          "parcelSize": 5,
+          "cycleSeconds": 7
+        }
+      }
+    ],
+    "exportName": "ParcelSwitchyard",
+    "defaults": {
+      "conveyor": "fork",
+      "parcelSize": 5.3,
+      "cycleSeconds": 8,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "conveyor": "Symmetric fork, staggered dogleg, or close twin receivers.",
+      "parcelSize": "Length of the parcel in scene units.",
+      "cycleSeconds": "Seconds between parcels reaching the switch."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "conveyor": "\"fork\" | \"dogleg\" | \"parallel\"",
+      "parcelSize": "number",
+      "cycleSeconds": "number"
+    },
+    "events": {},
+    "gzipBytes": 7013
   },
   {
     "slug": "perspective-maze",
@@ -25315,6 +26960,260 @@
     "gzipBytes": 6301
   },
   {
+    "slug": "pixel-heron-blind",
+    "title": "Heron Blind",
+    "category": "immersive",
+    "description": "A heron steps through a shallow cutaway wetland and plants its toes in a small ripple.",
+    "tags": [
+      "pixel",
+      "isometric",
+      "wetland",
+      "heron",
+      "bird"
+    ],
+    "facets": [
+      "animated",
+      "canvas"
+    ],
+    "wave": 20,
+    "release": "fieldwork-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "controls": {
+      "bank": {
+        "type": "select",
+        "options": [
+          "reeds",
+          "gravel",
+          "boardwalk"
+        ],
+        "label": "Wetland layout"
+      },
+      "stride": {
+        "type": "number",
+        "min": 1.25,
+        "max": 2.75,
+        "step": 0.25,
+        "label": "Stride length"
+      },
+      "cycleSeconds": {
+        "type": "number",
+        "min": 6,
+        "max": 12,
+        "step": 1,
+        "label": "Cycle seconds"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Step phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Reed Opening",
+        "description": "Two reed banks leave an opening onto the heron's shallow route.",
+        "props": {
+          "bank": "reeds",
+          "stride": 2.25,
+          "cycleSeconds": 8
+        }
+      },
+      {
+        "name": "Gravel Shoal",
+        "description": "Low exposed stones take the place of the near reed stand.",
+        "props": {
+          "bank": "gravel",
+          "stride": 2.75,
+          "cycleSeconds": 9
+        }
+      },
+      {
+        "name": "Boardwalk Blind",
+        "description": "A low plank walk runs along the near bank beside the open feeding water.",
+        "props": {
+          "bank": "boardwalk",
+          "stride": 1.75,
+          "cycleSeconds": 7
+        }
+      }
+    ],
+    "exportName": "PixelHeronBlind",
+    "defaults": {
+      "bank": "reeds",
+      "stride": 2.25,
+      "cycleSeconds": 8,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "bank": "Reeds, a gravel bar or a low boardwalk at the water's edge.",
+      "stride": "Length of the heron's step in scene units.",
+      "cycleSeconds": "Seconds for one complete walk and return."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "bank": "\"reeds\" | \"gravel\" | \"boardwalk\"",
+      "stride": "number",
+      "cycleSeconds": "number"
+    },
+    "events": {},
+    "gzipBytes": 7365
+  },
+  {
+    "slug": "pixel-kelp-canyon",
+    "title": "Kelp Canyon",
+    "category": "immersive",
+    "description": "A passing current bends broad kelp blades above fixed roots on cutaway stone shelves.",
+    "tags": [
+      "pixel",
+      "isometric",
+      "kelp",
+      "reef",
+      "underwater"
+    ],
+    "facets": [
+      "animated",
+      "canvas"
+    ],
+    "wave": 20,
+    "release": "fieldwork-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "controls": {
+      "layout": {
+        "type": "select",
+        "options": [
+          "shelf",
+          "split",
+          "arch"
+        ],
+        "label": "Canyon layout"
+      },
+      "bladeSpan": {
+        "type": "number",
+        "min": 0.65,
+        "max": 1.15,
+        "step": 0.05,
+        "label": "Blade span"
+      },
+      "current": {
+        "type": "number",
+        "min": 0.15,
+        "max": 0.95,
+        "step": 0.05,
+        "label": "Current strength"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Shelf Curtain",
+        "description": "Four blades form a curtain on one high bench with a smaller holdfast across the trench.",
+        "props": {
+          "layout": "shelf",
+          "bladeSpan": 0.9,
+          "current": 0.55
+        }
+      },
+      {
+        "name": "Split Canyon",
+        "description": "Two high ledges plant opposing groups of blades around an open central channel.",
+        "props": {
+          "layout": "split",
+          "bladeSpan": 0.8,
+          "current": 0.7
+        }
+      },
+      {
+        "name": "Arch Opening",
+        "description": "Kelp frames an exposed canyon with a stone arch bridging its far edge.",
+        "props": {
+          "layout": "arch",
+          "bladeSpan": 0.85,
+          "current": 0.45
+        }
+      }
+    ],
+    "exportName": "PixelKelpCanyon",
+    "defaults": {
+      "layout": "shelf",
+      "bladeSpan": 0.9,
+      "current": 0.55,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "layout": "Rock shelves, opposite ledges or an open stone arch.",
+      "bladeSpan": "Width of the flowing blades relative to their length.",
+      "current": "How far the current bends each blade from its root."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "layout": "\"shelf\" | \"split\" | \"arch\"",
+      "bladeSpan": "number",
+      "current": "number"
+    },
+    "events": {},
+    "gzipBytes": 7087
+  },
+  {
     "slug": "pixel-lily-pond",
     "title": "Lily Pond",
     "category": "immersive",
@@ -25440,6 +27339,134 @@
     },
     "events": {},
     "gzipBytes": 6394
+  },
+  {
+    "slug": "pixel-snowline-traverse",
+    "title": "Snowline Traverse",
+    "category": "immersive",
+    "description": "A skier cuts wide turns across an exposed snowfield with narrow tracks following the slope.",
+    "tags": [
+      "pixel",
+      "isometric",
+      "skiing",
+      "snow",
+      "mountain"
+    ],
+    "facets": [
+      "animated",
+      "canvas"
+    ],
+    "wave": 20,
+    "release": "fieldwork-2026-12-09",
+    "animated": true,
+    "capture": 4000,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "controls": {
+      "terrain": {
+        "type": "select",
+        "options": [
+          "ridge",
+          "bowl",
+          "saddle"
+        ],
+        "label": "Snowfield profile"
+      },
+      "turnSweep": {
+        "type": "number",
+        "min": 2.5,
+        "max": 4.5,
+        "step": 0.25,
+        "label": "Turn sweep"
+      },
+      "cycleSeconds": {
+        "type": "number",
+        "min": 7,
+        "max": 15,
+        "step": 1,
+        "label": "Descent seconds"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Turn phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Ridge Run",
+        "description": "A diagonal crest opens onto a broad fall line and exposed layers.",
+        "props": {
+          "terrain": "ridge",
+          "turnSweep": 4,
+          "cycleSeconds": 9
+        }
+      },
+      {
+        "name": "Open Bowl",
+        "description": "High rocky sides cradle a wide open snowfield.",
+        "props": {
+          "terrain": "bowl",
+          "turnSweep": 4.5,
+          "cycleSeconds": 11
+        }
+      },
+      {
+        "name": "Saddle Crossing",
+        "description": "The skier enters through a gap between unequal crests and takes tighter turns.",
+        "props": {
+          "terrain": "saddle",
+          "turnSweep": 3.25,
+          "cycleSeconds": 8
+        }
+      }
+    ],
+    "exportName": "PixelSnowlineTraverse",
+    "defaults": {
+      "terrain": "ridge",
+      "turnSweep": 4,
+      "cycleSeconds": 9,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "terrain": "Open incline, a bowl or a pass between unequal shoulders.",
+      "turnSweep": "Sideward reach of the skier's turns in scene units.",
+      "cycleSeconds": "Seconds for one descent."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "terrain": "\"ridge\" | \"bowl\" | \"saddle\"",
+      "turnSweep": "number",
+      "cycleSeconds": "number"
+    },
+    "events": {},
+    "gzipBytes": 7111
   },
   {
     "slug": "pixel-terraced-garden",
@@ -38984,6 +41011,149 @@
     "gzipBytes": 5894
   },
   {
+    "slug": "bristle-nap",
+    "title": "Bristle Nap",
+    "category": "shaders",
+    "description": "A moving brush pass turns the fibers of a short pile swatch and leaves a track that slowly relaxes.",
+    "tags": [
+      "bristles",
+      "pile",
+      "fabric",
+      "brush",
+      "directional"
+    ],
+    "facets": [
+      "animated",
+      "shader",
+      "webgl",
+      "dither"
+    ],
+    "wave": 20,
+    "release": "fieldwork-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "palette": [
+      "fg",
+      "bg"
+    ],
+    "controls": {
+      "path": {
+        "type": "select",
+        "options": [
+          "diagonal",
+          "edge",
+          "paired"
+        ],
+        "label": "Brush path"
+      },
+      "width": {
+        "type": "number",
+        "min": 0.12,
+        "max": 0.28,
+        "step": 0.01,
+        "label": "Brush width"
+      },
+      "recovery": {
+        "type": "number",
+        "min": 0.25,
+        "max": 0.95,
+        "step": 0.05,
+        "label": "Recovery length"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0,
+        "max": 1.5,
+        "step": 0.05,
+        "label": "Pass pace"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause brushing"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Bristle seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Diagonal Pass",
+        "description": "A broad brush pass rises diagonally across the finite swatch.",
+        "props": {
+          "path": "diagonal",
+          "width": 0.22,
+          "recovery": 0.6,
+          "speed": 0.8
+        }
+      },
+      {
+        "name": "Edge Sweep",
+        "description": "A curved pass turns the pile near the upper edge and leaves most of the swatch untouched.",
+        "props": {
+          "path": "edge",
+          "width": 0.16,
+          "recovery": 0.75,
+          "speed": 0.7,
+          "seed": 6
+        }
+      },
+      {
+        "name": "Paired Passes",
+        "description": "Two staggered passes run in opposite directions and leave separate tracks.",
+        "props": {
+          "path": "paired",
+          "width": 0.15,
+          "recovery": 0.5,
+          "speed": 0.9,
+          "seed": 9
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "BristleNap",
+    "defaults": {
+      "path": "diagonal",
+      "width": 0.22,
+      "recovery": 0.6,
+      "speed": 0.8,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "path": "Select the brush path across the fabric.",
+      "width": "Half width of a brush pass in swatch units.",
+      "recovery": "Length of the recovering nap behind the head of the pass.",
+      "speed": "Number of passes per unit time, where zero holds a still frame."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "path": "\"diagonal\" | \"edge\" | \"paired\"",
+      "width": "number",
+      "recovery": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 6189
+  },
+  {
     "slug": "brushed-alloy",
     "title": "Brushed Alloy",
     "category": "shaders",
@@ -39131,6 +41301,151 @@
     },
     "events": {},
     "gzipBytes": 5308
+  },
+  {
+    "slug": "capillary-ink",
+    "title": "Capillary Ink",
+    "category": "shaders",
+    "description": "Pigment wicks into directional paper fibers from a fixed edge and leaves an open field for type.",
+    "tags": [
+      "paper",
+      "pigment",
+      "wicking",
+      "fibers",
+      "margin"
+    ],
+    "facets": [
+      "animated",
+      "background",
+      "shader",
+      "webgl",
+      "dither"
+    ],
+    "wave": 20,
+    "release": "fieldwork-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "palette": [
+      "fg",
+      "bg"
+    ],
+    "controls": {
+      "placement": {
+        "type": "select",
+        "options": [
+          "margin",
+          "bottom",
+          "corner"
+        ],
+        "label": "Pigment source"
+      },
+      "reach": {
+        "type": "number",
+        "min": 0.12,
+        "max": 0.4,
+        "step": 0.01,
+        "label": "Maximum reach"
+      },
+      "tooth": {
+        "type": "number",
+        "min": 0.2,
+        "max": 1,
+        "step": 0.05,
+        "label": "Paper tooth"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0,
+        "max": 1.6,
+        "step": 0.05,
+        "label": "Wick speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause pigment"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Paper fiber seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Margin Wash",
+        "description": "A fine upright wash enters from the left edge and opens onto a large area for type.",
+        "props": {
+          "placement": "margin",
+          "reach": 0.27,
+          "tooth": 0.65,
+          "speed": 1,
+          "seed": 1
+        }
+      },
+      {
+        "name": "Bottom Bleed",
+        "description": "A stronger band rises from the lower edge and leaves the upper field clear.",
+        "props": {
+          "placement": "bottom",
+          "reach": 0.32,
+          "tooth": 0.85,
+          "speed": 0.8,
+          "seed": 6
+        }
+      },
+      {
+        "name": "Two Corner Wick",
+        "description": "Two connected washes enter along the left and lower edges with different reach.",
+        "props": {
+          "placement": "corner",
+          "reach": 0.25,
+          "tooth": 0.55,
+          "speed": 0.7,
+          "seed": 9
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "CapillaryInk",
+    "defaults": {
+      "placement": "margin",
+      "reach": 0.27,
+      "tooth": 0.65,
+      "speed": 1,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "placement": "Select the edge that feeds pigment into the paper.",
+      "reach": "Maximum width of the stain as a fraction of the distance from its source edge.",
+      "tooth": "Strength of the paper fibers and the roughness of the stain boundary.",
+      "speed": "Speed of the repeated advance and retreat, where zero holds a still frame."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "placement": "\"margin\" | \"bottom\" | \"corner\"",
+      "reach": "number",
+      "tooth": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 5695
   },
   {
     "slug": "caustic-field",
@@ -41345,6 +43660,150 @@
     "gzipBytes": 6208
   },
   {
+    "slug": "frost-front",
+    "title": "Frost Front",
+    "category": "shaders",
+    "description": "Angular frost stems branch from a cold window edge and leave the center of the pane clear.",
+    "tags": [
+      "frost",
+      "crystal",
+      "glass",
+      "fern",
+      "winter"
+    ],
+    "facets": [
+      "animated",
+      "background",
+      "shader",
+      "webgl",
+      "dither"
+    ],
+    "wave": 20,
+    "release": "fieldwork-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "palette": [
+      "fg",
+      "bg"
+    ],
+    "controls": {
+      "source": {
+        "type": "select",
+        "options": [
+          "corner",
+          "edge",
+          "frame"
+        ],
+        "label": "Frost source"
+      },
+      "extent": {
+        "type": "number",
+        "min": 0.38,
+        "max": 1.02,
+        "step": 0.02,
+        "label": "Inward reach"
+      },
+      "branchScale": {
+        "type": "number",
+        "min": 0.65,
+        "max": 1.3,
+        "step": 0.05,
+        "label": "Branch size"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0,
+        "max": 1.5,
+        "step": 0.05,
+        "label": "Growth pace"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause frost"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Branch seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Corner Fern",
+        "description": "Three asymmetrical ferns enter from one cold corner and leave space below and to the right.",
+        "props": {
+          "source": "corner",
+          "extent": 0.86,
+          "branchScale": 1,
+          "speed": 0.8
+        }
+      },
+      {
+        "name": "Edge Band",
+        "description": "Four downward crystal stems share an upper rail and keep the lower pane clear.",
+        "props": {
+          "source": "edge",
+          "extent": 0.74,
+          "branchScale": 0.85,
+          "speed": 0.7,
+          "seed": 7
+        }
+      },
+      {
+        "name": "Framed Pane",
+        "description": "Short branches enter from both sides around an open central field.",
+        "props": {
+          "source": "frame",
+          "extent": 0.94,
+          "branchScale": 1.25,
+          "speed": 0.65,
+          "seed": 9
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "FrostFront",
+    "defaults": {
+      "source": "corner",
+      "extent": 0.86,
+      "branchScale": 1,
+      "speed": 0.8,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "source": "Choose which part of the pane feeds the frost.",
+      "extent": "Maximum inward reach of the frost stems in pane units.",
+      "branchScale": "Relative length and thickness of the side branches.",
+      "speed": "Growth and retreat pace, where zero holds a still frame."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "source": "\"corner\" | \"edge\" | \"frame\"",
+      "extent": "number",
+      "branchScale": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 6678
+  },
+  {
     "slug": "frosted-block",
     "title": "Frosted Block",
     "category": "shaders",
@@ -42732,6 +45191,150 @@
     "gzipBytes": 5562
   },
   {
+    "slug": "peel-test",
+    "title": "Peel Test",
+    "category": "shaders",
+    "description": "A laminate lifts from a matte board with a curved free edge that follows the moving line of contact.",
+    "tags": [
+      "laminate",
+      "paper",
+      "peel",
+      "curl",
+      "adhesive"
+    ],
+    "facets": [
+      "animated",
+      "shader",
+      "webgl",
+      "dither"
+    ],
+    "wave": 20,
+    "release": "fieldwork-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "palette": [
+      "fg",
+      "bg"
+    ],
+    "controls": {
+      "structure": {
+        "type": "select",
+        "options": [
+          "full",
+          "corner",
+          "strip"
+        ],
+        "label": "Peel geometry"
+      },
+      "curl": {
+        "type": "number",
+        "min": 0.35,
+        "max": 1,
+        "step": 0.05,
+        "label": "Lip turn"
+      },
+      "travel": {
+        "type": "number",
+        "min": 0.25,
+        "max": 0.9,
+        "step": 0.05,
+        "label": "Peel travel"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0,
+        "max": 1.5,
+        "step": 0.05,
+        "label": "Lift speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause lift"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Substrate grain seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Full Edge",
+        "description": "The wide laminate lifts along an entire side and shows its curved lip above the bare board.",
+        "props": {
+          "structure": "full",
+          "curl": 0.7,
+          "travel": 0.7,
+          "speed": 0.8,
+          "seed": 1
+        }
+      },
+      {
+        "name": "Corner Lift",
+        "description": "A triangular flap lifts along a diagonal contact line and leaves both sides of the corner visible.",
+        "props": {
+          "structure": "corner",
+          "curl": 0.55,
+          "travel": 0.85,
+          "speed": 0.7,
+          "seed": 6
+        }
+      },
+      {
+        "name": "Narrow Strip",
+        "description": "A slim strip of tape curls back tightly along the center of the exposed board.",
+        "props": {
+          "structure": "strip",
+          "curl": 0.9,
+          "travel": 0.75,
+          "speed": 0.9,
+          "seed": 8
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "PeelTest",
+    "defaults": {
+      "structure": "full",
+      "curl": 0.7,
+      "travel": 0.7,
+      "speed": 0.8,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "structure": "Select a broad sheet, a lifted corner, or a narrow tape strip.",
+      "curl": "Control how far the lifted material turns back around its curved shoulder.",
+      "travel": "Control how far the contact line advances across the specimen.",
+      "speed": "Set the lift and return speed, where zero holds a still frame."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "structure": "\"full\" | \"corner\" | \"strip\"",
+      "curl": "number",
+      "travel": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 6681
+  },
+  {
     "slug": "perforated-screen",
     "title": "Perforated Screen",
     "category": "shaders",
@@ -43323,6 +45926,136 @@
     },
     "events": {},
     "gzipBytes": 5439
+  },
+  {
+    "slug": "pumice-section",
+    "title": "Pumice Section",
+    "category": "shaders",
+    "description": "Slow raking light reveals recessed cavities at three scales in a cut face of volcanic rock.",
+    "tags": [
+      "pumice",
+      "rock",
+      "cavities",
+      "section",
+      "raking-light"
+    ],
+    "facets": [
+      "animated",
+      "shader",
+      "webgl",
+      "dither"
+    ],
+    "wave": 20,
+    "release": "fieldwork-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "palette": [
+      "fg",
+      "bg"
+    ],
+    "controls": {
+      "section": {
+        "type": "select",
+        "options": [
+          "slice",
+          "block",
+          "band"
+        ],
+        "label": "Rock section"
+      },
+      "poreScale": {
+        "type": "number",
+        "min": 0.65,
+        "max": 1.4,
+        "step": 0.05,
+        "label": "Pore size"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0,
+        "max": 1.5,
+        "step": 0.05,
+        "label": "Light pace"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause light"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Vesicle seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Broken Slice",
+        "description": "An irregular section exposes coarse cavities and a thin stone cross section.",
+        "props": {
+          "section": "slice",
+          "poreScale": 1,
+          "speed": 0.8
+        }
+      },
+      {
+        "name": "Specimen Block",
+        "description": "A square specimen has visibly larger voids clustered in oblique streaks.",
+        "props": {
+          "section": "block",
+          "poreScale": 1.25,
+          "speed": 0.65,
+          "seed": 7
+        }
+      },
+      {
+        "name": "Cut Band",
+        "description": "A shallow horizontal band concentrates smaller pores along a sinuous seam.",
+        "props": {
+          "section": "band",
+          "poreScale": 0.8,
+          "speed": 0.9,
+          "seed": 9
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "PumiceSection",
+    "defaults": {
+      "section": "slice",
+      "poreScale": 1,
+      "speed": 0.8,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "section": "Select the cut face and the distribution of its clustered pores.",
+      "poreScale": "Relative width of the pores, ranging from fine to coarse.",
+      "speed": "Pace of the raking light, where zero holds a still frame."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "section": "\"slice\" | \"block\" | \"band\"",
+      "poreScale": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 6513
   },
   {
     "slug": "quilted-surface",
@@ -44529,6 +47262,277 @@
     "gzipBytes": 5942
   },
   {
+    "slug": "smocked-cloth",
+    "title": "Smocked Cloth",
+    "category": "shaders",
+    "description": "Fabric folds gather and relax around fixed stitches inside a narrow sewn hem.",
+    "tags": [
+      "cloth",
+      "smocking",
+      "stitch",
+      "gathering",
+      "textile"
+    ],
+    "facets": [
+      "animated",
+      "shader",
+      "webgl",
+      "dither"
+    ],
+    "wave": 20,
+    "release": "fieldwork-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "palette": [
+      "fg",
+      "bg"
+    ],
+    "controls": {
+      "stitchMap": {
+        "type": "select",
+        "options": [
+          "diamond",
+          "edge",
+          "offset"
+        ],
+        "label": "Stitch layout"
+      },
+      "depth": {
+        "type": "number",
+        "min": 0.1,
+        "max": 0.45,
+        "step": 0.05,
+        "label": "Tuck depth"
+      },
+      "spacing": {
+        "type": "number",
+        "min": 0.35,
+        "max": 0.65,
+        "step": 0.01,
+        "label": "Stitch spacing"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0,
+        "max": 1.5,
+        "step": 0.05,
+        "label": "Tension pace"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause tension"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Stitch variation seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Diamond Lattice",
+        "description": "Staggered stitch rows gather the fabric into short fans on a diamond lattice.",
+        "props": {
+          "stitchMap": "diamond",
+          "depth": 0.3,
+          "spacing": 0.47,
+          "speed": 0.8
+        }
+      },
+      {
+        "name": "Gathered Edge",
+        "description": "One row along the upper fabric edge leaves a long field of relaxed cloth below.",
+        "props": {
+          "stitchMap": "edge",
+          "depth": 0.4,
+          "spacing": 0.4,
+          "speed": 0.7
+        }
+      },
+      {
+        "name": "Offset Pleats",
+        "description": "Two unevenly offset rows pull broad folds in from opposite sides of the swatch.",
+        "props": {
+          "stitchMap": "offset",
+          "depth": 0.35,
+          "spacing": 0.57,
+          "speed": 0.65
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "SmockedCloth",
+    "defaults": {
+      "stitchMap": "diamond",
+      "depth": 0.3,
+      "spacing": 0.47,
+      "speed": 0.8,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "stitchMap": "Choose the placement of the fixed gathering stitches.",
+      "depth": "Height of the gathered fabric relative to the stitch spacing.",
+      "spacing": "Distance between adjacent stitches across the cloth.",
+      "speed": "Pace of the change in tension, where zero holds a still frame."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "stitchMap": "\"diamond\" | \"edge\" | \"offset\"",
+      "depth": "number",
+      "spacing": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 6171
+  },
+  {
+    "slug": "soap-film-drain",
+    "title": "Soap Film Drain",
+    "category": "shaders",
+    "description": "Bands of uneven thickness descend through a soap film held by a fixed wire frame.",
+    "tags": [
+      "soap-film",
+      "interference",
+      "meniscus",
+      "drainage",
+      "wire"
+    ],
+    "facets": [
+      "animated",
+      "shader",
+      "webgl",
+      "dither"
+    ],
+    "wave": 20,
+    "release": "fieldwork-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "palette": [
+      "fg",
+      "bg"
+    ],
+    "controls": {
+      "frame": {
+        "type": "select",
+        "options": [
+          "tall",
+          "wide",
+          "twin"
+        ],
+        "label": "Wire frame shape"
+      },
+      "breadth": {
+        "type": "number",
+        "min": 0.3,
+        "max": 0.85,
+        "step": 0.01,
+        "label": "Band breadth"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0,
+        "max": 1.5,
+        "step": 0.05,
+        "label": "Drainage rate"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause drainage"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Film profile seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Tall Loop",
+        "description": "One tall hand loop holds a clear cap above the bowed descending bands.",
+        "props": {
+          "frame": "tall",
+          "breadth": 0.59,
+          "speed": 0.8
+        }
+      },
+      {
+        "name": "Wide Frame",
+        "description": "Flatter sides carry broad bands through the shallow horizontal film.",
+        "props": {
+          "frame": "wide",
+          "breadth": 0.78,
+          "speed": 0.65,
+          "seed": 6
+        }
+      },
+      {
+        "name": "Twin Cells",
+        "description": "Two unequal loops on one wire fork drain with distinct contour phases.",
+        "props": {
+          "frame": "twin",
+          "breadth": 0.41,
+          "speed": 0.95,
+          "seed": 9
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "SoapFilmDrain",
+    "defaults": {
+      "frame": "tall",
+      "breadth": 0.59,
+      "speed": 0.8,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "frame": "Choose the shape and number of loops that hold the film.",
+      "breadth": "Width of the interference bands at the middle of the film.",
+      "speed": "Rate of downward drainage, where zero holds a still frame."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "frame": "\"tall\" | \"wide\" | \"twin\"",
+      "breadth": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 5956
+  },
+  {
     "slug": "stippled-silk",
     "title": "Stippled Silk",
     "category": "shaders",
@@ -45421,6 +48425,136 @@
     },
     "events": {},
     "gzipBytes": 4953
+  },
+  {
+    "slug": "worn-enamel",
+    "title": "Worn Enamel",
+    "category": "shaders",
+    "description": "Grazing light crosses an enamel plate and picks out the exposed metal along its chipped rim.",
+    "tags": [
+      "enamel",
+      "plate",
+      "chips",
+      "metal",
+      "rim"
+    ],
+    "facets": [
+      "animated",
+      "shader",
+      "webgl",
+      "dither"
+    ],
+    "wave": 20,
+    "release": "fieldwork-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "palette": [
+      "fg",
+      "bg"
+    ],
+    "controls": {
+      "placement": {
+        "type": "select",
+        "options": [
+          "corner",
+          "rim",
+          "side"
+        ],
+        "label": "Wear placement"
+      },
+      "wear": {
+        "type": "number",
+        "min": 0.2,
+        "max": 0.9,
+        "step": 0.01,
+        "label": "Chip extent"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0,
+        "max": 1.5,
+        "step": 0.05,
+        "label": "Light pace"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause light"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Fracture seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Corner Chip",
+        "description": "A chipped corner joins two edges and leaves a broad quiet face.",
+        "props": {
+          "placement": "corner",
+          "wear": 0.64,
+          "speed": 0.8
+        }
+      },
+      {
+        "name": "Tray Rim",
+        "description": "A thin interrupted band follows all four edges of the molded tray rim.",
+        "props": {
+          "placement": "rim",
+          "wear": 0.76,
+          "speed": 0.6,
+          "seed": 5
+        }
+      },
+      {
+        "name": "Side Scuff",
+        "description": "One worn edge carries a longer interrupted chip with an intact opposite edge.",
+        "props": {
+          "placement": "side",
+          "wear": 0.8,
+          "speed": 0.7,
+          "seed": 7
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "WornEnamel",
+    "defaults": {
+      "placement": "corner",
+      "wear": 0.64,
+      "speed": 0.8,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "placement": "Choose where the outer enamel is chipped away.",
+      "wear": "Amount of the painted face that the connected edge chips expose.",
+      "speed": "Pace of the raking light, where zero holds a still frame."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "placement": "\"corner\" | \"rim\" | \"side\"",
+      "wear": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 6025
   },
   {
     "slug": "ascii-frame",
