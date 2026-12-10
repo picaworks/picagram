@@ -2,7 +2,7 @@
 
 > A crowned pomegranate sits open with five pockets of seeds.
 
-Category: ascii. Tags: ascii, print, illustration, cut, pomegranate. Static. Size: 1.9 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
+Category: ascii. Tags: ascii, print, illustration, cut, pomegranate. Static. Size: 2.0 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
 
 ## Install
 
@@ -479,10 +479,10 @@ function mountPrintStudy<P extends PrintStudyOptions>(defaults: P, art: PrintStu
     const root = sheet.selector;
     const own = root + " > figure[data-pica-print]";
     sheet.setRules(`
-      :where(${root}) { container-type:inline-size; display:grid; align-content:center; }
+      :where(${root}) { container-type:inline-size; display:grid; align-content:safe center; }
       ${own} { width:min(94%,66rem); margin:1rem auto; color:${cssVar("fg")}; }
       ${own} [data-prints] { display:grid; justify-items:center; align-items:center; gap:1rem; }
-      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; font-variant-ligatures:none; }
+      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; word-spacing:0; text-transform:none; text-align:left; text-indent:0; direction:ltr; font-variant-ligatures:none; }
       ${own} figcaption { margin-block-start:1rem; text-align:center; overflow-wrap:anywhere; font:500 .85rem/1.45 ${GRID_FONT}; }
       @container (min-width:540px) {
         ${own} [data-prints="pair"] { grid-template-columns:1.15fr 1fr; }
@@ -520,7 +520,8 @@ function mountPrintStudy<P extends PrintStudyOptions>(defaults: P, art: PrintStu
       caption.textContent = line;
       caption.hidden = !line;
       const description = pair ? `${art.subjectLabel} ${art.detailLabel}` : close ? art.detailLabel : art.subjectLabel;
-      attrs.set("aria-label", (typeof props.label === "string" && props.label.trim()) || [description, line].filter(Boolean).join(" "));
+      const label = (typeof props.label === "string" && props.label.trim()) || description;
+      attrs.set("aria-label", [label, line].filter(Boolean).join(" "));
       attrs.set("data-pica-ready", "true");
     }
     let mounted = true;
@@ -709,10 +710,10 @@ var PicaAsciiCutPomegranate = (() => {
       const root = sheet.selector;
       const own = root + " > figure[data-pica-print]";
       sheet.setRules(`
-      :where(${root}) { container-type:inline-size; display:grid; align-content:center; }
+      :where(${root}) { container-type:inline-size; display:grid; align-content:safe center; }
       ${own} { width:min(94%,66rem); margin:1rem auto; color:${cssVar("fg")}; }
       ${own} [data-prints] { display:grid; justify-items:center; align-items:center; gap:1rem; }
-      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; font-variant-ligatures:none; }
+      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; word-spacing:0; text-transform:none; text-align:left; text-indent:0; direction:ltr; font-variant-ligatures:none; }
       ${own} figcaption { margin-block-start:1rem; text-align:center; overflow-wrap:anywhere; font:500 .85rem/1.45 ${GRID_FONT}; }
       @container (min-width:540px) {
         ${own} [data-prints="pair"] { grid-template-columns:1.15fr 1fr; }
@@ -750,7 +751,8 @@ var PicaAsciiCutPomegranate = (() => {
         caption.textContent = line;
         caption.hidden = !line;
         const description = pair ? `${art.subjectLabel} ${art.detailLabel}` : close ? art.detailLabel : art.subjectLabel;
-        attrs.set("aria-label", typeof props.label === "string" && props.label.trim() || [description, line].filter(Boolean).join(" "));
+        const label = typeof props.label === "string" && props.label.trim() || description;
+        attrs.set("aria-label", [label, line].filter(Boolean).join(" "));
         attrs.set("data-pica-ready", "true");
       }
       let mounted = true;

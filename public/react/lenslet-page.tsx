@@ -1089,7 +1089,7 @@ const fragment = `${STUDY_FIELDS}
   }
 `;
 
-const fallback = `repeating-radial-gradient(circle at 50% 50%, ${studyInk(12)} 0 21%, ${studyInk(55)} 22% 25%, transparent 26% 44%) center / min(12vw,14vh) min(12vw,14vh), linear-gradient(3deg, transparent 49%, ${studyInk(68)} 49% 50%, transparent 50%)`;
+const fallback = `repeating-radial-gradient(circle at 50% 50%, ${studyInk(12)} 0 21%, ${studyInk(55)} 22% 25%, transparent 26% 44%) center / 12% 14%, linear-gradient(3deg, transparent 49%, ${studyInk(68)} 49% 50%, transparent 50%)`;
 
 export const mount: Mount<LensletPageProps> = mountShaderStudy(defaults, createShader, fragment, fallback, (props) => [
   ["sheet", "ribbon", "staggered"].indexOf(props.form),

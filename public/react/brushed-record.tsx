@@ -1095,7 +1095,7 @@ const fragment = `${STUDY_FIELDS}
   }
 `;
 
-const fallback = `radial-gradient(circle closest-side, transparent 0 3%, ${studyInk(66)} 4% 17%, ${studyInk(28)} 18% 22%, ${studyInk(48)} 23% 47%, ${studyInk(27)} 48% 58%, ${studyInk(63)} 59% 61%, transparent 62%) 40% 50% / min(110vw,118vh) min(110vw,118vh) no-repeat`;
+const fallback = `radial-gradient(circle closest-side, transparent 0 3%, ${studyInk(66)} 4% 17%, ${studyInk(28)} 18% 22%, ${studyInk(48)} 23% 47%, ${studyInk(27)} 48% 58%, ${studyInk(63)} 59% 61%, transparent 62%) 40% 50% / 110% 118% no-repeat`;
 
 export const mount: Mount<BrushedRecordProps> = mountShaderStudy(defaults, createShader, fragment, fallback, (props) => [
   ["single", "album", "acetate"].indexOf(props.form),

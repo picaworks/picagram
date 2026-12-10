@@ -602,7 +602,7 @@ float pica_bayer8(ivec2 p) {
     pica_color = pica_tone(max(tone, 0.89 * rule), mix(u_fg, u_accent, rule), 12.0);
   }
 `;
-  var fallback = `repeating-radial-gradient(circle at 50% 50%, ${studyInk(12)} 0 21%, ${studyInk(55)} 22% 25%, transparent 26% 44%) center / min(12vw,14vh) min(12vw,14vh), linear-gradient(3deg, transparent 49%, ${studyInk(68)} 49% 50%, transparent 50%)`;
+  var fallback = `repeating-radial-gradient(circle at 50% 50%, ${studyInk(12)} 0 21%, ${studyInk(55)} 22% 25%, transparent 26% 44%) center / 12% 14%, linear-gradient(3deg, transparent 49%, ${studyInk(68)} 49% 50%, transparent 50%)`;
   var mount = mountShaderStudy(defaults, createShader, fragment, fallback, (props) => [
     ["sheet", "ribbon", "staggered"].indexOf(props.form),
     props.power

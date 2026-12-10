@@ -1162,7 +1162,7 @@ const fragment = `${STUDY_FIELDS}
   }
 `;
 
-const fallback = `radial-gradient(circle closest-side, transparent 0 22%, ${studyInk(56)} 23% 31%, ${studyInk(21)} 32% 65%, ${studyInk(62)} 66% 68%, transparent 69%) center / min(88vw,88vh) min(88vw,88vh) no-repeat`;
+const fallback = `radial-gradient(circle closest-side, transparent 0 22%, ${studyInk(56)} 23% 31%, ${studyInk(21)} 32% 65%, ${studyInk(62)} 66% 68%, transparent 69%) center / 88% 88% no-repeat`;
 
 export const mount: Mount<IrisDiaphragmProps> = mountShaderStudy(defaults, createShader, fragment, fallback, (props) => [
   ["hexagon", "octagon", "square"].indexOf(props.form),
@@ -1787,7 +1787,7 @@ float pica_bayer8(ivec2 p) {
     pica_color = pica_tone(max(collar, max(body, edge)), u_fg, 14.0);
   }
 `;
-  var fallback = `radial-gradient(circle closest-side, transparent 0 22%, ${studyInk(56)} 23% 31%, ${studyInk(21)} 32% 65%, ${studyInk(62)} 66% 68%, transparent 69%) center / min(88vw,88vh) min(88vw,88vh) no-repeat`;
+  var fallback = `radial-gradient(circle closest-side, transparent 0 22%, ${studyInk(56)} 23% 31%, ${studyInk(21)} 32% 65%, ${studyInk(62)} 66% 68%, transparent 69%) center / 88% 88% no-repeat`;
   var mount = mountShaderStudy(defaults, createShader, fragment, fallback, (props) => [
     ["hexagon", "octagon", "square"].indexOf(props.form),
     props.opening

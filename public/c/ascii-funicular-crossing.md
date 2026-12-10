@@ -2,7 +2,7 @@
 
 > Two counterbalanced hillside cars climb and descend past a split in the track.
 
-Category: ascii. Tags: transport, cable, incline, illustration, printable. Animated. Holds a still frame under prefers-reduced-motion, and stops offscreen and in hidden tabs. Size: 3.1 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
+Category: ascii. Tags: transport, cable, incline, illustration, printable. Animated. Holds a still frame under prefers-reduced-motion, and stops offscreen and in hidden tabs. Size: 3.3 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
 
 ## Install
 
@@ -901,6 +901,11 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
     pre.setAttribute("data-pica", "");
     pre.setAttribute("data-part", "art");
     pre.style.cssText = "margin:0;white-space:pre;line-height:1;pointer-events:auto;user-select:text;font-variant-ligatures:none;-webkit-text-size-adjust:100%";
+    // Keep every cell on the drawing's own grid inside a typeset or right-to-left page.
+    Object.assign(pre.style, {
+      letterSpacing: "0", wordSpacing: "normal", textTransform: "none",
+      textAlign: "left", textIndent: "0", direction: "ltr",
+    });
     pre.style.fontFamily = GRID_FONT;
     pre.style.color = cssVar("fg");
     pre.style.width = ALMANAC_WIDTH + "ch";
@@ -946,7 +951,17 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
       attributes.set("aria-label", label || null);
       attributes.set("aria-hidden", label ? null : "true");
     }
-    function frame(ms: number): void {
+    let updating = false;
+    function frame(ms: number, reduced: boolean): void {
+      // Replacing a row collapses selections anchored in its text. Hold that drawing while it is copied.
+      if (!updating && !reduced && !props.paused && props.time === null) {
+        const selection = pre.ownerDocument.getSelection();
+        if (selection && !selection.isCollapsed) {
+          for (let i = 0; i < selection.rangeCount; i++) {
+            if (selection.getRangeAt(i).intersectsNode(pre)) return;
+          }
+        }
+      }
       cells.fill(0);
       const rate = Number.isFinite(props.speed) ? Math.max(0.25, Math.min(2, props.speed)) : 1;
       const phase = Number.isFinite(props.seed) ? ((Math.trunc(props.seed) - 1) % 97) * 0.19 : 0;
@@ -990,8 +1005,13 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
         if (!active) return;
         props = { ...props, ...next };
         describe();
-        loop.update({ paused: props.paused, time: props.time });
-        loop.redraw();
+        updating = true;
+        try {
+          loop.update({ paused: props.paused, time: props.time });
+          loop.redraw();
+        } finally {
+          updating = false;
+        }
       },
       destroy() {
         if (!active) return;
@@ -1294,6 +1314,14 @@ var PicaAsciiFunicularCrossing = (() => {
       pre.setAttribute("data-pica", "");
       pre.setAttribute("data-part", "art");
       pre.style.cssText = "margin:0;white-space:pre;line-height:1;pointer-events:auto;user-select:text;font-variant-ligatures:none;-webkit-text-size-adjust:100%";
+      Object.assign(pre.style, {
+        letterSpacing: "0",
+        wordSpacing: "normal",
+        textTransform: "none",
+        textAlign: "left",
+        textIndent: "0",
+        direction: "ltr"
+      });
       pre.style.fontFamily = GRID_FONT;
       pre.style.color = cssVar("fg");
       pre.style.width = ALMANAC_WIDTH + "ch";
@@ -1337,7 +1365,16 @@ var PicaAsciiFunicularCrossing = (() => {
         attributes.set("aria-label", label || null);
         attributes.set("aria-hidden", label ? null : "true");
       }
-      function frame(ms) {
+      let updating = false;
+      function frame(ms, reduced) {
+        if (!updating && !reduced && !props.paused && props.time === null) {
+          const selection = pre.ownerDocument.getSelection();
+          if (selection && !selection.isCollapsed) {
+            for (let i = 0; i < selection.rangeCount; i++) {
+              if (selection.getRangeAt(i).intersectsNode(pre)) return;
+            }
+          }
+        }
         cells.fill(0);
         const rate = Number.isFinite(props.speed) ? Math.max(0.25, Math.min(2, props.speed)) : 1;
         const phase = Number.isFinite(props.seed) ? (Math.trunc(props.seed) - 1) % 97 * 0.19 : 0;
@@ -1381,8 +1418,13 @@ var PicaAsciiFunicularCrossing = (() => {
           if (!active) return;
           props = { ...props, ...next };
           describe();
-          loop.update({ paused: props.paused, time: props.time });
-          loop.redraw();
+          updating = true;
+          try {
+            loop.update({ paused: props.paused, time: props.time });
+            loop.redraw();
+          } finally {
+            updating = false;
+          }
         },
         destroy() {
           if (!active) return;

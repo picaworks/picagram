@@ -1175,7 +1175,7 @@ const fragment = `${STUDY_FIELDS}
   }
 `;
 
-const fallback = `conic-gradient(from 199deg at 73% 4%, ${studyInk(82)} 0 28deg, transparent 28.5deg) 47% 42% / min(29vw,35vh) min(23vw,28vh) no-repeat, radial-gradient(ellipse closest-side, ${studyInk(35)} 0 68%, ${studyInk(67)} 69% 71%, transparent 72%) center / 89% 75% no-repeat`;
+const fallback = `conic-gradient(from 199deg at 73% 4%, ${studyInk(82)} 0 28deg, transparent 28.5deg) 47% 42% / 29% 28% no-repeat, radial-gradient(ellipse closest-side, ${studyInk(35)} 0 68%, ${studyInk(67)} 69% 71%, transparent 72%) center / 89% 75% no-repeat`;
 
 export const mount: Mount<MovingSundialProps> = mountShaderStudy(defaults, createShader, fragment, fallback, (props) => [
   ["oval", "tablet", "half"].indexOf(props.form),
@@ -1813,7 +1813,7 @@ float pica_bayer8(ivec2 p) {
     pica_color = pica_tone(max(tone, edge * 0.94), u_fg, 14.0);
   }
 `;
-  var fallback = `conic-gradient(from 199deg at 73% 4%, ${studyInk(82)} 0 28deg, transparent 28.5deg) 47% 42% / min(29vw,35vh) min(23vw,28vh) no-repeat, radial-gradient(ellipse closest-side, ${studyInk(35)} 0 68%, ${studyInk(67)} 69% 71%, transparent 72%) center / 89% 75% no-repeat`;
+  var fallback = `conic-gradient(from 199deg at 73% 4%, ${studyInk(82)} 0 28deg, transparent 28.5deg) 47% 42% / 29% 28% no-repeat, radial-gradient(ellipse closest-side, ${studyInk(35)} 0 68%, ${studyInk(67)} 69% 71%, transparent 72%) center / 89% 75% no-repeat`;
   var mount = mountShaderStudy(defaults, createShader, fragment, fallback, (props) => [
     ["oval", "tablet", "half"].indexOf(props.form),
     props.travel

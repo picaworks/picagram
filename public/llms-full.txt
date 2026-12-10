@@ -7532,10 +7532,10 @@ function mountPrintStudy<P extends PrintStudyOptions>(defaults: P, art: PrintStu
     const root = sheet.selector;
     const own = root + " > figure[data-pica-print]";
     sheet.setRules(`
-      :where(${root}) { container-type:inline-size; display:grid; align-content:center; }
+      :where(${root}) { container-type:inline-size; display:grid; align-content:safe center; }
       ${own} { width:min(94%,66rem); margin:1rem auto; color:${cssVar("fg")}; }
       ${own} [data-prints] { display:grid; justify-items:center; align-items:center; gap:1rem; }
-      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; font-variant-ligatures:none; }
+      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; word-spacing:0; text-transform:none; text-align:left; text-indent:0; direction:ltr; font-variant-ligatures:none; }
       ${own} figcaption { margin-block-start:1rem; text-align:center; overflow-wrap:anywhere; font:500 .85rem/1.45 ${GRID_FONT}; }
       @container (min-width:540px) {
         ${own} [data-prints="pair"] { grid-template-columns:1.15fr 1fr; }
@@ -7573,7 +7573,8 @@ function mountPrintStudy<P extends PrintStudyOptions>(defaults: P, art: PrintStu
       caption.textContent = line;
       caption.hidden = !line;
       const description = pair ? `${art.subjectLabel} ${art.detailLabel}` : close ? art.detailLabel : art.subjectLabel;
-      attrs.set("aria-label", (typeof props.label === "string" && props.label.trim()) || [description, line].filter(Boolean).join(" "));
+      const label = (typeof props.label === "string" && props.label.trim()) || description;
+      attrs.set("aria-label", [label, line].filter(Boolean).join(" "));
       attrs.set("data-pica-ready", "true");
     }
     let mounted = true;
@@ -7764,10 +7765,10 @@ var PicaAsciiBellowsCamera = (() => {
       const root = sheet.selector;
       const own = root + " > figure[data-pica-print]";
       sheet.setRules(`
-      :where(${root}) { container-type:inline-size; display:grid; align-content:center; }
+      :where(${root}) { container-type:inline-size; display:grid; align-content:safe center; }
       ${own} { width:min(94%,66rem); margin:1rem auto; color:${cssVar("fg")}; }
       ${own} [data-prints] { display:grid; justify-items:center; align-items:center; gap:1rem; }
-      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; font-variant-ligatures:none; }
+      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; word-spacing:0; text-transform:none; text-align:left; text-indent:0; direction:ltr; font-variant-ligatures:none; }
       ${own} figcaption { margin-block-start:1rem; text-align:center; overflow-wrap:anywhere; font:500 .85rem/1.45 ${GRID_FONT}; }
       @container (min-width:540px) {
         ${own} [data-prints="pair"] { grid-template-columns:1.15fr 1fr; }
@@ -7805,7 +7806,8 @@ var PicaAsciiBellowsCamera = (() => {
         caption.textContent = line;
         caption.hidden = !line;
         const description = pair ? `${art.subjectLabel} ${art.detailLabel}` : close ? art.detailLabel : art.subjectLabel;
-        attrs.set("aria-label", typeof props.label === "string" && props.label.trim() || [description, line].filter(Boolean).join(" "));
+        const label = typeof props.label === "string" && props.label.trim() || description;
+        attrs.set("aria-label", [label, line].filter(Boolean).join(" "));
         attrs.set("data-pica-ready", "true");
       }
       let mounted = true;
@@ -22581,10 +22583,10 @@ function mountPrintStudy<P extends PrintStudyOptions>(defaults: P, art: PrintStu
     const root = sheet.selector;
     const own = root + " > figure[data-pica-print]";
     sheet.setRules(`
-      :where(${root}) { container-type:inline-size; display:grid; align-content:center; }
+      :where(${root}) { container-type:inline-size; display:grid; align-content:safe center; }
       ${own} { width:min(94%,66rem); margin:1rem auto; color:${cssVar("fg")}; }
       ${own} [data-prints] { display:grid; justify-items:center; align-items:center; gap:1rem; }
-      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; font-variant-ligatures:none; }
+      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; word-spacing:0; text-transform:none; text-align:left; text-indent:0; direction:ltr; font-variant-ligatures:none; }
       ${own} figcaption { margin-block-start:1rem; text-align:center; overflow-wrap:anywhere; font:500 .85rem/1.45 ${GRID_FONT}; }
       @container (min-width:540px) {
         ${own} [data-prints="pair"] { grid-template-columns:1.15fr 1fr; }
@@ -22622,7 +22624,8 @@ function mountPrintStudy<P extends PrintStudyOptions>(defaults: P, art: PrintStu
       caption.textContent = line;
       caption.hidden = !line;
       const description = pair ? `${art.subjectLabel} ${art.detailLabel}` : close ? art.detailLabel : art.subjectLabel;
-      attrs.set("aria-label", (typeof props.label === "string" && props.label.trim()) || [description, line].filter(Boolean).join(" "));
+      const label = (typeof props.label === "string" && props.label.trim()) || description;
+      attrs.set("aria-label", [label, line].filter(Boolean).join(" "));
       attrs.set("data-pica-ready", "true");
     }
     let mounted = true;
@@ -22810,10 +22813,10 @@ var PicaAsciiChamberedNautilus = (() => {
       const root = sheet.selector;
       const own = root + " > figure[data-pica-print]";
       sheet.setRules(`
-      :where(${root}) { container-type:inline-size; display:grid; align-content:center; }
+      :where(${root}) { container-type:inline-size; display:grid; align-content:safe center; }
       ${own} { width:min(94%,66rem); margin:1rem auto; color:${cssVar("fg")}; }
       ${own} [data-prints] { display:grid; justify-items:center; align-items:center; gap:1rem; }
-      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; font-variant-ligatures:none; }
+      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; word-spacing:0; text-transform:none; text-align:left; text-indent:0; direction:ltr; font-variant-ligatures:none; }
       ${own} figcaption { margin-block-start:1rem; text-align:center; overflow-wrap:anywhere; font:500 .85rem/1.45 ${GRID_FONT}; }
       @container (min-width:540px) {
         ${own} [data-prints="pair"] { grid-template-columns:1.15fr 1fr; }
@@ -22851,7 +22854,8 @@ var PicaAsciiChamberedNautilus = (() => {
         caption.textContent = line;
         caption.hidden = !line;
         const description = pair ? `${art.subjectLabel} ${art.detailLabel}` : close ? art.detailLabel : art.subjectLabel;
-        attrs.set("aria-label", typeof props.label === "string" && props.label.trim() || [description, line].filter(Boolean).join(" "));
+        const label = typeof props.label === "string" && props.label.trim() || description;
+        attrs.set("aria-label", [label, line].filter(Boolean).join(" "));
         attrs.set("data-pica-ready", "true");
       }
       let mounted = true;
@@ -26599,7 +26603,7 @@ Original to Picagram.
 
 > A crowned pomegranate sits open with five pockets of seeds.
 
-Category: ascii. Tags: ascii, print, illustration, cut, pomegranate. Static. Size: 1.9 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
+Category: ascii. Tags: ascii, print, illustration, cut, pomegranate. Static. Size: 2.0 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
 
 ## Install
 
@@ -27076,10 +27080,10 @@ function mountPrintStudy<P extends PrintStudyOptions>(defaults: P, art: PrintStu
     const root = sheet.selector;
     const own = root + " > figure[data-pica-print]";
     sheet.setRules(`
-      :where(${root}) { container-type:inline-size; display:grid; align-content:center; }
+      :where(${root}) { container-type:inline-size; display:grid; align-content:safe center; }
       ${own} { width:min(94%,66rem); margin:1rem auto; color:${cssVar("fg")}; }
       ${own} [data-prints] { display:grid; justify-items:center; align-items:center; gap:1rem; }
-      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; font-variant-ligatures:none; }
+      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; word-spacing:0; text-transform:none; text-align:left; text-indent:0; direction:ltr; font-variant-ligatures:none; }
       ${own} figcaption { margin-block-start:1rem; text-align:center; overflow-wrap:anywhere; font:500 .85rem/1.45 ${GRID_FONT}; }
       @container (min-width:540px) {
         ${own} [data-prints="pair"] { grid-template-columns:1.15fr 1fr; }
@@ -27117,7 +27121,8 @@ function mountPrintStudy<P extends PrintStudyOptions>(defaults: P, art: PrintStu
       caption.textContent = line;
       caption.hidden = !line;
       const description = pair ? `${art.subjectLabel} ${art.detailLabel}` : close ? art.detailLabel : art.subjectLabel;
-      attrs.set("aria-label", (typeof props.label === "string" && props.label.trim()) || [description, line].filter(Boolean).join(" "));
+      const label = (typeof props.label === "string" && props.label.trim()) || description;
+      attrs.set("aria-label", [label, line].filter(Boolean).join(" "));
       attrs.set("data-pica-ready", "true");
     }
     let mounted = true;
@@ -27306,10 +27311,10 @@ var PicaAsciiCutPomegranate = (() => {
       const root = sheet.selector;
       const own = root + " > figure[data-pica-print]";
       sheet.setRules(`
-      :where(${root}) { container-type:inline-size; display:grid; align-content:center; }
+      :where(${root}) { container-type:inline-size; display:grid; align-content:safe center; }
       ${own} { width:min(94%,66rem); margin:1rem auto; color:${cssVar("fg")}; }
       ${own} [data-prints] { display:grid; justify-items:center; align-items:center; gap:1rem; }
-      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; font-variant-ligatures:none; }
+      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; word-spacing:0; text-transform:none; text-align:left; text-indent:0; direction:ltr; font-variant-ligatures:none; }
       ${own} figcaption { margin-block-start:1rem; text-align:center; overflow-wrap:anywhere; font:500 .85rem/1.45 ${GRID_FONT}; }
       @container (min-width:540px) {
         ${own} [data-prints="pair"] { grid-template-columns:1.15fr 1fr; }
@@ -27347,7 +27352,8 @@ var PicaAsciiCutPomegranate = (() => {
         caption.textContent = line;
         caption.hidden = !line;
         const description = pair ? `${art.subjectLabel} ${art.detailLabel}` : close ? art.detailLabel : art.subjectLabel;
-        attrs.set("aria-label", typeof props.label === "string" && props.label.trim() || [description, line].filter(Boolean).join(" "));
+        const label = typeof props.label === "string" && props.label.trim() || description;
+        attrs.set("aria-label", [label, line].filter(Boolean).join(" "));
         attrs.set("data-pica-ready", "true");
       }
       let mounted = true;
@@ -31523,10 +31529,10 @@ function mountPrintStudy<P extends PrintStudyOptions>(defaults: P, art: PrintStu
     const root = sheet.selector;
     const own = root + " > figure[data-pica-print]";
     sheet.setRules(`
-      :where(${root}) { container-type:inline-size; display:grid; align-content:center; }
+      :where(${root}) { container-type:inline-size; display:grid; align-content:safe center; }
       ${own} { width:min(94%,66rem); margin:1rem auto; color:${cssVar("fg")}; }
       ${own} [data-prints] { display:grid; justify-items:center; align-items:center; gap:1rem; }
-      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; font-variant-ligatures:none; }
+      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; word-spacing:0; text-transform:none; text-align:left; text-indent:0; direction:ltr; font-variant-ligatures:none; }
       ${own} figcaption { margin-block-start:1rem; text-align:center; overflow-wrap:anywhere; font:500 .85rem/1.45 ${GRID_FONT}; }
       @container (min-width:540px) {
         ${own} [data-prints="pair"] { grid-template-columns:1.15fr 1fr; }
@@ -31564,7 +31570,8 @@ function mountPrintStudy<P extends PrintStudyOptions>(defaults: P, art: PrintStu
       caption.textContent = line;
       caption.hidden = !line;
       const description = pair ? `${art.subjectLabel} ${art.detailLabel}` : close ? art.detailLabel : art.subjectLabel;
-      attrs.set("aria-label", (typeof props.label === "string" && props.label.trim()) || [description, line].filter(Boolean).join(" "));
+      const label = (typeof props.label === "string" && props.label.trim()) || description;
+      attrs.set("aria-label", [label, line].filter(Boolean).join(" "));
       attrs.set("data-pica-ready", "true");
     }
     let mounted = true;
@@ -31754,10 +31761,10 @@ var PicaAsciiEnamelKettle = (() => {
       const root = sheet.selector;
       const own = root + " > figure[data-pica-print]";
       sheet.setRules(`
-      :where(${root}) { container-type:inline-size; display:grid; align-content:center; }
+      :where(${root}) { container-type:inline-size; display:grid; align-content:safe center; }
       ${own} { width:min(94%,66rem); margin:1rem auto; color:${cssVar("fg")}; }
       ${own} [data-prints] { display:grid; justify-items:center; align-items:center; gap:1rem; }
-      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; font-variant-ligatures:none; }
+      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; word-spacing:0; text-transform:none; text-align:left; text-indent:0; direction:ltr; font-variant-ligatures:none; }
       ${own} figcaption { margin-block-start:1rem; text-align:center; overflow-wrap:anywhere; font:500 .85rem/1.45 ${GRID_FONT}; }
       @container (min-width:540px) {
         ${own} [data-prints="pair"] { grid-template-columns:1.15fr 1fr; }
@@ -31795,7 +31802,8 @@ var PicaAsciiEnamelKettle = (() => {
         caption.textContent = line;
         caption.hidden = !line;
         const description = pair ? `${art.subjectLabel} ${art.detailLabel}` : close ? art.detailLabel : art.subjectLabel;
-        attrs.set("aria-label", typeof props.label === "string" && props.label.trim() || [description, line].filter(Boolean).join(" "));
+        const label = typeof props.label === "string" && props.label.trim() || description;
+        attrs.set("aria-label", [label, line].filter(Boolean).join(" "));
         attrs.set("data-pica-ready", "true");
       }
       let mounted = true;
@@ -40091,10 +40099,10 @@ function mountPrintStudy<P extends PrintStudyOptions>(defaults: P, art: PrintStu
     const root = sheet.selector;
     const own = root + " > figure[data-pica-print]";
     sheet.setRules(`
-      :where(${root}) { container-type:inline-size; display:grid; align-content:center; }
+      :where(${root}) { container-type:inline-size; display:grid; align-content:safe center; }
       ${own} { width:min(94%,66rem); margin:1rem auto; color:${cssVar("fg")}; }
       ${own} [data-prints] { display:grid; justify-items:center; align-items:center; gap:1rem; }
-      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; font-variant-ligatures:none; }
+      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; word-spacing:0; text-transform:none; text-align:left; text-indent:0; direction:ltr; font-variant-ligatures:none; }
       ${own} figcaption { margin-block-start:1rem; text-align:center; overflow-wrap:anywhere; font:500 .85rem/1.45 ${GRID_FONT}; }
       @container (min-width:540px) {
         ${own} [data-prints="pair"] { grid-template-columns:1.15fr 1fr; }
@@ -40132,7 +40140,8 @@ function mountPrintStudy<P extends PrintStudyOptions>(defaults: P, art: PrintStu
       caption.textContent = line;
       caption.hidden = !line;
       const description = pair ? `${art.subjectLabel} ${art.detailLabel}` : close ? art.detailLabel : art.subjectLabel;
-      attrs.set("aria-label", (typeof props.label === "string" && props.label.trim()) || [description, line].filter(Boolean).join(" "));
+      const label = (typeof props.label === "string" && props.label.trim()) || description;
+      attrs.set("aria-label", [label, line].filter(Boolean).join(" "));
       attrs.set("data-pica-ready", "true");
     }
     let mounted = true;
@@ -40322,10 +40331,10 @@ var PicaAsciiFoldingRuler = (() => {
       const root = sheet.selector;
       const own = root + " > figure[data-pica-print]";
       sheet.setRules(`
-      :where(${root}) { container-type:inline-size; display:grid; align-content:center; }
+      :where(${root}) { container-type:inline-size; display:grid; align-content:safe center; }
       ${own} { width:min(94%,66rem); margin:1rem auto; color:${cssVar("fg")}; }
       ${own} [data-prints] { display:grid; justify-items:center; align-items:center; gap:1rem; }
-      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; font-variant-ligatures:none; }
+      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; word-spacing:0; text-transform:none; text-align:left; text-indent:0; direction:ltr; font-variant-ligatures:none; }
       ${own} figcaption { margin-block-start:1rem; text-align:center; overflow-wrap:anywhere; font:500 .85rem/1.45 ${GRID_FONT}; }
       @container (min-width:540px) {
         ${own} [data-prints="pair"] { grid-template-columns:1.15fr 1fr; }
@@ -40363,7 +40372,8 @@ var PicaAsciiFoldingRuler = (() => {
         caption.textContent = line;
         caption.hidden = !line;
         const description = pair ? `${art.subjectLabel} ${art.detailLabel}` : close ? art.detailLabel : art.subjectLabel;
-        attrs.set("aria-label", typeof props.label === "string" && props.label.trim() || [description, line].filter(Boolean).join(" "));
+        const label = typeof props.label === "string" && props.label.trim() || description;
+        attrs.set("aria-label", [label, line].filter(Boolean).join(" "));
         attrs.set("data-pica-ready", "true");
       }
       let mounted = true;
@@ -42298,7 +42308,7 @@ Original to Picagram.
 
 > Two counterbalanced hillside cars climb and descend past a split in the track.
 
-Category: ascii. Tags: transport, cable, incline, illustration, printable. Animated. Holds a still frame under prefers-reduced-motion, and stops offscreen and in hidden tabs. Size: 3.1 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
+Category: ascii. Tags: transport, cable, incline, illustration, printable. Animated. Holds a still frame under prefers-reduced-motion, and stops offscreen and in hidden tabs. Size: 3.3 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
 
 ## Install
 
@@ -43197,6 +43207,11 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
     pre.setAttribute("data-pica", "");
     pre.setAttribute("data-part", "art");
     pre.style.cssText = "margin:0;white-space:pre;line-height:1;pointer-events:auto;user-select:text;font-variant-ligatures:none;-webkit-text-size-adjust:100%";
+    // Keep every cell on the drawing's own grid inside a typeset or right-to-left page.
+    Object.assign(pre.style, {
+      letterSpacing: "0", wordSpacing: "normal", textTransform: "none",
+      textAlign: "left", textIndent: "0", direction: "ltr",
+    });
     pre.style.fontFamily = GRID_FONT;
     pre.style.color = cssVar("fg");
     pre.style.width = ALMANAC_WIDTH + "ch";
@@ -43242,7 +43257,17 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
       attributes.set("aria-label", label || null);
       attributes.set("aria-hidden", label ? null : "true");
     }
-    function frame(ms: number): void {
+    let updating = false;
+    function frame(ms: number, reduced: boolean): void {
+      // Replacing a row collapses selections anchored in its text. Hold that drawing while it is copied.
+      if (!updating && !reduced && !props.paused && props.time === null) {
+        const selection = pre.ownerDocument.getSelection();
+        if (selection && !selection.isCollapsed) {
+          for (let i = 0; i < selection.rangeCount; i++) {
+            if (selection.getRangeAt(i).intersectsNode(pre)) return;
+          }
+        }
+      }
       cells.fill(0);
       const rate = Number.isFinite(props.speed) ? Math.max(0.25, Math.min(2, props.speed)) : 1;
       const phase = Number.isFinite(props.seed) ? ((Math.trunc(props.seed) - 1) % 97) * 0.19 : 0;
@@ -43286,8 +43311,13 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
         if (!active) return;
         props = { ...props, ...next };
         describe();
-        loop.update({ paused: props.paused, time: props.time });
-        loop.redraw();
+        updating = true;
+        try {
+          loop.update({ paused: props.paused, time: props.time });
+          loop.redraw();
+        } finally {
+          updating = false;
+        }
       },
       destroy() {
         if (!active) return;
@@ -43590,6 +43620,14 @@ var PicaAsciiFunicularCrossing = (() => {
       pre.setAttribute("data-pica", "");
       pre.setAttribute("data-part", "art");
       pre.style.cssText = "margin:0;white-space:pre;line-height:1;pointer-events:auto;user-select:text;font-variant-ligatures:none;-webkit-text-size-adjust:100%";
+      Object.assign(pre.style, {
+        letterSpacing: "0",
+        wordSpacing: "normal",
+        textTransform: "none",
+        textAlign: "left",
+        textIndent: "0",
+        direction: "ltr"
+      });
       pre.style.fontFamily = GRID_FONT;
       pre.style.color = cssVar("fg");
       pre.style.width = ALMANAC_WIDTH + "ch";
@@ -43633,7 +43671,16 @@ var PicaAsciiFunicularCrossing = (() => {
         attributes.set("aria-label", label || null);
         attributes.set("aria-hidden", label ? null : "true");
       }
-      function frame(ms) {
+      let updating = false;
+      function frame(ms, reduced) {
+        if (!updating && !reduced && !props.paused && props.time === null) {
+          const selection = pre.ownerDocument.getSelection();
+          if (selection && !selection.isCollapsed) {
+            for (let i = 0; i < selection.rangeCount; i++) {
+              if (selection.getRangeAt(i).intersectsNode(pre)) return;
+            }
+          }
+        }
         cells.fill(0);
         const rate = Number.isFinite(props.speed) ? Math.max(0.25, Math.min(2, props.speed)) : 1;
         const phase = Number.isFinite(props.seed) ? (Math.trunc(props.seed) - 1) % 97 * 0.19 : 0;
@@ -43677,8 +43724,13 @@ var PicaAsciiFunicularCrossing = (() => {
           if (!active) return;
           props = { ...props, ...next };
           describe();
-          loop.update({ paused: props.paused, time: props.time });
-          loop.redraw();
+          updating = true;
+          try {
+            loop.update({ paused: props.paused, time: props.time });
+            loop.redraw();
+          } finally {
+            updating = false;
+          }
         },
         destroy() {
           if (!active) return;
@@ -52023,7 +52075,7 @@ Original to Picagram.
 
 > A pump trolley travels along a straight rail while its walking beam rocks over the axle.
 
-Category: ascii. Tags: rail, lever, transport, illustration, printable. Animated. Holds a still frame under prefers-reduced-motion, and stops offscreen and in hidden tabs. Size: 3.1 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
+Category: ascii. Tags: rail, lever, transport, illustration, printable. Animated. Holds a still frame under prefers-reduced-motion, and stops offscreen and in hidden tabs. Size: 3.3 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
 
 ## Install
 
@@ -52922,6 +52974,11 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
     pre.setAttribute("data-pica", "");
     pre.setAttribute("data-part", "art");
     pre.style.cssText = "margin:0;white-space:pre;line-height:1;pointer-events:auto;user-select:text;font-variant-ligatures:none;-webkit-text-size-adjust:100%";
+    // Keep every cell on the drawing's own grid inside a typeset or right-to-left page.
+    Object.assign(pre.style, {
+      letterSpacing: "0", wordSpacing: "normal", textTransform: "none",
+      textAlign: "left", textIndent: "0", direction: "ltr",
+    });
     pre.style.fontFamily = GRID_FONT;
     pre.style.color = cssVar("fg");
     pre.style.width = ALMANAC_WIDTH + "ch";
@@ -52967,7 +53024,17 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
       attributes.set("aria-label", label || null);
       attributes.set("aria-hidden", label ? null : "true");
     }
-    function frame(ms: number): void {
+    let updating = false;
+    function frame(ms: number, reduced: boolean): void {
+      // Replacing a row collapses selections anchored in its text. Hold that drawing while it is copied.
+      if (!updating && !reduced && !props.paused && props.time === null) {
+        const selection = pre.ownerDocument.getSelection();
+        if (selection && !selection.isCollapsed) {
+          for (let i = 0; i < selection.rangeCount; i++) {
+            if (selection.getRangeAt(i).intersectsNode(pre)) return;
+          }
+        }
+      }
       cells.fill(0);
       const rate = Number.isFinite(props.speed) ? Math.max(0.25, Math.min(2, props.speed)) : 1;
       const phase = Number.isFinite(props.seed) ? ((Math.trunc(props.seed) - 1) % 97) * 0.19 : 0;
@@ -53011,8 +53078,13 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
         if (!active) return;
         props = { ...props, ...next };
         describe();
-        loop.update({ paused: props.paused, time: props.time });
-        loop.redraw();
+        updating = true;
+        try {
+          loop.update({ paused: props.paused, time: props.time });
+          loop.redraw();
+        } finally {
+          updating = false;
+        }
       },
       destroy() {
         if (!active) return;
@@ -53315,6 +53387,14 @@ var PicaAsciiHandcar = (() => {
       pre.setAttribute("data-pica", "");
       pre.setAttribute("data-part", "art");
       pre.style.cssText = "margin:0;white-space:pre;line-height:1;pointer-events:auto;user-select:text;font-variant-ligatures:none;-webkit-text-size-adjust:100%";
+      Object.assign(pre.style, {
+        letterSpacing: "0",
+        wordSpacing: "normal",
+        textTransform: "none",
+        textAlign: "left",
+        textIndent: "0",
+        direction: "ltr"
+      });
       pre.style.fontFamily = GRID_FONT;
       pre.style.color = cssVar("fg");
       pre.style.width = ALMANAC_WIDTH + "ch";
@@ -53358,7 +53438,16 @@ var PicaAsciiHandcar = (() => {
         attributes.set("aria-label", label || null);
         attributes.set("aria-hidden", label ? null : "true");
       }
-      function frame(ms) {
+      let updating = false;
+      function frame(ms, reduced) {
+        if (!updating && !reduced && !props.paused && props.time === null) {
+          const selection = pre.ownerDocument.getSelection();
+          if (selection && !selection.isCollapsed) {
+            for (let i = 0; i < selection.rangeCount; i++) {
+              if (selection.getRangeAt(i).intersectsNode(pre)) return;
+            }
+          }
+        }
         cells.fill(0);
         const rate = Number.isFinite(props.speed) ? Math.max(0.25, Math.min(2, props.speed)) : 1;
         const phase = Number.isFinite(props.seed) ? (Math.trunc(props.seed) - 1) % 97 * 0.19 : 0;
@@ -53402,8 +53491,13 @@ var PicaAsciiHandcar = (() => {
           if (!active) return;
           props = { ...props, ...next };
           describe();
-          loop.update({ paused: props.paused, time: props.time });
-          loop.redraw();
+          updating = true;
+          try {
+            loop.update({ paused: props.paused, time: props.time });
+            loop.redraw();
+          } finally {
+            updating = false;
+          }
         },
         destroy() {
           if (!active) return;
@@ -62003,7 +62097,7 @@ Original to Picagram.
 
 > A jellyfish contracts its ribbed bell while its trailing tentacles curl through the water.
 
-Category: ascii. Tags: ocean, jellyfish, pulse, illustration, printable. Animated. Holds a still frame under prefers-reduced-motion, and stops offscreen and in hidden tabs. Size: 3.2 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
+Category: ascii. Tags: ocean, jellyfish, pulse, illustration, printable. Animated. Holds a still frame under prefers-reduced-motion, and stops offscreen and in hidden tabs. Size: 3.3 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
 
 ## Install
 
@@ -62902,6 +62996,11 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
     pre.setAttribute("data-pica", "");
     pre.setAttribute("data-part", "art");
     pre.style.cssText = "margin:0;white-space:pre;line-height:1;pointer-events:auto;user-select:text;font-variant-ligatures:none;-webkit-text-size-adjust:100%";
+    // Keep every cell on the drawing's own grid inside a typeset or right-to-left page.
+    Object.assign(pre.style, {
+      letterSpacing: "0", wordSpacing: "normal", textTransform: "none",
+      textAlign: "left", textIndent: "0", direction: "ltr",
+    });
     pre.style.fontFamily = GRID_FONT;
     pre.style.color = cssVar("fg");
     pre.style.width = ALMANAC_WIDTH + "ch";
@@ -62947,7 +63046,17 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
       attributes.set("aria-label", label || null);
       attributes.set("aria-hidden", label ? null : "true");
     }
-    function frame(ms: number): void {
+    let updating = false;
+    function frame(ms: number, reduced: boolean): void {
+      // Replacing a row collapses selections anchored in its text. Hold that drawing while it is copied.
+      if (!updating && !reduced && !props.paused && props.time === null) {
+        const selection = pre.ownerDocument.getSelection();
+        if (selection && !selection.isCollapsed) {
+          for (let i = 0; i < selection.rangeCount; i++) {
+            if (selection.getRangeAt(i).intersectsNode(pre)) return;
+          }
+        }
+      }
       cells.fill(0);
       const rate = Number.isFinite(props.speed) ? Math.max(0.25, Math.min(2, props.speed)) : 1;
       const phase = Number.isFinite(props.seed) ? ((Math.trunc(props.seed) - 1) % 97) * 0.19 : 0;
@@ -62991,8 +63100,13 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
         if (!active) return;
         props = { ...props, ...next };
         describe();
-        loop.update({ paused: props.paused, time: props.time });
-        loop.redraw();
+        updating = true;
+        try {
+          loop.update({ paused: props.paused, time: props.time });
+          loop.redraw();
+        } finally {
+          updating = false;
+        }
       },
       destroy() {
         if (!active) return;
@@ -63307,6 +63421,14 @@ var PicaAsciiJellyfishBell = (() => {
       pre.setAttribute("data-pica", "");
       pre.setAttribute("data-part", "art");
       pre.style.cssText = "margin:0;white-space:pre;line-height:1;pointer-events:auto;user-select:text;font-variant-ligatures:none;-webkit-text-size-adjust:100%";
+      Object.assign(pre.style, {
+        letterSpacing: "0",
+        wordSpacing: "normal",
+        textTransform: "none",
+        textAlign: "left",
+        textIndent: "0",
+        direction: "ltr"
+      });
       pre.style.fontFamily = GRID_FONT;
       pre.style.color = cssVar("fg");
       pre.style.width = ALMANAC_WIDTH + "ch";
@@ -63350,7 +63472,16 @@ var PicaAsciiJellyfishBell = (() => {
         attributes.set("aria-label", label || null);
         attributes.set("aria-hidden", label ? null : "true");
       }
-      function frame(ms) {
+      let updating = false;
+      function frame(ms, reduced) {
+        if (!updating && !reduced && !props.paused && props.time === null) {
+          const selection = pre.ownerDocument.getSelection();
+          if (selection && !selection.isCollapsed) {
+            for (let i = 0; i < selection.rangeCount; i++) {
+              if (selection.getRangeAt(i).intersectsNode(pre)) return;
+            }
+          }
+        }
         cells.fill(0);
         const rate = Number.isFinite(props.speed) ? Math.max(0.25, Math.min(2, props.speed)) : 1;
         const phase = Number.isFinite(props.seed) ? (Math.trunc(props.seed) - 1) % 97 * 0.19 : 0;
@@ -63394,8 +63525,13 @@ var PicaAsciiJellyfishBell = (() => {
           if (!active) return;
           props = { ...props, ...next };
           describe();
-          loop.update({ paused: props.paused, time: props.time });
-          loop.redraw();
+          updating = true;
+          try {
+            loop.update({ paused: props.paused, time: props.time });
+            loop.redraw();
+          } finally {
+            updating = false;
+          }
         },
         destroy() {
           if (!active) return;
@@ -63976,10 +64112,10 @@ function mountPrintStudy<P extends PrintStudyOptions>(defaults: P, art: PrintStu
     const root = sheet.selector;
     const own = root + " > figure[data-pica-print]";
     sheet.setRules(`
-      :where(${root}) { container-type:inline-size; display:grid; align-content:center; }
+      :where(${root}) { container-type:inline-size; display:grid; align-content:safe center; }
       ${own} { width:min(94%,66rem); margin:1rem auto; color:${cssVar("fg")}; }
       ${own} [data-prints] { display:grid; justify-items:center; align-items:center; gap:1rem; }
-      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; font-variant-ligatures:none; }
+      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; word-spacing:0; text-transform:none; text-align:left; text-indent:0; direction:ltr; font-variant-ligatures:none; }
       ${own} figcaption { margin-block-start:1rem; text-align:center; overflow-wrap:anywhere; font:500 .85rem/1.45 ${GRID_FONT}; }
       @container (min-width:540px) {
         ${own} [data-prints="pair"] { grid-template-columns:1.15fr 1fr; }
@@ -64017,7 +64153,8 @@ function mountPrintStudy<P extends PrintStudyOptions>(defaults: P, art: PrintStu
       caption.textContent = line;
       caption.hidden = !line;
       const description = pair ? `${art.subjectLabel} ${art.detailLabel}` : close ? art.detailLabel : art.subjectLabel;
-      attrs.set("aria-label", (typeof props.label === "string" && props.label.trim()) || [description, line].filter(Boolean).join(" "));
+      const label = (typeof props.label === "string" && props.label.trim()) || description;
+      attrs.set("aria-label", [label, line].filter(Boolean).join(" "));
       attrs.set("data-pica-ready", "true");
     }
     let mounted = true;
@@ -64209,10 +64346,10 @@ var PicaAsciiKingfisherPerch = (() => {
       const root = sheet.selector;
       const own = root + " > figure[data-pica-print]";
       sheet.setRules(`
-      :where(${root}) { container-type:inline-size; display:grid; align-content:center; }
+      :where(${root}) { container-type:inline-size; display:grid; align-content:safe center; }
       ${own} { width:min(94%,66rem); margin:1rem auto; color:${cssVar("fg")}; }
       ${own} [data-prints] { display:grid; justify-items:center; align-items:center; gap:1rem; }
-      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; font-variant-ligatures:none; }
+      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; word-spacing:0; text-transform:none; text-align:left; text-indent:0; direction:ltr; font-variant-ligatures:none; }
       ${own} figcaption { margin-block-start:1rem; text-align:center; overflow-wrap:anywhere; font:500 .85rem/1.45 ${GRID_FONT}; }
       @container (min-width:540px) {
         ${own} [data-prints="pair"] { grid-template-columns:1.15fr 1fr; }
@@ -64250,7 +64387,8 @@ var PicaAsciiKingfisherPerch = (() => {
         caption.textContent = line;
         caption.hidden = !line;
         const description = pair ? `${art.subjectLabel} ${art.detailLabel}` : close ? art.detailLabel : art.subjectLabel;
-        attrs.set("aria-label", typeof props.label === "string" && props.label.trim() || [description, line].filter(Boolean).join(" "));
+        const label = typeof props.label === "string" && props.label.trim() || description;
+        attrs.set("aria-label", [label, line].filter(Boolean).join(" "));
         attrs.set("data-pica-ready", "true");
       }
       let mounted = true;
@@ -90191,10 +90329,10 @@ function mountPrintStudy<P extends PrintStudyOptions>(defaults: P, art: PrintStu
     const root = sheet.selector;
     const own = root + " > figure[data-pica-print]";
     sheet.setRules(`
-      :where(${root}) { container-type:inline-size; display:grid; align-content:center; }
+      :where(${root}) { container-type:inline-size; display:grid; align-content:safe center; }
       ${own} { width:min(94%,66rem); margin:1rem auto; color:${cssVar("fg")}; }
       ${own} [data-prints] { display:grid; justify-items:center; align-items:center; gap:1rem; }
-      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; font-variant-ligatures:none; }
+      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; word-spacing:0; text-transform:none; text-align:left; text-indent:0; direction:ltr; font-variant-ligatures:none; }
       ${own} figcaption { margin-block-start:1rem; text-align:center; overflow-wrap:anywhere; font:500 .85rem/1.45 ${GRID_FONT}; }
       @container (min-width:540px) {
         ${own} [data-prints="pair"] { grid-template-columns:1.15fr 1fr; }
@@ -90232,7 +90370,8 @@ function mountPrintStudy<P extends PrintStudyOptions>(defaults: P, art: PrintStu
       caption.textContent = line;
       caption.hidden = !line;
       const description = pair ? `${art.subjectLabel} ${art.detailLabel}` : close ? art.detailLabel : art.subjectLabel;
-      attrs.set("aria-label", (typeof props.label === "string" && props.label.trim()) || [description, line].filter(Boolean).join(" "));
+      const label = (typeof props.label === "string" && props.label.trim()) || description;
+      attrs.set("aria-label", [label, line].filter(Boolean).join(" "));
       attrs.set("data-pica-ready", "true");
     }
     let mounted = true;
@@ -90422,10 +90561,10 @@ var PicaAsciiPineCone = (() => {
       const root = sheet.selector;
       const own = root + " > figure[data-pica-print]";
       sheet.setRules(`
-      :where(${root}) { container-type:inline-size; display:grid; align-content:center; }
+      :where(${root}) { container-type:inline-size; display:grid; align-content:safe center; }
       ${own} { width:min(94%,66rem); margin:1rem auto; color:${cssVar("fg")}; }
       ${own} [data-prints] { display:grid; justify-items:center; align-items:center; gap:1rem; }
-      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; font-variant-ligatures:none; }
+      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; word-spacing:0; text-transform:none; text-align:left; text-indent:0; direction:ltr; font-variant-ligatures:none; }
       ${own} figcaption { margin-block-start:1rem; text-align:center; overflow-wrap:anywhere; font:500 .85rem/1.45 ${GRID_FONT}; }
       @container (min-width:540px) {
         ${own} [data-prints="pair"] { grid-template-columns:1.15fr 1fr; }
@@ -90463,7 +90602,8 @@ var PicaAsciiPineCone = (() => {
         caption.textContent = line;
         caption.hidden = !line;
         const description = pair ? `${art.subjectLabel} ${art.detailLabel}` : close ? art.detailLabel : art.subjectLabel;
-        attrs.set("aria-label", typeof props.label === "string" && props.label.trim() || [description, line].filter(Boolean).join(" "));
+        const label = typeof props.label === "string" && props.label.trim() || description;
+        attrs.set("aria-label", [label, line].filter(Boolean).join(" "));
         attrs.set("data-pica-ready", "true");
       }
       let mounted = true;
@@ -94711,7 +94851,7 @@ var PicaAsciiPointerRipple = (() => {
 
 > Turning clay carries a moving slip mark around a vessel on a low kick wheel.
 
-Category: ascii. Tags: studio, ceramics, vessel, illustration, printable. Animated. Holds a still frame under prefers-reduced-motion, and stops offscreen and in hidden tabs. Size: 3.2 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
+Category: ascii. Tags: studio, ceramics, vessel, illustration, printable. Animated. Holds a still frame under prefers-reduced-motion, and stops offscreen and in hidden tabs. Size: 3.4 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
 
 ## Install
 
@@ -95610,6 +95750,11 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
     pre.setAttribute("data-pica", "");
     pre.setAttribute("data-part", "art");
     pre.style.cssText = "margin:0;white-space:pre;line-height:1;pointer-events:auto;user-select:text;font-variant-ligatures:none;-webkit-text-size-adjust:100%";
+    // Keep every cell on the drawing's own grid inside a typeset or right-to-left page.
+    Object.assign(pre.style, {
+      letterSpacing: "0", wordSpacing: "normal", textTransform: "none",
+      textAlign: "left", textIndent: "0", direction: "ltr",
+    });
     pre.style.fontFamily = GRID_FONT;
     pre.style.color = cssVar("fg");
     pre.style.width = ALMANAC_WIDTH + "ch";
@@ -95655,7 +95800,17 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
       attributes.set("aria-label", label || null);
       attributes.set("aria-hidden", label ? null : "true");
     }
-    function frame(ms: number): void {
+    let updating = false;
+    function frame(ms: number, reduced: boolean): void {
+      // Replacing a row collapses selections anchored in its text. Hold that drawing while it is copied.
+      if (!updating && !reduced && !props.paused && props.time === null) {
+        const selection = pre.ownerDocument.getSelection();
+        if (selection && !selection.isCollapsed) {
+          for (let i = 0; i < selection.rangeCount; i++) {
+            if (selection.getRangeAt(i).intersectsNode(pre)) return;
+          }
+        }
+      }
       cells.fill(0);
       const rate = Number.isFinite(props.speed) ? Math.max(0.25, Math.min(2, props.speed)) : 1;
       const phase = Number.isFinite(props.seed) ? ((Math.trunc(props.seed) - 1) % 97) * 0.19 : 0;
@@ -95699,8 +95854,13 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
         if (!active) return;
         props = { ...props, ...next };
         describe();
-        loop.update({ paused: props.paused, time: props.time });
-        loop.redraw();
+        updating = true;
+        try {
+          loop.update({ paused: props.paused, time: props.time });
+          loop.redraw();
+        } finally {
+          updating = false;
+        }
       },
       destroy() {
         if (!active) return;
@@ -96022,6 +96182,14 @@ var PicaAsciiPottersWheel = (() => {
       pre.setAttribute("data-pica", "");
       pre.setAttribute("data-part", "art");
       pre.style.cssText = "margin:0;white-space:pre;line-height:1;pointer-events:auto;user-select:text;font-variant-ligatures:none;-webkit-text-size-adjust:100%";
+      Object.assign(pre.style, {
+        letterSpacing: "0",
+        wordSpacing: "normal",
+        textTransform: "none",
+        textAlign: "left",
+        textIndent: "0",
+        direction: "ltr"
+      });
       pre.style.fontFamily = GRID_FONT;
       pre.style.color = cssVar("fg");
       pre.style.width = ALMANAC_WIDTH + "ch";
@@ -96065,7 +96233,16 @@ var PicaAsciiPottersWheel = (() => {
         attributes.set("aria-label", label || null);
         attributes.set("aria-hidden", label ? null : "true");
       }
-      function frame(ms) {
+      let updating = false;
+      function frame(ms, reduced) {
+        if (!updating && !reduced && !props.paused && props.time === null) {
+          const selection = pre.ownerDocument.getSelection();
+          if (selection && !selection.isCollapsed) {
+            for (let i = 0; i < selection.rangeCount; i++) {
+              if (selection.getRangeAt(i).intersectsNode(pre)) return;
+            }
+          }
+        }
         cells.fill(0);
         const rate = Number.isFinite(props.speed) ? Math.max(0.25, Math.min(2, props.speed)) : 1;
         const phase = Number.isFinite(props.seed) ? (Math.trunc(props.seed) - 1) % 97 * 0.19 : 0;
@@ -96109,8 +96286,13 @@ var PicaAsciiPottersWheel = (() => {
           if (!active) return;
           props = { ...props, ...next };
           describe();
-          loop.update({ paused: props.paused, time: props.time });
-          loop.redraw();
+          updating = true;
+          try {
+            loop.update({ paused: props.paused, time: props.time });
+            loop.redraw();
+          } finally {
+            updating = false;
+          }
         },
         destroy() {
           if (!active) return;
@@ -109678,7 +109860,7 @@ Original to Picagram.
 
 > A ruled gauge post stands in moving water while a float follows the changing level.
 
-Category: ascii. Tags: river, hydrology, measurement, illustration, printable. Animated. Holds a still frame under prefers-reduced-motion, and stops offscreen and in hidden tabs. Size: 3.1 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
+Category: ascii. Tags: river, hydrology, measurement, illustration, printable. Animated. Holds a still frame under prefers-reduced-motion, and stops offscreen and in hidden tabs. Size: 3.3 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
 
 ## Install
 
@@ -110577,6 +110759,11 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
     pre.setAttribute("data-pica", "");
     pre.setAttribute("data-part", "art");
     pre.style.cssText = "margin:0;white-space:pre;line-height:1;pointer-events:auto;user-select:text;font-variant-ligatures:none;-webkit-text-size-adjust:100%";
+    // Keep every cell on the drawing's own grid inside a typeset or right-to-left page.
+    Object.assign(pre.style, {
+      letterSpacing: "0", wordSpacing: "normal", textTransform: "none",
+      textAlign: "left", textIndent: "0", direction: "ltr",
+    });
     pre.style.fontFamily = GRID_FONT;
     pre.style.color = cssVar("fg");
     pre.style.width = ALMANAC_WIDTH + "ch";
@@ -110622,7 +110809,17 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
       attributes.set("aria-label", label || null);
       attributes.set("aria-hidden", label ? null : "true");
     }
-    function frame(ms: number): void {
+    let updating = false;
+    function frame(ms: number, reduced: boolean): void {
+      // Replacing a row collapses selections anchored in its text. Hold that drawing while it is copied.
+      if (!updating && !reduced && !props.paused && props.time === null) {
+        const selection = pre.ownerDocument.getSelection();
+        if (selection && !selection.isCollapsed) {
+          for (let i = 0; i < selection.rangeCount; i++) {
+            if (selection.getRangeAt(i).intersectsNode(pre)) return;
+          }
+        }
+      }
       cells.fill(0);
       const rate = Number.isFinite(props.speed) ? Math.max(0.25, Math.min(2, props.speed)) : 1;
       const phase = Number.isFinite(props.seed) ? ((Math.trunc(props.seed) - 1) % 97) * 0.19 : 0;
@@ -110666,8 +110863,13 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
         if (!active) return;
         props = { ...props, ...next };
         describe();
-        loop.update({ paused: props.paused, time: props.time });
-        loop.redraw();
+        updating = true;
+        try {
+          loop.update({ paused: props.paused, time: props.time });
+          loop.redraw();
+        } finally {
+          updating = false;
+        }
       },
       destroy() {
         if (!active) return;
@@ -110973,6 +111175,14 @@ var PicaAsciiRiverGauge = (() => {
       pre.setAttribute("data-pica", "");
       pre.setAttribute("data-part", "art");
       pre.style.cssText = "margin:0;white-space:pre;line-height:1;pointer-events:auto;user-select:text;font-variant-ligatures:none;-webkit-text-size-adjust:100%";
+      Object.assign(pre.style, {
+        letterSpacing: "0",
+        wordSpacing: "normal",
+        textTransform: "none",
+        textAlign: "left",
+        textIndent: "0",
+        direction: "ltr"
+      });
       pre.style.fontFamily = GRID_FONT;
       pre.style.color = cssVar("fg");
       pre.style.width = ALMANAC_WIDTH + "ch";
@@ -111016,7 +111226,16 @@ var PicaAsciiRiverGauge = (() => {
         attributes.set("aria-label", label || null);
         attributes.set("aria-hidden", label ? null : "true");
       }
-      function frame(ms) {
+      let updating = false;
+      function frame(ms, reduced) {
+        if (!updating && !reduced && !props.paused && props.time === null) {
+          const selection = pre.ownerDocument.getSelection();
+          if (selection && !selection.isCollapsed) {
+            for (let i = 0; i < selection.rangeCount; i++) {
+              if (selection.getRangeAt(i).intersectsNode(pre)) return;
+            }
+          }
+        }
         cells.fill(0);
         const rate = Number.isFinite(props.speed) ? Math.max(0.25, Math.min(2, props.speed)) : 1;
         const phase = Number.isFinite(props.seed) ? (Math.trunc(props.seed) - 1) % 97 * 0.19 : 0;
@@ -111060,8 +111279,13 @@ var PicaAsciiRiverGauge = (() => {
           if (!active) return;
           props = { ...props, ...next };
           describe();
-          loop.update({ paused: props.paused, time: props.time });
-          loop.redraw();
+          updating = true;
+          try {
+            loop.update({ paused: props.paused, time: props.time });
+            loop.redraw();
+          } finally {
+            updating = false;
+          }
         },
         destroy() {
           if (!active) return;
@@ -119812,7 +120036,7 @@ Original to Picagram.
 
 > Feathered seeds drift away from a dandelion head on a bowed stalk.
 
-Category: ascii. Tags: botany, wind, dandelion, illustration, printable. Animated. Holds a still frame under prefers-reduced-motion, and stops offscreen and in hidden tabs. Size: 3.0 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
+Category: ascii. Tags: botany, wind, dandelion, illustration, printable. Animated. Holds a still frame under prefers-reduced-motion, and stops offscreen and in hidden tabs. Size: 3.2 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
 
 ## Install
 
@@ -120711,6 +120935,11 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
     pre.setAttribute("data-pica", "");
     pre.setAttribute("data-part", "art");
     pre.style.cssText = "margin:0;white-space:pre;line-height:1;pointer-events:auto;user-select:text;font-variant-ligatures:none;-webkit-text-size-adjust:100%";
+    // Keep every cell on the drawing's own grid inside a typeset or right-to-left page.
+    Object.assign(pre.style, {
+      letterSpacing: "0", wordSpacing: "normal", textTransform: "none",
+      textAlign: "left", textIndent: "0", direction: "ltr",
+    });
     pre.style.fontFamily = GRID_FONT;
     pre.style.color = cssVar("fg");
     pre.style.width = ALMANAC_WIDTH + "ch";
@@ -120756,7 +120985,17 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
       attributes.set("aria-label", label || null);
       attributes.set("aria-hidden", label ? null : "true");
     }
-    function frame(ms: number): void {
+    let updating = false;
+    function frame(ms: number, reduced: boolean): void {
+      // Replacing a row collapses selections anchored in its text. Hold that drawing while it is copied.
+      if (!updating && !reduced && !props.paused && props.time === null) {
+        const selection = pre.ownerDocument.getSelection();
+        if (selection && !selection.isCollapsed) {
+          for (let i = 0; i < selection.rangeCount; i++) {
+            if (selection.getRangeAt(i).intersectsNode(pre)) return;
+          }
+        }
+      }
       cells.fill(0);
       const rate = Number.isFinite(props.speed) ? Math.max(0.25, Math.min(2, props.speed)) : 1;
       const phase = Number.isFinite(props.seed) ? ((Math.trunc(props.seed) - 1) % 97) * 0.19 : 0;
@@ -120800,8 +121039,13 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
         if (!active) return;
         props = { ...props, ...next };
         describe();
-        loop.update({ paused: props.paused, time: props.time });
-        loop.redraw();
+        updating = true;
+        try {
+          loop.update({ paused: props.paused, time: props.time });
+          loop.redraw();
+        } finally {
+          updating = false;
+        }
       },
       destroy() {
         if (!active) return;
@@ -121102,6 +121346,14 @@ var PicaAsciiSeedParachutes = (() => {
       pre.setAttribute("data-pica", "");
       pre.setAttribute("data-part", "art");
       pre.style.cssText = "margin:0;white-space:pre;line-height:1;pointer-events:auto;user-select:text;font-variant-ligatures:none;-webkit-text-size-adjust:100%";
+      Object.assign(pre.style, {
+        letterSpacing: "0",
+        wordSpacing: "normal",
+        textTransform: "none",
+        textAlign: "left",
+        textIndent: "0",
+        direction: "ltr"
+      });
       pre.style.fontFamily = GRID_FONT;
       pre.style.color = cssVar("fg");
       pre.style.width = ALMANAC_WIDTH + "ch";
@@ -121145,7 +121397,16 @@ var PicaAsciiSeedParachutes = (() => {
         attributes.set("aria-label", label || null);
         attributes.set("aria-hidden", label ? null : "true");
       }
-      function frame(ms) {
+      let updating = false;
+      function frame(ms, reduced) {
+        if (!updating && !reduced && !props.paused && props.time === null) {
+          const selection = pre.ownerDocument.getSelection();
+          if (selection && !selection.isCollapsed) {
+            for (let i = 0; i < selection.rangeCount; i++) {
+              if (selection.getRangeAt(i).intersectsNode(pre)) return;
+            }
+          }
+        }
         cells.fill(0);
         const rate = Number.isFinite(props.speed) ? Math.max(0.25, Math.min(2, props.speed)) : 1;
         const phase = Number.isFinite(props.seed) ? (Math.trunc(props.seed) - 1) % 97 * 0.19 : 0;
@@ -121189,8 +121450,13 @@ var PicaAsciiSeedParachutes = (() => {
           if (!active) return;
           props = { ...props, ...next };
           describe();
-          loop.update({ paused: props.paused, time: props.time });
-          loop.redraw();
+          updating = true;
+          try {
+            loop.update({ paused: props.paused, time: props.time });
+            loop.redraw();
+          } finally {
+            updating = false;
+          }
         },
         destroy() {
           if (!active) return;
@@ -123549,10 +123815,10 @@ function mountPrintStudy<P extends PrintStudyOptions>(defaults: P, art: PrintStu
     const root = sheet.selector;
     const own = root + " > figure[data-pica-print]";
     sheet.setRules(`
-      :where(${root}) { container-type:inline-size; display:grid; align-content:center; }
+      :where(${root}) { container-type:inline-size; display:grid; align-content:safe center; }
       ${own} { width:min(94%,66rem); margin:1rem auto; color:${cssVar("fg")}; }
       ${own} [data-prints] { display:grid; justify-items:center; align-items:center; gap:1rem; }
-      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; font-variant-ligatures:none; }
+      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; word-spacing:0; text-transform:none; text-align:left; text-indent:0; direction:ltr; font-variant-ligatures:none; }
       ${own} figcaption { margin-block-start:1rem; text-align:center; overflow-wrap:anywhere; font:500 .85rem/1.45 ${GRID_FONT}; }
       @container (min-width:540px) {
         ${own} [data-prints="pair"] { grid-template-columns:1.15fr 1fr; }
@@ -123590,7 +123856,8 @@ function mountPrintStudy<P extends PrintStudyOptions>(defaults: P, art: PrintStu
       caption.textContent = line;
       caption.hidden = !line;
       const description = pair ? `${art.subjectLabel} ${art.detailLabel}` : close ? art.detailLabel : art.subjectLabel;
-      attrs.set("aria-label", (typeof props.label === "string" && props.label.trim()) || [description, line].filter(Boolean).join(" "));
+      const label = (typeof props.label === "string" && props.label.trim()) || description;
+      attrs.set("aria-label", [label, line].filter(Boolean).join(" "));
       attrs.set("data-pica-ready", "true");
     }
     let mounted = true;
@@ -123780,10 +124047,10 @@ var PicaAsciiSewingMachine = (() => {
       const root = sheet.selector;
       const own = root + " > figure[data-pica-print]";
       sheet.setRules(`
-      :where(${root}) { container-type:inline-size; display:grid; align-content:center; }
+      :where(${root}) { container-type:inline-size; display:grid; align-content:safe center; }
       ${own} { width:min(94%,66rem); margin:1rem auto; color:${cssVar("fg")}; }
       ${own} [data-prints] { display:grid; justify-items:center; align-items:center; gap:1rem; }
-      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; font-variant-ligatures:none; }
+      ${own} pre { margin:0; font:600 var(--study-size)/1.01 ${GRID_FONT}; white-space:pre; letter-spacing:0; word-spacing:0; text-transform:none; text-align:left; text-indent:0; direction:ltr; font-variant-ligatures:none; }
       ${own} figcaption { margin-block-start:1rem; text-align:center; overflow-wrap:anywhere; font:500 .85rem/1.45 ${GRID_FONT}; }
       @container (min-width:540px) {
         ${own} [data-prints="pair"] { grid-template-columns:1.15fr 1fr; }
@@ -123821,7 +124088,8 @@ var PicaAsciiSewingMachine = (() => {
         caption.textContent = line;
         caption.hidden = !line;
         const description = pair ? `${art.subjectLabel} ${art.detailLabel}` : close ? art.detailLabel : art.subjectLabel;
-        attrs.set("aria-label", typeof props.label === "string" && props.label.trim() || [description, line].filter(Boolean).join(" "));
+        const label = typeof props.label === "string" && props.label.trim() || description;
+        attrs.set("aria-label", [label, line].filter(Boolean).join(" "));
         attrs.set("data-pica-ready", "true");
       }
       let mounted = true;
@@ -133138,7 +133406,7 @@ Original to Picagram.
 
 > A swallow banks above perched birds on a sagging telephone wire.
 
-Category: ascii. Tags: birds, telephone, flight, illustration, printable. Animated. Holds a still frame under prefers-reduced-motion, and stops offscreen and in hidden tabs. Size: 3.1 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
+Category: ascii. Tags: birds, telephone, flight, illustration, printable. Animated. Holds a still frame under prefers-reduced-motion, and stops offscreen and in hidden tabs. Size: 3.3 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
 
 ## Install
 
@@ -134037,6 +134305,11 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
     pre.setAttribute("data-pica", "");
     pre.setAttribute("data-part", "art");
     pre.style.cssText = "margin:0;white-space:pre;line-height:1;pointer-events:auto;user-select:text;font-variant-ligatures:none;-webkit-text-size-adjust:100%";
+    // Keep every cell on the drawing's own grid inside a typeset or right-to-left page.
+    Object.assign(pre.style, {
+      letterSpacing: "0", wordSpacing: "normal", textTransform: "none",
+      textAlign: "left", textIndent: "0", direction: "ltr",
+    });
     pre.style.fontFamily = GRID_FONT;
     pre.style.color = cssVar("fg");
     pre.style.width = ALMANAC_WIDTH + "ch";
@@ -134082,7 +134355,17 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
       attributes.set("aria-label", label || null);
       attributes.set("aria-hidden", label ? null : "true");
     }
-    function frame(ms: number): void {
+    let updating = false;
+    function frame(ms: number, reduced: boolean): void {
+      // Replacing a row collapses selections anchored in its text. Hold that drawing while it is copied.
+      if (!updating && !reduced && !props.paused && props.time === null) {
+        const selection = pre.ownerDocument.getSelection();
+        if (selection && !selection.isCollapsed) {
+          for (let i = 0; i < selection.rangeCount; i++) {
+            if (selection.getRangeAt(i).intersectsNode(pre)) return;
+          }
+        }
+      }
       cells.fill(0);
       const rate = Number.isFinite(props.speed) ? Math.max(0.25, Math.min(2, props.speed)) : 1;
       const phase = Number.isFinite(props.seed) ? ((Math.trunc(props.seed) - 1) % 97) * 0.19 : 0;
@@ -134126,8 +134409,13 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
         if (!active) return;
         props = { ...props, ...next };
         describe();
-        loop.update({ paused: props.paused, time: props.time });
-        loop.redraw();
+        updating = true;
+        try {
+          loop.update({ paused: props.paused, time: props.time });
+          loop.redraw();
+        } finally {
+          updating = false;
+        }
       },
       destroy() {
         if (!active) return;
@@ -134431,6 +134719,14 @@ var PicaAsciiSwallowsOnWire = (() => {
       pre.setAttribute("data-pica", "");
       pre.setAttribute("data-part", "art");
       pre.style.cssText = "margin:0;white-space:pre;line-height:1;pointer-events:auto;user-select:text;font-variant-ligatures:none;-webkit-text-size-adjust:100%";
+      Object.assign(pre.style, {
+        letterSpacing: "0",
+        wordSpacing: "normal",
+        textTransform: "none",
+        textAlign: "left",
+        textIndent: "0",
+        direction: "ltr"
+      });
       pre.style.fontFamily = GRID_FONT;
       pre.style.color = cssVar("fg");
       pre.style.width = ALMANAC_WIDTH + "ch";
@@ -134474,7 +134770,16 @@ var PicaAsciiSwallowsOnWire = (() => {
         attributes.set("aria-label", label || null);
         attributes.set("aria-hidden", label ? null : "true");
       }
-      function frame(ms) {
+      let updating = false;
+      function frame(ms, reduced) {
+        if (!updating && !reduced && !props.paused && props.time === null) {
+          const selection = pre.ownerDocument.getSelection();
+          if (selection && !selection.isCollapsed) {
+            for (let i = 0; i < selection.rangeCount; i++) {
+              if (selection.getRangeAt(i).intersectsNode(pre)) return;
+            }
+          }
+        }
         cells.fill(0);
         const rate = Number.isFinite(props.speed) ? Math.max(0.25, Math.min(2, props.speed)) : 1;
         const phase = Number.isFinite(props.seed) ? (Math.trunc(props.seed) - 1) % 97 * 0.19 : 0;
@@ -134518,8 +134823,13 @@ var PicaAsciiSwallowsOnWire = (() => {
           if (!active) return;
           props = { ...props, ...next };
           describe();
-          loop.update({ paused: props.paused, time: props.time });
-          loop.redraw();
+          updating = true;
+          try {
+            loop.update({ paused: props.paused, time: props.time });
+            loop.redraw();
+          } finally {
+            updating = false;
+          }
         },
         destroy() {
           if (!active) return;
@@ -134613,7 +134923,7 @@ Original to Picagram.
 
 > Tea falls from a suspended mesh basket into the open mouth of a cup.
 
-Category: ascii. Tags: tea, kitchen, mesh, illustration, printable. Animated. Holds a still frame under prefers-reduced-motion, and stops offscreen and in hidden tabs. Size: 3.0 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
+Category: ascii. Tags: tea, kitchen, mesh, illustration, printable. Animated. Holds a still frame under prefers-reduced-motion, and stops offscreen and in hidden tabs. Size: 3.2 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
 
 ## Install
 
@@ -135512,6 +135822,11 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
     pre.setAttribute("data-pica", "");
     pre.setAttribute("data-part", "art");
     pre.style.cssText = "margin:0;white-space:pre;line-height:1;pointer-events:auto;user-select:text;font-variant-ligatures:none;-webkit-text-size-adjust:100%";
+    // Keep every cell on the drawing's own grid inside a typeset or right-to-left page.
+    Object.assign(pre.style, {
+      letterSpacing: "0", wordSpacing: "normal", textTransform: "none",
+      textAlign: "left", textIndent: "0", direction: "ltr",
+    });
     pre.style.fontFamily = GRID_FONT;
     pre.style.color = cssVar("fg");
     pre.style.width = ALMANAC_WIDTH + "ch";
@@ -135557,7 +135872,17 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
       attributes.set("aria-label", label || null);
       attributes.set("aria-hidden", label ? null : "true");
     }
-    function frame(ms: number): void {
+    let updating = false;
+    function frame(ms: number, reduced: boolean): void {
+      // Replacing a row collapses selections anchored in its text. Hold that drawing while it is copied.
+      if (!updating && !reduced && !props.paused && props.time === null) {
+        const selection = pre.ownerDocument.getSelection();
+        if (selection && !selection.isCollapsed) {
+          for (let i = 0; i < selection.rangeCount; i++) {
+            if (selection.getRangeAt(i).intersectsNode(pre)) return;
+          }
+        }
+      }
       cells.fill(0);
       const rate = Number.isFinite(props.speed) ? Math.max(0.25, Math.min(2, props.speed)) : 1;
       const phase = Number.isFinite(props.seed) ? ((Math.trunc(props.seed) - 1) % 97) * 0.19 : 0;
@@ -135601,8 +135926,13 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
         if (!active) return;
         props = { ...props, ...next };
         describe();
-        loop.update({ paused: props.paused, time: props.time });
-        loop.redraw();
+        updating = true;
+        try {
+          loop.update({ paused: props.paused, time: props.time });
+          loop.redraw();
+        } finally {
+          updating = false;
+        }
       },
       destroy() {
         if (!active) return;
@@ -135908,6 +136238,14 @@ var PicaAsciiTeaStrainer = (() => {
       pre.setAttribute("data-pica", "");
       pre.setAttribute("data-part", "art");
       pre.style.cssText = "margin:0;white-space:pre;line-height:1;pointer-events:auto;user-select:text;font-variant-ligatures:none;-webkit-text-size-adjust:100%";
+      Object.assign(pre.style, {
+        letterSpacing: "0",
+        wordSpacing: "normal",
+        textTransform: "none",
+        textAlign: "left",
+        textIndent: "0",
+        direction: "ltr"
+      });
       pre.style.fontFamily = GRID_FONT;
       pre.style.color = cssVar("fg");
       pre.style.width = ALMANAC_WIDTH + "ch";
@@ -135951,7 +136289,16 @@ var PicaAsciiTeaStrainer = (() => {
         attributes.set("aria-label", label || null);
         attributes.set("aria-hidden", label ? null : "true");
       }
-      function frame(ms) {
+      let updating = false;
+      function frame(ms, reduced) {
+        if (!updating && !reduced && !props.paused && props.time === null) {
+          const selection = pre.ownerDocument.getSelection();
+          if (selection && !selection.isCollapsed) {
+            for (let i = 0; i < selection.rangeCount; i++) {
+              if (selection.getRangeAt(i).intersectsNode(pre)) return;
+            }
+          }
+        }
         cells.fill(0);
         const rate = Number.isFinite(props.speed) ? Math.max(0.25, Math.min(2, props.speed)) : 1;
         const phase = Number.isFinite(props.seed) ? (Math.trunc(props.seed) - 1) % 97 * 0.19 : 0;
@@ -135995,8 +136342,13 @@ var PicaAsciiTeaStrainer = (() => {
           if (!active) return;
           props = { ...props, ...next };
           describe();
-          loop.update({ paused: props.paused, time: props.time });
-          loop.redraw();
+          updating = true;
+          try {
+            loop.update({ paused: props.paused, time: props.time });
+            loop.redraw();
+          } finally {
+            updating = false;
+          }
         },
         destroy() {
           if (!active) return;
@@ -143652,7 +144004,7 @@ Original to Picagram.
 
 > Water slips from the tips of a sheltering umbrella and rings spread on the pavement.
 
-Category: ascii. Tags: rain, shelter, puddle, illustration, printable. Animated. Holds a still frame under prefers-reduced-motion, and stops offscreen and in hidden tabs. Size: 3.1 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
+Category: ascii. Tags: rain, shelter, puddle, illustration, printable. Animated. Holds a still frame under prefers-reduced-motion, and stops offscreen and in hidden tabs. Size: 3.3 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
 
 ## Install
 
@@ -144551,6 +144903,11 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
     pre.setAttribute("data-pica", "");
     pre.setAttribute("data-part", "art");
     pre.style.cssText = "margin:0;white-space:pre;line-height:1;pointer-events:auto;user-select:text;font-variant-ligatures:none;-webkit-text-size-adjust:100%";
+    // Keep every cell on the drawing's own grid inside a typeset or right-to-left page.
+    Object.assign(pre.style, {
+      letterSpacing: "0", wordSpacing: "normal", textTransform: "none",
+      textAlign: "left", textIndent: "0", direction: "ltr",
+    });
     pre.style.fontFamily = GRID_FONT;
     pre.style.color = cssVar("fg");
     pre.style.width = ALMANAC_WIDTH + "ch";
@@ -144596,7 +144953,17 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
       attributes.set("aria-label", label || null);
       attributes.set("aria-hidden", label ? null : "true");
     }
-    function frame(ms: number): void {
+    let updating = false;
+    function frame(ms: number, reduced: boolean): void {
+      // Replacing a row collapses selections anchored in its text. Hold that drawing while it is copied.
+      if (!updating && !reduced && !props.paused && props.time === null) {
+        const selection = pre.ownerDocument.getSelection();
+        if (selection && !selection.isCollapsed) {
+          for (let i = 0; i < selection.rangeCount; i++) {
+            if (selection.getRangeAt(i).intersectsNode(pre)) return;
+          }
+        }
+      }
       cells.fill(0);
       const rate = Number.isFinite(props.speed) ? Math.max(0.25, Math.min(2, props.speed)) : 1;
       const phase = Number.isFinite(props.seed) ? ((Math.trunc(props.seed) - 1) % 97) * 0.19 : 0;
@@ -144640,8 +145007,13 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
         if (!active) return;
         props = { ...props, ...next };
         describe();
-        loop.update({ paused: props.paused, time: props.time });
-        loop.redraw();
+        updating = true;
+        try {
+          loop.update({ paused: props.paused, time: props.time });
+          loop.redraw();
+        } finally {
+          updating = false;
+        }
       },
       destroy() {
         if (!active) return;
@@ -144953,6 +145325,14 @@ var PicaAsciiUmbrellaDrip = (() => {
       pre.setAttribute("data-pica", "");
       pre.setAttribute("data-part", "art");
       pre.style.cssText = "margin:0;white-space:pre;line-height:1;pointer-events:auto;user-select:text;font-variant-ligatures:none;-webkit-text-size-adjust:100%";
+      Object.assign(pre.style, {
+        letterSpacing: "0",
+        wordSpacing: "normal",
+        textTransform: "none",
+        textAlign: "left",
+        textIndent: "0",
+        direction: "ltr"
+      });
       pre.style.fontFamily = GRID_FONT;
       pre.style.color = cssVar("fg");
       pre.style.width = ALMANAC_WIDTH + "ch";
@@ -144996,7 +145376,16 @@ var PicaAsciiUmbrellaDrip = (() => {
         attributes.set("aria-label", label || null);
         attributes.set("aria-hidden", label ? null : "true");
       }
-      function frame(ms) {
+      let updating = false;
+      function frame(ms, reduced) {
+        if (!updating && !reduced && !props.paused && props.time === null) {
+          const selection = pre.ownerDocument.getSelection();
+          if (selection && !selection.isCollapsed) {
+            for (let i = 0; i < selection.rangeCount; i++) {
+              if (selection.getRangeAt(i).intersectsNode(pre)) return;
+            }
+          }
+        }
         cells.fill(0);
         const rate = Number.isFinite(props.speed) ? Math.max(0.25, Math.min(2, props.speed)) : 1;
         const phase = Number.isFinite(props.seed) ? (Math.trunc(props.seed) - 1) % 97 * 0.19 : 0;
@@ -145040,8 +145429,13 @@ var PicaAsciiUmbrellaDrip = (() => {
           if (!active) return;
           props = { ...props, ...next };
           describe();
-          loop.update({ paused: props.paused, time: props.time });
-          loop.redraw();
+          updating = true;
+          try {
+            loop.update({ paused: props.paused, time: props.time });
+            loop.redraw();
+          } finally {
+            updating = false;
+          }
         },
         destroy() {
           if (!active) return;
@@ -149469,7 +149863,7 @@ var PicaAsciiVideo = (() => {
 
 > A hinged drafting compass plants one point, swings its other leg, and steps across a ruled sheet.
 
-Category: ascii. Tags: drafting, survey, instrument, illustration, printable. Animated. Holds a still frame under prefers-reduced-motion, and stops offscreen and in hidden tabs. Size: 3.1 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
+Category: ascii. Tags: drafting, survey, instrument, illustration, printable. Animated. Holds a still frame under prefers-reduced-motion, and stops offscreen and in hidden tabs. Size: 3.3 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
 
 ## Install
 
@@ -150368,6 +150762,11 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
     pre.setAttribute("data-pica", "");
     pre.setAttribute("data-part", "art");
     pre.style.cssText = "margin:0;white-space:pre;line-height:1;pointer-events:auto;user-select:text;font-variant-ligatures:none;-webkit-text-size-adjust:100%";
+    // Keep every cell on the drawing's own grid inside a typeset or right-to-left page.
+    Object.assign(pre.style, {
+      letterSpacing: "0", wordSpacing: "normal", textTransform: "none",
+      textAlign: "left", textIndent: "0", direction: "ltr",
+    });
     pre.style.fontFamily = GRID_FONT;
     pre.style.color = cssVar("fg");
     pre.style.width = ALMANAC_WIDTH + "ch";
@@ -150413,7 +150812,17 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
       attributes.set("aria-label", label || null);
       attributes.set("aria-hidden", label ? null : "true");
     }
-    function frame(ms: number): void {
+    let updating = false;
+    function frame(ms: number, reduced: boolean): void {
+      // Replacing a row collapses selections anchored in its text. Hold that drawing while it is copied.
+      if (!updating && !reduced && !props.paused && props.time === null) {
+        const selection = pre.ownerDocument.getSelection();
+        if (selection && !selection.isCollapsed) {
+          for (let i = 0; i < selection.rangeCount; i++) {
+            if (selection.getRangeAt(i).intersectsNode(pre)) return;
+          }
+        }
+      }
       cells.fill(0);
       const rate = Number.isFinite(props.speed) ? Math.max(0.25, Math.min(2, props.speed)) : 1;
       const phase = Number.isFinite(props.seed) ? ((Math.trunc(props.seed) - 1) % 97) * 0.19 : 0;
@@ -150457,8 +150866,13 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
         if (!active) return;
         props = { ...props, ...next };
         describe();
-        loop.update({ paused: props.paused, time: props.time });
-        loop.redraw();
+        updating = true;
+        try {
+          loop.update({ paused: props.paused, time: props.time });
+          loop.redraw();
+        } finally {
+          updating = false;
+        }
       },
       destroy() {
         if (!active) return;
@@ -150765,6 +151179,14 @@ var PicaAsciiWalkingCompass = (() => {
       pre.setAttribute("data-pica", "");
       pre.setAttribute("data-part", "art");
       pre.style.cssText = "margin:0;white-space:pre;line-height:1;pointer-events:auto;user-select:text;font-variant-ligatures:none;-webkit-text-size-adjust:100%";
+      Object.assign(pre.style, {
+        letterSpacing: "0",
+        wordSpacing: "normal",
+        textTransform: "none",
+        textAlign: "left",
+        textIndent: "0",
+        direction: "ltr"
+      });
       pre.style.fontFamily = GRID_FONT;
       pre.style.color = cssVar("fg");
       pre.style.width = ALMANAC_WIDTH + "ch";
@@ -150808,7 +151230,16 @@ var PicaAsciiWalkingCompass = (() => {
         attributes.set("aria-label", label || null);
         attributes.set("aria-hidden", label ? null : "true");
       }
-      function frame(ms) {
+      let updating = false;
+      function frame(ms, reduced) {
+        if (!updating && !reduced && !props.paused && props.time === null) {
+          const selection = pre.ownerDocument.getSelection();
+          if (selection && !selection.isCollapsed) {
+            for (let i = 0; i < selection.rangeCount; i++) {
+              if (selection.getRangeAt(i).intersectsNode(pre)) return;
+            }
+          }
+        }
         cells.fill(0);
         const rate = Number.isFinite(props.speed) ? Math.max(0.25, Math.min(2, props.speed)) : 1;
         const phase = Number.isFinite(props.seed) ? (Math.trunc(props.seed) - 1) % 97 * 0.19 : 0;
@@ -150852,8 +151283,13 @@ var PicaAsciiWalkingCompass = (() => {
           if (!active) return;
           props = { ...props, ...next };
           describe();
-          loop.update({ paused: props.paused, time: props.time });
-          loop.redraw();
+          updating = true;
+          try {
+            loop.update({ paused: props.paused, time: props.time });
+            loop.redraw();
+          } finally {
+            updating = false;
+          }
         },
         destroy() {
           if (!active) return;
@@ -156174,7 +156610,7 @@ Original to Picagram.
 
 > A striped fabric wind sock lifts and folds around its mast.
 
-Category: ascii. Tags: airport, wind, fabric, illustration, printable. Animated. Holds a still frame under prefers-reduced-motion, and stops offscreen and in hidden tabs. Size: 3.0 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
+Category: ascii. Tags: airport, wind, fabric, illustration, printable. Animated. Holds a still frame under prefers-reduced-motion, and stops offscreen and in hidden tabs. Size: 3.2 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
 
 ## Install
 
@@ -157073,6 +157509,11 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
     pre.setAttribute("data-pica", "");
     pre.setAttribute("data-part", "art");
     pre.style.cssText = "margin:0;white-space:pre;line-height:1;pointer-events:auto;user-select:text;font-variant-ligatures:none;-webkit-text-size-adjust:100%";
+    // Keep every cell on the drawing's own grid inside a typeset or right-to-left page.
+    Object.assign(pre.style, {
+      letterSpacing: "0", wordSpacing: "normal", textTransform: "none",
+      textAlign: "left", textIndent: "0", direction: "ltr",
+    });
     pre.style.fontFamily = GRID_FONT;
     pre.style.color = cssVar("fg");
     pre.style.width = ALMANAC_WIDTH + "ch";
@@ -157118,7 +157559,17 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
       attributes.set("aria-label", label || null);
       attributes.set("aria-hidden", label ? null : "true");
     }
-    function frame(ms: number): void {
+    let updating = false;
+    function frame(ms: number, reduced: boolean): void {
+      // Replacing a row collapses selections anchored in its text. Hold that drawing while it is copied.
+      if (!updating && !reduced && !props.paused && props.time === null) {
+        const selection = pre.ownerDocument.getSelection();
+        if (selection && !selection.isCollapsed) {
+          for (let i = 0; i < selection.rangeCount; i++) {
+            if (selection.getRangeAt(i).intersectsNode(pre)) return;
+          }
+        }
+      }
       cells.fill(0);
       const rate = Number.isFinite(props.speed) ? Math.max(0.25, Math.min(2, props.speed)) : 1;
       const phase = Number.isFinite(props.seed) ? ((Math.trunc(props.seed) - 1) % 97) * 0.19 : 0;
@@ -157162,8 +157613,13 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
         if (!active) return;
         props = { ...props, ...next };
         describe();
-        loop.update({ paused: props.paused, time: props.time });
-        loop.redraw();
+        updating = true;
+        try {
+          loop.update({ paused: props.paused, time: props.time });
+          loop.redraw();
+        } finally {
+          updating = false;
+        }
       },
       destroy() {
         if (!active) return;
@@ -157466,6 +157922,14 @@ var PicaAsciiWindSock = (() => {
       pre.setAttribute("data-pica", "");
       pre.setAttribute("data-part", "art");
       pre.style.cssText = "margin:0;white-space:pre;line-height:1;pointer-events:auto;user-select:text;font-variant-ligatures:none;-webkit-text-size-adjust:100%";
+      Object.assign(pre.style, {
+        letterSpacing: "0",
+        wordSpacing: "normal",
+        textTransform: "none",
+        textAlign: "left",
+        textIndent: "0",
+        direction: "ltr"
+      });
       pre.style.fontFamily = GRID_FONT;
       pre.style.color = cssVar("fg");
       pre.style.width = ALMANAC_WIDTH + "ch";
@@ -157509,7 +157973,16 @@ var PicaAsciiWindSock = (() => {
         attributes.set("aria-label", label || null);
         attributes.set("aria-hidden", label ? null : "true");
       }
-      function frame(ms) {
+      let updating = false;
+      function frame(ms, reduced) {
+        if (!updating && !reduced && !props.paused && props.time === null) {
+          const selection = pre.ownerDocument.getSelection();
+          if (selection && !selection.isCollapsed) {
+            for (let i = 0; i < selection.rangeCount; i++) {
+              if (selection.getRangeAt(i).intersectsNode(pre)) return;
+            }
+          }
+        }
         cells.fill(0);
         const rate = Number.isFinite(props.speed) ? Math.max(0.25, Math.min(2, props.speed)) : 1;
         const phase = Number.isFinite(props.seed) ? (Math.trunc(props.seed) - 1) % 97 * 0.19 : 0;
@@ -157553,8 +158026,13 @@ var PicaAsciiWindSock = (() => {
           if (!active) return;
           props = { ...props, ...next };
           describe();
-          loop.update({ paused: props.paused, time: props.time });
-          loop.redraw();
+          updating = true;
+          try {
+            loop.update({ paused: props.paused, time: props.time });
+            loop.redraw();
+          } finally {
+            updating = false;
+          }
         },
         destroy() {
           if (!active) return;
@@ -159871,7 +160349,7 @@ Original to Picagram.
 
 > Viewing slots travel around a striped drum above a stationary spindle and foot.
 
-Category: ascii. Tags: optics, cinema, rotation, illustration, printable. Animated. Holds a still frame under prefers-reduced-motion, and stops offscreen and in hidden tabs. Size: 3.1 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
+Category: ascii. Tags: optics, cinema, rotation, illustration, printable. Animated. Holds a still frame under prefers-reduced-motion, and stops offscreen and in hidden tabs. Size: 3.3 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
 
 ## Install
 
@@ -160770,6 +161248,11 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
     pre.setAttribute("data-pica", "");
     pre.setAttribute("data-part", "art");
     pre.style.cssText = "margin:0;white-space:pre;line-height:1;pointer-events:auto;user-select:text;font-variant-ligatures:none;-webkit-text-size-adjust:100%";
+    // Keep every cell on the drawing's own grid inside a typeset or right-to-left page.
+    Object.assign(pre.style, {
+      letterSpacing: "0", wordSpacing: "normal", textTransform: "none",
+      textAlign: "left", textIndent: "0", direction: "ltr",
+    });
     pre.style.fontFamily = GRID_FONT;
     pre.style.color = cssVar("fg");
     pre.style.width = ALMANAC_WIDTH + "ch";
@@ -160815,7 +161298,17 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
       attributes.set("aria-label", label || null);
       attributes.set("aria-hidden", label ? null : "true");
     }
-    function frame(ms: number): void {
+    let updating = false;
+    function frame(ms: number, reduced: boolean): void {
+      // Replacing a row collapses selections anchored in its text. Hold that drawing while it is copied.
+      if (!updating && !reduced && !props.paused && props.time === null) {
+        const selection = pre.ownerDocument.getSelection();
+        if (selection && !selection.isCollapsed) {
+          for (let i = 0; i < selection.rangeCount; i++) {
+            if (selection.getRangeAt(i).intersectsNode(pre)) return;
+          }
+        }
+      }
       cells.fill(0);
       const rate = Number.isFinite(props.speed) ? Math.max(0.25, Math.min(2, props.speed)) : 1;
       const phase = Number.isFinite(props.seed) ? ((Math.trunc(props.seed) - 1) % 97) * 0.19 : 0;
@@ -160859,8 +161352,13 @@ function almanacMount<P extends MotionProps & { label: string; speed: number }>(
         if (!active) return;
         props = { ...props, ...next };
         describe();
-        loop.update({ paused: props.paused, time: props.time });
-        loop.redraw();
+        updating = true;
+        try {
+          loop.update({ paused: props.paused, time: props.time });
+          loop.redraw();
+        } finally {
+          updating = false;
+        }
       },
       destroy() {
         if (!active) return;
@@ -161171,6 +161669,14 @@ var PicaAsciiZoetropeDrum = (() => {
       pre.setAttribute("data-pica", "");
       pre.setAttribute("data-part", "art");
       pre.style.cssText = "margin:0;white-space:pre;line-height:1;pointer-events:auto;user-select:text;font-variant-ligatures:none;-webkit-text-size-adjust:100%";
+      Object.assign(pre.style, {
+        letterSpacing: "0",
+        wordSpacing: "normal",
+        textTransform: "none",
+        textAlign: "left",
+        textIndent: "0",
+        direction: "ltr"
+      });
       pre.style.fontFamily = GRID_FONT;
       pre.style.color = cssVar("fg");
       pre.style.width = ALMANAC_WIDTH + "ch";
@@ -161214,7 +161720,16 @@ var PicaAsciiZoetropeDrum = (() => {
         attributes.set("aria-label", label || null);
         attributes.set("aria-hidden", label ? null : "true");
       }
-      function frame(ms) {
+      let updating = false;
+      function frame(ms, reduced) {
+        if (!updating && !reduced && !props.paused && props.time === null) {
+          const selection = pre.ownerDocument.getSelection();
+          if (selection && !selection.isCollapsed) {
+            for (let i = 0; i < selection.rangeCount; i++) {
+              if (selection.getRangeAt(i).intersectsNode(pre)) return;
+            }
+          }
+        }
         cells.fill(0);
         const rate = Number.isFinite(props.speed) ? Math.max(0.25, Math.min(2, props.speed)) : 1;
         const phase = Number.isFinite(props.seed) ? (Math.trunc(props.seed) - 1) % 97 * 0.19 : 0;
@@ -161258,8 +161773,13 @@ var PicaAsciiZoetropeDrum = (() => {
           if (!active) return;
           props = { ...props, ...next };
           describe();
-          loop.update({ paused: props.paused, time: props.time });
-          loop.redraw();
+          updating = true;
+          try {
+            loop.update({ paused: props.paused, time: props.time });
+            loop.redraw();
+          } finally {
+            updating = false;
+          }
         },
         destroy() {
           if (!active) return;
@@ -544895,7 +545415,7 @@ const fragment = `${STUDY_FIELDS}
   }
 `;
 
-const fallback = `radial-gradient(circle closest-side, transparent 0 3%, ${studyInk(66)} 4% 17%, ${studyInk(28)} 18% 22%, ${studyInk(48)} 23% 47%, ${studyInk(27)} 48% 58%, ${studyInk(63)} 59% 61%, transparent 62%) 40% 50% / min(110vw,118vh) min(110vw,118vh) no-repeat`;
+const fallback = `radial-gradient(circle closest-side, transparent 0 3%, ${studyInk(66)} 4% 17%, ${studyInk(28)} 18% 22%, ${studyInk(48)} 23% 47%, ${studyInk(27)} 48% 58%, ${studyInk(63)} 59% 61%, transparent 62%) 40% 50% / 110% 118% no-repeat`;
 
 export const mount: Mount<BrushedRecordProps> = mountShaderStudy(defaults, createShader, fragment, fallback, (props) => [
   ["single", "album", "acetate"].indexOf(props.form),
@@ -545525,7 +546045,7 @@ float pica_bayer8(ivec2 p) {
     pica_color = pica_tone(max(tone, 0.88 * pickup), mix(u_fg, u_accent, max(pickup, 0.84 * label)), 16.0);
   }
 `;
-  var fallback = `radial-gradient(circle closest-side, transparent 0 3%, ${studyInk(66)} 4% 17%, ${studyInk(28)} 18% 22%, ${studyInk(48)} 23% 47%, ${studyInk(27)} 48% 58%, ${studyInk(63)} 59% 61%, transparent 62%) 40% 50% / min(110vw,118vh) min(110vw,118vh) no-repeat`;
+  var fallback = `radial-gradient(circle closest-side, transparent 0 3%, ${studyInk(66)} 4% 17%, ${studyInk(28)} 18% 22%, ${studyInk(48)} 23% 47%, ${studyInk(27)} 48% 58%, ${studyInk(63)} 59% 61%, transparent 62%) 40% 50% / 110% 118% no-repeat`;
   var mount = mountShaderStudy(defaults, createShader, fragment, fallback, (props) => [
     ["single", "album", "acetate"].indexOf(props.form),
     props.tracks
@@ -597426,7 +597946,7 @@ const fragment = `${STUDY_FIELDS}
   }
 `;
 
-const fallback = `radial-gradient(circle closest-side, transparent 0 22%, ${studyInk(56)} 23% 31%, ${studyInk(21)} 32% 65%, ${studyInk(62)} 66% 68%, transparent 69%) center / min(88vw,88vh) min(88vw,88vh) no-repeat`;
+const fallback = `radial-gradient(circle closest-side, transparent 0 22%, ${studyInk(56)} 23% 31%, ${studyInk(21)} 32% 65%, ${studyInk(62)} 66% 68%, transparent 69%) center / 88% 88% no-repeat`;
 
 export const mount: Mount<IrisDiaphragmProps> = mountShaderStudy(defaults, createShader, fragment, fallback, (props) => [
   ["hexagon", "octagon", "square"].indexOf(props.form),
@@ -598051,7 +598571,7 @@ float pica_bayer8(ivec2 p) {
     pica_color = pica_tone(max(collar, max(body, edge)), u_fg, 14.0);
   }
 `;
-  var fallback = `radial-gradient(circle closest-side, transparent 0 22%, ${studyInk(56)} 23% 31%, ${studyInk(21)} 32% 65%, ${studyInk(62)} 66% 68%, transparent 69%) center / min(88vw,88vh) min(88vw,88vh) no-repeat`;
+  var fallback = `radial-gradient(circle closest-side, transparent 0 22%, ${studyInk(56)} 23% 31%, ${studyInk(21)} 32% 65%, ${studyInk(62)} 66% 68%, transparent 69%) center / 88% 88% no-repeat`;
   var mount = mountShaderStudy(defaults, createShader, fragment, fallback, (props) => [
     ["hexagon", "octagon", "square"].indexOf(props.form),
     props.opening
@@ -603364,7 +603884,7 @@ const fragment = `${STUDY_FIELDS}
   }
 `;
 
-const fallback = `repeating-radial-gradient(circle at 50% 50%, ${studyInk(12)} 0 21%, ${studyInk(55)} 22% 25%, transparent 26% 44%) center / min(12vw,14vh) min(12vw,14vh), linear-gradient(3deg, transparent 49%, ${studyInk(68)} 49% 50%, transparent 50%)`;
+const fallback = `repeating-radial-gradient(circle at 50% 50%, ${studyInk(12)} 0 21%, ${studyInk(55)} 22% 25%, transparent 26% 44%) center / 12% 14%, linear-gradient(3deg, transparent 49%, ${studyInk(68)} 49% 50%, transparent 50%)`;
 
 export const mount: Mount<LensletPageProps> = mountShaderStudy(defaults, createShader, fragment, fallback, (props) => [
   ["sheet", "ribbon", "staggered"].indexOf(props.form),
@@ -603988,7 +604508,7 @@ float pica_bayer8(ivec2 p) {
     pica_color = pica_tone(max(tone, 0.89 * rule), mix(u_fg, u_accent, rule), 12.0);
   }
 `;
-  var fallback = `repeating-radial-gradient(circle at 50% 50%, ${studyInk(12)} 0 21%, ${studyInk(55)} 22% 25%, transparent 26% 44%) center / min(12vw,14vh) min(12vw,14vh), linear-gradient(3deg, transparent 49%, ${studyInk(68)} 49% 50%, transparent 50%)`;
+  var fallback = `repeating-radial-gradient(circle at 50% 50%, ${studyInk(12)} 0 21%, ${studyInk(55)} 22% 25%, transparent 26% 44%) center / 12% 14%, linear-gradient(3deg, transparent 49%, ${studyInk(68)} 49% 50%, transparent 50%)`;
   var mount = mountShaderStudy(defaults, createShader, fragment, fallback, (props) => [
     ["sheet", "ribbon", "staggered"].indexOf(props.form),
     props.power
@@ -610932,7 +611452,7 @@ const fragment = `${STUDY_FIELDS}
   }
 `;
 
-const fallback = `conic-gradient(from 199deg at 73% 4%, ${studyInk(82)} 0 28deg, transparent 28.5deg) 47% 42% / min(29vw,35vh) min(23vw,28vh) no-repeat, radial-gradient(ellipse closest-side, ${studyInk(35)} 0 68%, ${studyInk(67)} 69% 71%, transparent 72%) center / 89% 75% no-repeat`;
+const fallback = `conic-gradient(from 199deg at 73% 4%, ${studyInk(82)} 0 28deg, transparent 28.5deg) 47% 42% / 29% 28% no-repeat, radial-gradient(ellipse closest-side, ${studyInk(35)} 0 68%, ${studyInk(67)} 69% 71%, transparent 72%) center / 89% 75% no-repeat`;
 
 export const mount: Mount<MovingSundialProps> = mountShaderStudy(defaults, createShader, fragment, fallback, (props) => [
   ["oval", "tablet", "half"].indexOf(props.form),
@@ -611570,7 +612090,7 @@ float pica_bayer8(ivec2 p) {
     pica_color = pica_tone(max(tone, edge * 0.94), u_fg, 14.0);
   }
 `;
-  var fallback = `conic-gradient(from 199deg at 73% 4%, ${studyInk(82)} 0 28deg, transparent 28.5deg) 47% 42% / min(29vw,35vh) min(23vw,28vh) no-repeat, radial-gradient(ellipse closest-side, ${studyInk(35)} 0 68%, ${studyInk(67)} 69% 71%, transparent 72%) center / 89% 75% no-repeat`;
+  var fallback = `conic-gradient(from 199deg at 73% 4%, ${studyInk(82)} 0 28deg, transparent 28.5deg) 47% 42% / 29% 28% no-repeat, radial-gradient(ellipse closest-side, ${studyInk(35)} 0 68%, ${studyInk(67)} 69% 71%, transparent 72%) center / 89% 75% no-repeat`;
   var mount = mountShaderStudy(defaults, createShader, fragment, fallback, (props) => [
     ["oval", "tablet", "half"].indexOf(props.form),
     props.travel
@@ -680838,7 +681358,7 @@ function mountPrintedPage<P extends { layout: string }>(
     const page = printedPart("article", "page");
     host.append(page);
     sheet.setRules(`
-      :where(${root}) { display:grid; align-content:center; container-type:inline-size; min-width:0; }
+      :where(${root}) { display:grid; align-content:safe center; container-type:inline-size; min-width:0; }
       ${own} { box-sizing:border-box; width:min(90%,46rem); min-width:0; margin:clamp(1.4rem,5cqi,4rem) auto;
         color:${cssVar("fg")}; --print-mark:${cssVar("accent")}; --print-mono:${GRID_FONT};
         line-height:1.4; overflow-wrap:anywhere; font-family:inherit; }
@@ -681056,7 +681576,7 @@ var PicaFerryTransfer = (() => {
       const page = printedPart("article", "page");
       host.append(page);
       sheet.setRules(`
-      :where(${root}) { display:grid; align-content:center; container-type:inline-size; min-width:0; }
+      :where(${root}) { display:grid; align-content:safe center; container-type:inline-size; min-width:0; }
       ${own} { box-sizing:border-box; width:min(90%,46rem); min-width:0; margin:clamp(1.4rem,5cqi,4rem) auto;
         color:${cssVar("fg")}; --print-mark:${cssVar("accent")}; --print-mono:${GRID_FONT};
         line-height:1.4; overflow-wrap:anywhere; font-family:inherit; }
@@ -681645,7 +682165,7 @@ function mountPrintedPage<P extends { layout: string }>(
     const page = printedPart("article", "page");
     host.append(page);
     sheet.setRules(`
-      :where(${root}) { display:grid; align-content:center; container-type:inline-size; min-width:0; }
+      :where(${root}) { display:grid; align-content:safe center; container-type:inline-size; min-width:0; }
       ${own} { box-sizing:border-box; width:min(90%,46rem); min-width:0; margin:clamp(1.4rem,5cqi,4rem) auto;
         color:${cssVar("fg")}; --print-mark:${cssVar("accent")}; --print-mono:${GRID_FONT};
         line-height:1.4; overflow-wrap:anywhere; font-family:inherit; }
@@ -681860,7 +682380,7 @@ var PicaFieldPostcard = (() => {
       const page = printedPart("article", "page");
       host.append(page);
       sheet.setRules(`
-      :where(${root}) { display:grid; align-content:center; container-type:inline-size; min-width:0; }
+      :where(${root}) { display:grid; align-content:safe center; container-type:inline-size; min-width:0; }
       ${own} { box-sizing:border-box; width:min(90%,46rem); min-width:0; margin:clamp(1.4rem,5cqi,4rem) auto;
         color:${cssVar("fg")}; --print-mark:${cssVar("accent")}; --print-mono:${GRID_FONT};
         line-height:1.4; overflow-wrap:anywhere; font-family:inherit; }
@@ -682449,7 +682969,7 @@ function mountPrintedPage<P extends { layout: string }>(
     const page = printedPart("article", "page");
     host.append(page);
     sheet.setRules(`
-      :where(${root}) { display:grid; align-content:center; container-type:inline-size; min-width:0; }
+      :where(${root}) { display:grid; align-content:safe center; container-type:inline-size; min-width:0; }
       ${own} { box-sizing:border-box; width:min(90%,46rem); min-width:0; margin:clamp(1.4rem,5cqi,4rem) auto;
         color:${cssVar("fg")}; --print-mark:${cssVar("accent")}; --print-mono:${GRID_FONT};
         line-height:1.4; overflow-wrap:anywhere; font-family:inherit; }
@@ -682676,7 +683196,7 @@ var PicaKitchenRecipeSlip = (() => {
       const page = printedPart("article", "page");
       host.append(page);
       sheet.setRules(`
-      :where(${root}) { display:grid; align-content:center; container-type:inline-size; min-width:0; }
+      :where(${root}) { display:grid; align-content:safe center; container-type:inline-size; min-width:0; }
       ${own} { box-sizing:border-box; width:min(90%,46rem); min-width:0; margin:clamp(1.4rem,5cqi,4rem) auto;
         color:${cssVar("fg")}; --print-mark:${cssVar("accent")}; --print-mono:${GRID_FONT};
         line-height:1.4; overflow-wrap:anywhere; font-family:inherit; }
@@ -682787,7 +683307,7 @@ Original to Picagram.
 
 > A market ledger pairs written quantities with legible groups of five tally marks.
 
-Category: text-mode. Tags: tally, market, ledger, inventory. Static. Size: 2.0 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
+Category: text-mode. Tags: tally, market, ledger, inventory. Static. Size: 2.1 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
 
 ## Install
 
@@ -683271,7 +683791,7 @@ function mountPrintedPage<P extends { layout: string }>(
     const page = printedPart("article", "page");
     host.append(page);
     sheet.setRules(`
-      :where(${root}) { display:grid; align-content:center; container-type:inline-size; min-width:0; }
+      :where(${root}) { display:grid; align-content:safe center; container-type:inline-size; min-width:0; }
       ${own} { box-sizing:border-box; width:min(90%,46rem); min-width:0; margin:clamp(1.4rem,5cqi,4rem) auto;
         color:${cssVar("fg")}; --print-mark:${cssVar("accent")}; --print-mono:${GRID_FONT};
         line-height:1.4; overflow-wrap:anywhere; font-family:inherit; }
@@ -683505,7 +684025,7 @@ var PicaMarketTally = (() => {
       const page = printedPart("article", "page");
       host.append(page);
       sheet.setRules(`
-      :where(${root}) { display:grid; align-content:center; container-type:inline-size; min-width:0; }
+      :where(${root}) { display:grid; align-content:safe center; container-type:inline-size; min-width:0; }
       ${own} { box-sizing:border-box; width:min(90%,46rem); min-width:0; margin:clamp(1.4rem,5cqi,4rem) auto;
         color:${cssVar("fg")}; --print-mark:${cssVar("accent")}; --print-mono:${GRID_FONT};
         line-height:1.4; overflow-wrap:anywhere; font-family:inherit; }
@@ -684110,7 +684630,7 @@ function mountPrintedPage<P extends { layout: string }>(
     const page = printedPart("article", "page");
     host.append(page);
     sheet.setRules(`
-      :where(${root}) { display:grid; align-content:center; container-type:inline-size; min-width:0; }
+      :where(${root}) { display:grid; align-content:safe center; container-type:inline-size; min-width:0; }
       ${own} { box-sizing:border-box; width:min(90%,46rem); min-width:0; margin:clamp(1.4rem,5cqi,4rem) auto;
         color:${cssVar("fg")}; --print-mark:${cssVar("accent")}; --print-mono:${GRID_FONT};
         line-height:1.4; overflow-wrap:anywhere; font-family:inherit; }
@@ -684166,11 +684686,11 @@ export const defaults: PrintersColophonProps = {
 
 const rules = `
 & { max-width:34rem; text-align:center; }
-& pre { color:currentColor; display:inline-block; border-block:2px solid var(--print-mark); padding:.35em .55em; font:700 1.15rem/.94 var(--print-mono); max-width:100%; overflow:auto; }
+& pre { color:currentColor; display:inline-block; box-sizing:border-box; min-width:0; border-block:2px solid var(--print-mark); padding:.35em .55em; font:700 1.15rem/.94 var(--print-mono); max-width:100%; overflow:auto; }
 & h2 { font:500 clamp(2rem,5.2cqi,3.75rem)/1.09 Georgia,serif; margin:.6rem 0 .25rem; letter-spacing:-.035em; }
 & [data-part=edition] { font:500 .83rem/1.3 var(--print-mono); text-transform:uppercase; letter-spacing:.08em; }
 & [data-part=credits] { margin:.8rem 0 0; font:italic 1.1rem/1.5 Georgia,serif; white-space:pre-line; }
-&[data-layout=margin] { display:grid; grid-template-columns:auto 1fr; align-items:center; gap:1.4rem; text-align:left; }
+&[data-layout=margin] { display:grid; grid-template-columns:fit-content(32%) minmax(0,1fr); align-items:center; gap:1.4rem; text-align:left; }
 &[data-layout=foot] { text-align:left; border-top:1px solid; padding-top:1rem; display:flex; flex-direction:column; align-items:flex-start; }
 &[data-layout=foot] pre { order:2; margin:1rem 0 0; }
 `;
@@ -684323,7 +684843,7 @@ var PicaPrintersColophon = (() => {
       const page = printedPart("article", "page");
       host.append(page);
       sheet.setRules(`
-      :where(${root}) { display:grid; align-content:center; container-type:inline-size; min-width:0; }
+      :where(${root}) { display:grid; align-content:safe center; container-type:inline-size; min-width:0; }
       ${own} { box-sizing:border-box; width:min(90%,46rem); min-width:0; margin:clamp(1.4rem,5cqi,4rem) auto;
         color:${cssVar("fg")}; --print-mark:${cssVar("accent")}; --print-mono:${GRID_FONT};
         line-height:1.4; overflow-wrap:anywhere; font-family:inherit; }
@@ -684365,11 +684885,11 @@ var PicaPrintersColophon = (() => {
   };
   var rules = `
 & { max-width:34rem; text-align:center; }
-& pre { color:currentColor; display:inline-block; border-block:2px solid var(--print-mark); padding:.35em .55em; font:700 1.15rem/.94 var(--print-mono); max-width:100%; overflow:auto; }
+& pre { color:currentColor; display:inline-block; box-sizing:border-box; min-width:0; border-block:2px solid var(--print-mark); padding:.35em .55em; font:700 1.15rem/.94 var(--print-mono); max-width:100%; overflow:auto; }
 & h2 { font:500 clamp(2rem,5.2cqi,3.75rem)/1.09 Georgia,serif; margin:.6rem 0 .25rem; letter-spacing:-.035em; }
 & [data-part=edition] { font:500 .83rem/1.3 var(--print-mono); text-transform:uppercase; letter-spacing:.08em; }
 & [data-part=credits] { margin:.8rem 0 0; font:italic 1.1rem/1.5 Georgia,serif; white-space:pre-line; }
-&[data-layout=margin] { display:grid; grid-template-columns:auto 1fr; align-items:center; gap:1.4rem; text-align:left; }
+&[data-layout=margin] { display:grid; grid-template-columns:fit-content(32%) minmax(0,1fr); align-items:center; gap:1.4rem; text-align:left; }
 &[data-layout=foot] { text-align:left; border-top:1px solid; padding-top:1rem; display:flex; flex-direction:column; align-items:flex-start; }
 &[data-layout=foot] pre { order:2; margin:1rem 0 0; }
 `;
@@ -684908,7 +685428,7 @@ function mountPrintedPage<P extends { layout: string }>(
     const page = printedPart("article", "page");
     host.append(page);
     sheet.setRules(`
-      :where(${root}) { display:grid; align-content:center; container-type:inline-size; min-width:0; }
+      :where(${root}) { display:grid; align-content:safe center; container-type:inline-size; min-width:0; }
       ${own} { box-sizing:border-box; width:min(90%,46rem); min-width:0; margin:clamp(1.4rem,5cqi,4rem) auto;
         color:${cssVar("fg")}; --print-mark:${cssVar("accent")}; --print-mono:${GRID_FONT};
         line-height:1.4; overflow-wrap:anywhere; font-family:inherit; }
@@ -685140,7 +685660,7 @@ var PicaWeatherWire = (() => {
       const page = printedPart("article", "page");
       host.append(page);
       sheet.setRules(`
-      :where(${root}) { display:grid; align-content:center; container-type:inline-size; min-width:0; }
+      :where(${root}) { display:grid; align-content:safe center; container-type:inline-size; min-width:0; }
       ${own} { box-sizing:border-box; width:min(90%,46rem); min-width:0; margin:clamp(1.4rem,5cqi,4rem) auto;
         color:${cssVar("fg")}; --print-mark:${cssVar("accent")}; --print-mono:${GRID_FONT};
         line-height:1.4; overflow-wrap:anywhere; font-family:inherit; }

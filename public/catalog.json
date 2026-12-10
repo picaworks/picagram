@@ -675,7 +675,7 @@
       "label": "string"
     },
     "events": {},
-    "gzipBytes": 1931
+    "gzipBytes": 1973
   },
   {
     "slug": "ascii-bench-caliper",
@@ -2004,7 +2004,7 @@
       "label": "string"
     },
     "events": {},
-    "gzipBytes": 1945
+    "gzipBytes": 1986
   },
   {
     "slug": "ascii-circuit-board",
@@ -2544,7 +2544,7 @@
       "label": "string"
     },
     "events": {},
-    "gzipBytes": 1981
+    "gzipBytes": 2023
   },
   {
     "slug": "ascii-diffraction-screen",
@@ -2941,7 +2941,7 @@
       "label": "string"
     },
     "events": {},
-    "gzipBytes": 1902
+    "gzipBytes": 1943
   },
   {
     "slug": "ascii-escapement",
@@ -3815,7 +3815,7 @@
       "label": "string"
     },
     "events": {},
-    "gzipBytes": 1896
+    "gzipBytes": 1938
   },
   {
     "slug": "ascii-folio-ledger",
@@ -4157,7 +4157,7 @@
       "label": "string"
     },
     "events": {},
-    "gzipBytes": 3166
+    "gzipBytes": 3357
   },
   {
     "slug": "ascii-garden-plan",
@@ -5075,7 +5075,7 @@
       "label": "string"
     },
     "events": {},
-    "gzipBytes": 3183
+    "gzipBytes": 3371
   },
   {
     "slug": "ascii-harmonic-stack",
@@ -5861,7 +5861,7 @@
       "label": "string"
     },
     "events": {},
-    "gzipBytes": 3229
+    "gzipBytes": 3423
   },
   {
     "slug": "ascii-kingfisher-perch",
@@ -5956,7 +5956,7 @@
       "label": "string"
     },
     "events": {},
-    "gzipBytes": 1942
+    "gzipBytes": 1984
   },
   {
     "slug": "ascii-library-catalog",
@@ -8303,7 +8303,7 @@
       "label": "string"
     },
     "events": {},
-    "gzipBytes": 1902
+    "gzipBytes": 1944
   },
   {
     "slug": "ascii-plotter-queue",
@@ -8702,7 +8702,7 @@
       "label": "string"
     },
     "events": {},
-    "gzipBytes": 3268
+    "gzipBytes": 3454
   },
   {
     "slug": "ascii-press-wire",
@@ -9997,7 +9997,7 @@
       "label": "string"
     },
     "events": {},
-    "gzipBytes": 3157
+    "gzipBytes": 3346
   },
   {
     "slug": "ascii-rolling-cube",
@@ -10905,7 +10905,7 @@
       "label": "string"
     },
     "events": {},
-    "gzipBytes": 3111
+    "gzipBytes": 3297
   },
   {
     "slug": "ascii-semaphore-pair",
@@ -11127,7 +11127,7 @@
       "label": "string"
     },
     "events": {},
-    "gzipBytes": 1917
+    "gzipBytes": 1960
   },
   {
     "slug": "ascii-shuttle-loom",
@@ -11966,7 +11966,7 @@
       "label": "string"
     },
     "events": {},
-    "gzipBytes": 3189
+    "gzipBytes": 3377
   },
   {
     "slug": "ascii-tea-strainer",
@@ -12084,7 +12084,7 @@
       "label": "string"
     },
     "events": {},
-    "gzipBytes": 3102
+    "gzipBytes": 3289
   },
   {
     "slug": "ascii-tension-sail",
@@ -12803,7 +12803,7 @@
       "label": "string"
     },
     "events": {},
-    "gzipBytes": 3202
+    "gzipBytes": 3389
   },
   {
     "slug": "ascii-vacuum-former",
@@ -13198,7 +13198,7 @@
       "label": "string"
     },
     "events": {},
-    "gzipBytes": 3167
+    "gzipBytes": 3354
   },
   {
     "slug": "ascii-wave-tank",
@@ -13873,7 +13873,7 @@
       "label": "string"
     },
     "events": {},
-    "gzipBytes": 3093
+    "gzipBytes": 3281
   },
   {
     "slug": "ascii-wind-tunnel",
@@ -14325,7 +14325,7 @@
       "label": "string"
     },
     "events": {},
-    "gzipBytes": 3176
+    "gzipBytes": 3360
   },
   {
     "slug": "bar-chart",
@@ -46709,7 +46709,7 @@
       "speed": "number"
     },
     "events": {},
-    "gzipBytes": 5366
+    "gzipBytes": 5358
   },
   {
     "slug": "bubble-wrap-compression",
@@ -50733,7 +50733,7 @@
       "speed": "number"
     },
     "events": {},
-    "gzipBytes": 5268
+    "gzipBytes": 5261
   },
   {
     "slug": "knurled-drum",
@@ -51149,7 +51149,7 @@
       "speed": "number"
     },
     "events": {},
-    "gzipBytes": 5259
+    "gzipBytes": 5251
   },
   {
     "slug": "lenticular-ridges",
@@ -51735,7 +51735,7 @@
       "speed": "number"
     },
     "events": {},
-    "gzipBytes": 5532
+    "gzipBytes": 5518
   },
   {
     "slug": "orbiting-halftone",
@@ -56904,7 +56904,7 @@
       "layout": "\"stub\" | \"stack\" | \"strip\""
     },
     "events": {},
-    "gzipBytes": 1845
+    "gzipBytes": 1849
   },
   {
     "slug": "field-postcard",
@@ -57011,7 +57011,7 @@
       "layout": "\"airmail\" | \"letter\" | \"corner\""
     },
     "events": {},
-    "gzipBytes": 1941
+    "gzipBytes": 1945
   },
   {
     "slug": "kitchen-recipe-slip",
@@ -57126,7 +57126,7 @@
       "layout": "\"counter\" | \"book\" | \"slip\""
     },
     "events": {},
-    "gzipBytes": 2036
+    "gzipBytes": 2039
   },
   {
     "slug": "market-tally",
@@ -57232,7 +57232,7 @@
       "layout": "\"book\" | \"receipt\" | \"board\""
     },
     "events": {},
-    "gzipBytes": 2099
+    "gzipBytes": 2103
   },
   {
     "slug": "printers-colophon",
@@ -57347,7 +57347,7 @@
       "layout": "\"seal\" | \"margin\" | \"foot\""
     },
     "events": {},
-    "gzipBytes": 1825
+    "gzipBytes": 1848
   },
   {
     "slug": "weather-wire",
@@ -57461,7 +57461,7 @@
       "layout": "\"wire\" | \"mast\" | \"dispatch\""
     },
     "events": {},
-    "gzipBytes": 2076
+    "gzipBytes": 2080
   },
   {
     "slug": "accordion",

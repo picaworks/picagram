@@ -2,7 +2,7 @@
 
 > A market ledger pairs written quantities with legible groups of five tally marks.
 
-Category: text-mode. Tags: tally, market, ledger, inventory. Static. Size: 2.0 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
+Category: text-mode. Tags: tally, market, ledger, inventory. Static. Size: 2.1 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
 
 ## Install
 
@@ -486,7 +486,7 @@ function mountPrintedPage<P extends { layout: string }>(
     const page = printedPart("article", "page");
     host.append(page);
     sheet.setRules(`
-      :where(${root}) { display:grid; align-content:center; container-type:inline-size; min-width:0; }
+      :where(${root}) { display:grid; align-content:safe center; container-type:inline-size; min-width:0; }
       ${own} { box-sizing:border-box; width:min(90%,46rem); min-width:0; margin:clamp(1.4rem,5cqi,4rem) auto;
         color:${cssVar("fg")}; --print-mark:${cssVar("accent")}; --print-mono:${GRID_FONT};
         line-height:1.4; overflow-wrap:anywhere; font-family:inherit; }
@@ -720,7 +720,7 @@ var PicaMarketTally = (() => {
       const page = printedPart("article", "page");
       host.append(page);
       sheet.setRules(`
-      :where(${root}) { display:grid; align-content:center; container-type:inline-size; min-width:0; }
+      :where(${root}) { display:grid; align-content:safe center; container-type:inline-size; min-width:0; }
       ${own} { box-sizing:border-box; width:min(90%,46rem); min-width:0; margin:clamp(1.4rem,5cqi,4rem) auto;
         color:${cssVar("fg")}; --print-mark:${cssVar("accent")}; --print-mono:${GRID_FONT};
         line-height:1.4; overflow-wrap:anywhere; font-family:inherit; }

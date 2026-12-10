@@ -1167,7 +1167,7 @@ const fragment = `${STUDY_FIELDS}
   }
 `;
 
-const fallback = `radial-gradient(circle closest-side, transparent 0 3%, ${studyInk(66)} 4% 17%, ${studyInk(28)} 18% 22%, ${studyInk(48)} 23% 47%, ${studyInk(27)} 48% 58%, ${studyInk(63)} 59% 61%, transparent 62%) 40% 50% / min(110vw,118vh) min(110vw,118vh) no-repeat`;
+const fallback = `radial-gradient(circle closest-side, transparent 0 3%, ${studyInk(66)} 4% 17%, ${studyInk(28)} 18% 22%, ${studyInk(48)} 23% 47%, ${studyInk(27)} 48% 58%, ${studyInk(63)} 59% 61%, transparent 62%) 40% 50% / 110% 118% no-repeat`;
 
 export const mount: Mount<BrushedRecordProps> = mountShaderStudy(defaults, createShader, fragment, fallback, (props) => [
   ["single", "album", "acetate"].indexOf(props.form),
@@ -1797,7 +1797,7 @@ float pica_bayer8(ivec2 p) {
     pica_color = pica_tone(max(tone, 0.88 * pickup), mix(u_fg, u_accent, max(pickup, 0.84 * label)), 16.0);
   }
 `;
-  var fallback = `radial-gradient(circle closest-side, transparent 0 3%, ${studyInk(66)} 4% 17%, ${studyInk(28)} 18% 22%, ${studyInk(48)} 23% 47%, ${studyInk(27)} 48% 58%, ${studyInk(63)} 59% 61%, transparent 62%) 40% 50% / min(110vw,118vh) min(110vw,118vh) no-repeat`;
+  var fallback = `radial-gradient(circle closest-side, transparent 0 3%, ${studyInk(66)} 4% 17%, ${studyInk(28)} 18% 22%, ${studyInk(48)} 23% 47%, ${studyInk(27)} 48% 58%, ${studyInk(63)} 59% 61%, transparent 62%) 40% 50% / 110% 118% no-repeat`;
   var mount = mountShaderStudy(defaults, createShader, fragment, fallback, (props) => [
     ["single", "album", "acetate"].indexOf(props.form),
     props.tracks
