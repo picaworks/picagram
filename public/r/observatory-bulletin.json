@@ -2,7 +2,7 @@
   "$schema": "https://ui.shadcn.com/schema/registry-item.json",
   "name": "observatory-bulletin",
   "title": "Observatory Bulletin",
-  "description": "An astronomical field bulletin with an original sky diagram, observing table, equipment notes, and a log disclosure.",
+  "description": "Archived. An astronomical field bulletin with an original sky diagram, observing table, equipment notes, and a log disclosure.",
   "files": [
     {
       "path": "public/react/observatory-bulletin.tsx",
@@ -13,7 +13,8 @@
   "meta": {
     "license": "MIT + Commons Clause",
     "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
-    "credits": []
+    "credits": [],
+    "archived": true
   },
   "categories": [
     "sections"

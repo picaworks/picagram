@@ -16,6 +16,7 @@ export const meta = {
   ],
   "wave": 14,
   "release": "ascii-motion-2026-10-04",
+  "archived": true,
   "animated": false,
   "decorative": false,
   "controls": {

@@ -2,6 +2,8 @@
 
 > A five chapter coastal return narrative with an illustrated route, an intimate reading column, and voyage notes.
 
+Archived from default discovery. Existing files and installation URLs remain available.
+
 Category: sections. Tags: editorial, microsite, cinematic, homeward. Static. Size: 5.6 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
 
 ## Install

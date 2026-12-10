@@ -2,6 +2,8 @@
 
 > An astronomical field bulletin with an original sky diagram, observing table, equipment notes, and a log disclosure.
 
+Archived from default discovery. Existing files and installation URLs remain available.
+
 Category: sections. Tags: publication, one-page, observatory-bulletin. Static. Size: 4.2 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
 
 ## Install

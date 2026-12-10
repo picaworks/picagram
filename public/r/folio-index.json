@@ -2,7 +2,7 @@
   "$schema": "https://ui.shadcn.com/schema/registry-item.json",
   "name": "folio-index",
   "title": "Folio index",
-  "description": "A designer portfolio with a numbered project index, project dossiers, and a practice statement.",
+  "description": "Archived. A designer portfolio with a numbered project index, project dossiers, and a practice statement.",
   "files": [
     {
       "path": "public/react/folio-index.tsx",
@@ -13,7 +13,8 @@
   "meta": {
     "license": "MIT + Commons Clause",
     "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
-    "credits": []
+    "credits": [],
+    "archived": true
   },
   "categories": [
     "sections"

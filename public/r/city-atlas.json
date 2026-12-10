@@ -2,7 +2,7 @@
   "$schema": "https://ui.shadcn.com/schema/registry-item.json",
   "name": "city-atlas",
   "title": "City Atlas",
-  "description": "An urban publication with an original block map, address index and district narratives.",
+  "description": "Archived. An urban publication with an original block map, address index and district narratives.",
   "files": [
     {
       "path": "public/react/city-atlas.tsx",
@@ -13,7 +13,8 @@
   "meta": {
     "license": "MIT + Commons Clause",
     "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
-    "credits": []
+    "credits": [],
+    "archived": true
   },
   "categories": [
     "sections"

@@ -2,6 +2,8 @@
 
 > A designer portfolio with a numbered project index, project dossiers, and a practice statement.
 
+Archived from default discovery. Existing files and installation URLs remain available.
+
 Category: sections. Tags: portfolio, one-page, folio-index. Static. Size: 3.6 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
 
 ## Install

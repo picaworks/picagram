@@ -2,6 +2,8 @@
 
 > A public lecture page with an annotated argument diagram, a thesis, a timed programme, and reservation information.
 
+Archived from default discovery. Existing files and installation URLs remain available.
+
 Category: sections. Tags: publication, one-page, public-lecture. Static. Size: 3.8 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
 
 ## Install

@@ -2,7 +2,7 @@
   "$schema": "https://ui.shadcn.com/schema/registry-item.json",
   "name": "public-lecture",
   "title": "Public Lecture",
-  "description": "A public lecture page with an annotated argument diagram, a thesis, a timed programme, and reservation information.",
+  "description": "Archived. A public lecture page with an annotated argument diagram, a thesis, a timed programme, and reservation information.",
   "files": [
     {
       "path": "public/react/public-lecture.tsx",
@@ -13,7 +13,8 @@
   "meta": {
     "license": "MIT + Commons Clause",
     "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
-    "credits": []
+    "credits": [],
+    "archived": true
   },
   "categories": [
     "sections"

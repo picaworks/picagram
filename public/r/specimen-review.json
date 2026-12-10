@@ -2,7 +2,7 @@
   "$schema": "https://ui.shadcn.com/schema/registry-item.json",
   "name": "specimen-review",
   "title": "Specimen Review",
-  "description": "A science and culture review with an original specimen drawing, comparison table and numbered annotations.",
+  "description": "Archived. A science and culture review with an original specimen drawing, comparison table and numbered annotations.",
   "files": [
     {
       "path": "public/react/specimen-review.tsx",
@@ -13,7 +13,8 @@
   "meta": {
     "license": "MIT + Commons Clause",
     "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
-    "credits": []
+    "credits": [],
+    "archived": true
   },
   "categories": [
     "sections"

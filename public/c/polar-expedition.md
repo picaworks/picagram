@@ -2,6 +2,8 @@
 
 > A polar field notebook with a route topology, specimen annotations, dispatches, and expedition details.
 
+Archived from default discovery. Existing files and installation URLs remain available.
+
 Category: sections. Tags: editorial, microsite, cinematic, polar. Static. Size: 4.5 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
 
 ## Install

@@ -167,7 +167,7 @@
       "name": "ascii-campus-directory",
       "type": "registry:component",
       "title": "Campus directory",
-      "description": "A campus guide with a character site map, department selection and accessible visiting directions.",
+      "description": "Archived. A campus guide with a character site map, department selection and accessible visiting directions.",
       "categories": [
         "ascii"
       ],
@@ -180,7 +180,8 @@
       "meta": {
         "license": "MIT + Commons Clause",
         "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
-        "credits": []
+        "credits": [],
+        "archived": true
       }
     },
     {
@@ -387,7 +388,7 @@
       "name": "ascii-expedition-log",
       "type": "registry:component",
       "title": "Expedition log",
-      "description": "An expedition dossier with an elevation transect, field observations and a working supply checklist.",
+      "description": "Archived. An expedition dossier with an elevation transect, field observations and a working supply checklist.",
       "categories": [
         "ascii"
       ],
@@ -400,7 +401,8 @@
       "meta": {
         "license": "MIT + Commons Clause",
         "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
-        "credits": []
+        "credits": [],
+        "archived": true
       }
     },
     {
@@ -1401,7 +1403,7 @@
       "name": "ascii-terminal-journal",
       "type": "registry:component",
       "title": "ASCII Terminal Journal",
-      "description": "An authored reading page with a text mode masthead, chapter links, margin observations and a field note prompt.",
+      "description": "Archived. An authored reading page with a text mode masthead, chapter links, margin observations and a field note prompt.",
       "categories": [
         "ascii"
       ],
@@ -1414,7 +1416,8 @@
       "meta": {
         "license": "MIT + Commons Clause",
         "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
-        "credits": []
+        "credits": [],
+        "archived": true
       }
     },
     {
@@ -1639,7 +1642,7 @@
       "name": "ascii-workshop-index",
       "type": "registry:component",
       "title": "ASCII Workshop Index",
-      "description": "An open workshop portfolio with character tool studies, a material register, a making sequence and a commission brief.",
+      "description": "Archived. An open workshop portfolio with character tool studies, a material register, a making sequence and a commission brief.",
       "categories": [
         "ascii"
       ],
@@ -1652,7 +1655,8 @@
       "meta": {
         "license": "MIT + Commons Clause",
         "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
-        "credits": []
+        "credits": [],
+        "archived": true
       }
     },
     {
@@ -5363,7 +5367,7 @@
       "name": "city-atlas",
       "type": "registry:component",
       "title": "City Atlas",
-      "description": "An urban publication with an original block map, address index and district narratives.",
+      "description": "Archived. An urban publication with an original block map, address index and district narratives.",
       "categories": [
         "sections"
       ],
@@ -5376,7 +5380,8 @@
       "meta": {
         "license": "MIT + Commons Clause",
         "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
-        "credits": []
+        "credits": [],
+        "archived": true
       }
     },
     {
@@ -5624,7 +5629,7 @@
       "name": "field-dispatch",
       "type": "registry:component",
       "title": "Field Dispatch",
-      "description": "A travel dispatch with an original route diagram, dated telegrams and a field notebook.",
+      "description": "Archived. A travel dispatch with an original route diagram, dated telegrams and a field notebook.",
       "categories": [
         "sections"
       ],
@@ -5637,14 +5642,15 @@
       "meta": {
         "license": "MIT + Commons Clause",
         "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
-        "credits": []
+        "credits": [],
+        "archived": true
       }
     },
     {
       "name": "folio-index",
       "type": "registry:component",
       "title": "Folio index",
-      "description": "A designer portfolio with a numbered project index, project dossiers, and a practice statement.",
+      "description": "Archived. A designer portfolio with a numbered project index, project dossiers, and a practice statement.",
       "categories": [
         "sections"
       ],
@@ -5657,7 +5663,8 @@
       "meta": {
         "license": "MIT + Commons Clause",
         "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
-        "credits": []
+        "credits": [],
+        "archived": true
       }
     },
     {
@@ -5724,7 +5731,7 @@
       "name": "homeward-voyage",
       "type": "registry:component",
       "title": "Homeward Voyage",
-      "description": "A five chapter coastal return narrative with an illustrated route, an intimate reading column, and voyage notes.",
+      "description": "Archived. A five chapter coastal return narrative with an illustrated route, an intimate reading column, and voyage notes.",
       "categories": [
         "sections"
       ],
@@ -5737,7 +5744,8 @@
       "meta": {
         "license": "MIT + Commons Clause",
         "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
-        "credits": []
+        "credits": [],
+        "archived": true
       }
     },
     {
@@ -5984,7 +5992,7 @@
       "name": "observatory-bulletin",
       "type": "registry:component",
       "title": "Observatory Bulletin",
-      "description": "An astronomical field bulletin with an original sky diagram, observing table, equipment notes, and a log disclosure.",
+      "description": "Archived. An astronomical field bulletin with an original sky diagram, observing table, equipment notes, and a log disclosure.",
       "categories": [
         "sections"
       ],
@@ -5997,7 +6005,8 @@
       "meta": {
         "license": "MIT + Commons Clause",
         "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
-        "credits": []
+        "credits": [],
+        "archived": true
       }
     },
     {
@@ -6084,7 +6093,7 @@
       "name": "polar-expedition",
       "type": "registry:component",
       "title": "Polar Expedition",
-      "description": "A polar field notebook with a route topology, specimen annotations, dispatches, and expedition details.",
+      "description": "Archived. A polar field notebook with a route topology, specimen annotations, dispatches, and expedition details.",
       "categories": [
         "sections"
       ],
@@ -6097,7 +6106,8 @@
       "meta": {
         "license": "MIT + Commons Clause",
         "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
-        "credits": []
+        "credits": [],
+        "archived": true
       }
     },
     {
@@ -6132,7 +6142,7 @@
       "name": "public-lecture",
       "type": "registry:component",
       "title": "Public Lecture",
-      "description": "A public lecture page with an annotated argument diagram, a thesis, a timed programme, and reservation information.",
+      "description": "Archived. A public lecture page with an annotated argument diagram, a thesis, a timed programme, and reservation information.",
       "categories": [
         "sections"
       ],
@@ -6145,7 +6155,8 @@
       "meta": {
         "license": "MIT + Commons Clause",
         "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
-        "credits": []
+        "credits": [],
+        "archived": true
       }
     },
     {
@@ -6272,7 +6283,7 @@
       "name": "specimen-review",
       "type": "registry:component",
       "title": "Specimen Review",
-      "description": "A science and culture review with an original specimen drawing, comparison table and numbered annotations.",
+      "description": "Archived. A science and culture review with an original specimen drawing, comparison table and numbered annotations.",
       "categories": [
         "sections"
       ],
@@ -6285,7 +6296,8 @@
       "meta": {
         "license": "MIT + Commons Clause",
         "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
-        "credits": []
+        "credits": [],
+        "archived": true
       }
     },
     {
