@@ -1,0 +1,215 @@
+<!doctype html>
+<!--
+  Pica · Printer’s Colophon · printers-colophon
+  MIT + Commons Clause · https://github.com/rishabbalak/picagram/blob/main/LICENSE.md
+  Docs and credits: https://github.com/rishabbalak/picagram
+-->
+<html lang="en" data-stage="flow">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Printer’s Colophon · Pica</title>
+<style>:root { --pica-accent: #13C4A3; }
+html, body { margin: 0; height: 100%; background: #0a0a0a; color: #f1f1ef; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+@media (prefers-color-scheme: light) { html:not([data-ground]), html:not([data-ground]) body { background: #f1f1ef; color: #0a0a0a; } }
+html[data-ground="paper"], html[data-ground="paper"] body { background: #f1f1ef; color: #0a0a0a; }
+html[data-ground="checker"] body { background: repeating-conic-gradient(#161616 0% 25%, #0a0a0a 0% 50%) 50% / 24px 24px; }
+#pica { width: 100%; height: 100%; }
+html[data-stage="flow"] #pica, html[data-stage="flow"] #root > * { height: auto; min-height: 100vh; }
+.pica-stage { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: clamp(20px, 3.2vw, 40px); }
+.pica-stage #pica { width: auto; height: auto; }
+.pica-stage span#pica, .pica-stage div#pica { display: inline-block; }</style>
+</head>
+<body>
+<div id="pica"></div>
+<script>
+"use strict";
+var PicaPrintersColophon = (() => {
+  var __defProp = Object.defineProperty;
+  var __getOwnPropDesc = Object.getOwnPropertyDescriptor;
+  var __getOwnPropNames = Object.getOwnPropertyNames;
+  var __hasOwnProp = Object.prototype.hasOwnProperty;
+  var __export = (target, all) => {
+    for (var name in all)
+      __defProp(target, name, { get: all[name], enumerable: true });
+  };
+  var __copyProps = (to, from, except, desc) => {
+    if (from && typeof from === "object" || typeof from === "function") {
+      for (let key of __getOwnPropNames(from))
+        if (!__hasOwnProp.call(to, key) && key !== except)
+          __defProp(to, key, { get: () => from[key], enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable });
+    }
+    return to;
+  };
+  var __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);
+
+  // registry/text-mode/printers-colophon/core.ts
+  var core_exports = {};
+  __export(core_exports, {
+    defaults: () => defaults,
+    mount: () => mount
+  });
+
+  // lib/font.ts
+  var GRID_FONT = '"JetBrains Mono", "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace';
+
+  // lib/host.ts
+  function nextSerial() {
+    const g = globalThis;
+    g.__picaSerial = (g.__picaSerial ?? 0) + 1;
+    return g.__picaSerial;
+  }
+  function hostAttributes(host) {
+    const original = /* @__PURE__ */ new Map();
+    const apply = (name, value) => {
+      if (value === null) host.removeAttribute(name);
+      else host.setAttribute(name, value);
+    };
+    return {
+      set(name, value) {
+        if (!original.has(name)) original.set(name, host.getAttribute(name));
+        apply(name, value);
+      },
+      restore() {
+        for (const [name, value] of original) apply(name, value);
+        original.clear();
+      }
+    };
+  }
+  function scope(host) {
+    const id = String(nextSerial());
+    host.setAttribute("data-pica-id", id);
+    const style = document.createElement("style");
+    style.setAttribute("data-pica", "");
+    host.append(style);
+    return {
+      selector: `[data-pica-id="${id}"]`,
+      setRules(css) {
+        style.textContent = css;
+      },
+      destroy() {
+        style.remove();
+        host.removeAttribute("data-pica-id");
+      }
+    };
+  }
+
+  // lib/palette.ts
+  var TOKEN_FALLBACK = {
+    fg: "currentColor",
+    bg: "transparent",
+    accent: "#13C4A3",
+    muted: "color-mix(in srgb, var(--pica-fg, currentColor) 65%, transparent)"
+  };
+  function cssVar(token) {
+    return `var(--pica-${token}, ${TOKEN_FALLBACK[token]})`;
+  }
+
+  // lib/printed-page.ts
+  function printedPart(tag, name, copy) {
+    const element = document.createElement(tag);
+    element.setAttribute("data-pica", "");
+    element.dataset.part = name;
+    if (copy !== void 0) element.textContent = copy;
+    return element;
+  }
+  function mountPrintedPage(defaults2, rules2, compose) {
+    return (host, initial = {}) => {
+      let props = { ...defaults2, ...initial };
+      const attrs = hostAttributes(host);
+      attrs.set("data-pica-id", host.getAttribute("data-pica-id"));
+      const sheet = scope(host);
+      const root = sheet.selector;
+      const own = root + " > article[data-part=page]";
+      const page = printedPart("article", "page");
+      host.append(page);
+      sheet.setRules(`
+      :where(${root}) { display:grid; align-content:center; container-type:inline-size; min-width:0; }
+      ${own} { box-sizing:border-box; width:min(90%,46rem); min-width:0; margin:clamp(1.4rem,5cqi,4rem) auto;
+        color:${cssVar("fg")}; --print-mark:${cssVar("accent")}; --print-mono:${GRID_FONT};
+        line-height:1.4; overflow-wrap:anywhere; font-family:inherit; }
+      ${own} :is(h2,h3,p,pre,dl,dt,dd,ul,ol,address) { margin:0; }
+      ${rules2.replaceAll("&", own)}
+    `);
+      function render() {
+        page.dataset.layout = props.layout;
+        page.replaceChildren();
+        compose(page, props);
+        attrs.set("data-pica-ready", "true");
+      }
+      let mounted = true;
+      render();
+      return {
+        update(next) {
+          if (!mounted) return;
+          props = { ...props, ...next };
+          render();
+        },
+        destroy() {
+          if (!mounted) return;
+          mounted = false;
+          page.remove();
+          sheet.destroy();
+          attrs.restore();
+        }
+      };
+    };
+  }
+
+  // registry/text-mode/printers-colophon/core.ts
+  var defaults = {
+    imprint: "Low Water Press",
+    edition: "First impression",
+    credits: "Set beside the turning basin.\nPrinted on the last clear day of October.",
+    mark: " >< \n/  \\\n\\  /\n >< ",
+    layout: "seal"
+  };
+  var rules = `
+& { max-width:34rem; text-align:center; }
+& pre { color:currentColor; display:inline-block; border-block:2px solid var(--print-mark); padding:.35em .55em; font:700 1.15rem/.94 var(--print-mono); max-width:100%; overflow:auto; }
+& h2 { font:500 clamp(2rem,5.2cqi,3.75rem)/1.09 Georgia,serif; margin:.6rem 0 .25rem; letter-spacing:-.035em; }
+& [data-part=edition] { font:500 .83rem/1.3 var(--print-mono); text-transform:uppercase; letter-spacing:.08em; }
+& [data-part=credits] { margin:.8rem 0 0; font:italic 1.1rem/1.5 Georgia,serif; white-space:pre-line; }
+&[data-layout=margin] { display:grid; grid-template-columns:auto 1fr; align-items:center; gap:1.4rem; text-align:left; }
+&[data-layout=foot] { text-align:left; border-top:1px solid; padding-top:1rem; display:flex; flex-direction:column; align-items:flex-start; }
+&[data-layout=foot] pre { order:2; margin:1rem 0 0; }
+`;
+  var mount = mountPrintedPage(defaults, rules, (page, props) => {
+    const mark = printedPart("pre", "mark", props.mark);
+    mark.setAttribute("aria-hidden", "true");
+    const credit = printedPart("div", "imprint");
+    credit.append(printedPart("h2", "press", props.imprint), printedPart("p", "edition", props.edition), printedPart("p", "credits", props.credits));
+    page.append(mark, credit);
+  });
+  return __toCommonJS(core_exports);
+})();
+
+(function () {
+  var host = document.getElementById("pica");
+  function take(props) {
+    var data = {};
+    for (var key in props) {
+      if (key !== "palette") data[key] = props[key];
+    }
+    var palette = props.palette || {};
+    for (var token in palette) {
+      if (palette[token]) host.style.setProperty("--pica-" + token, palette[token]);
+      else host.style.removeProperty("--pica-" + token);
+    }
+    return data;
+  }
+  var initial = Object.assign({}, {}, window.PICA_PROPS || {});
+  var instance = PicaPrintersColophon.mount(host, take(initial));
+  window.addEventListener("message", function (event) {
+    if (event.source !== window.parent || !event.data) return;
+    if (event.data.type === "pica:props") instance.update(take(event.data.props));
+    if (event.data.type === "pica:ground") {
+      document.documentElement.setAttribute("data-ground", event.data.ground);
+      instance.update({});
+    }
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,397 @@
+<!doctype html>
+<!--
+  Pica · Wind Sock · ascii-wind-sock
+  MIT + Commons Clause · https://github.com/rishabbalak/picagram/blob/main/LICENSE.md
+  Docs and credits: https://github.com/rishabbalak/picagram
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Wind Sock · Pica</title>
+<style>:root { --pica-accent: #13C4A3; }
+html, body { margin: 0; height: 100%; background: #0a0a0a; color: #f1f1ef; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+@media (prefers-color-scheme: light) { html:not([data-ground]), html:not([data-ground]) body { background: #f1f1ef; color: #0a0a0a; } }
+html[data-ground="paper"], html[data-ground="paper"] body { background: #f1f1ef; color: #0a0a0a; }
+html[data-ground="checker"] body { background: repeating-conic-gradient(#161616 0% 25%, #0a0a0a 0% 50%) 50% / 24px 24px; }
+#pica { width: 100%; height: 100%; }
+html[data-stage="flow"] #pica, html[data-stage="flow"] #root > * { height: auto; min-height: 100vh; }
+.pica-stage { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: clamp(20px, 3.2vw, 40px); }
+.pica-stage #pica { width: auto; height: auto; }
+.pica-stage span#pica, .pica-stage div#pica { display: inline-block; }</style>
+</head>
+<body>
+<div id="pica"></div>
+<script>
+"use strict";
+var PicaAsciiWindSock = (() => {
+  var __defProp = Object.defineProperty;
+  var __getOwnPropDesc = Object.getOwnPropertyDescriptor;
+  var __getOwnPropNames = Object.getOwnPropertyNames;
+  var __hasOwnProp = Object.prototype.hasOwnProperty;
+  var __export = (target, all) => {
+    for (var name in all)
+      __defProp(target, name, { get: all[name], enumerable: true });
+  };
+  var __copyProps = (to, from, except, desc) => {
+    if (from && typeof from === "object" || typeof from === "function") {
+      for (let key of __getOwnPropNames(from))
+        if (!__hasOwnProp.call(to, key) && key !== except)
+          __defProp(to, key, { get: () => from[key], enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable });
+    }
+    return to;
+  };
+  var __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);
+
+  // registry/ascii/ascii-wind-sock/core.ts
+  var core_exports = {};
+  __export(core_exports, {
+    defaults: () => defaults,
+    mount: () => mount
+  });
+
+  // lib/font.ts
+  var GRID_FONT = '"JetBrains Mono", "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace';
+
+  // lib/host.ts
+  var unstyled = /* @__PURE__ */ new WeakMap();
+  function styleHost(host, styles) {
+    if (!unstyled.has(host)) unstyled.set(host, !host.hasAttribute("style"));
+    const before = Object.keys(styles).map(
+      (name) => [name, host.style.getPropertyValue(name), host.style.getPropertyPriority(name)]
+    );
+    for (const [name, value] of Object.entries(styles)) host.style.setProperty(name, value);
+    let restored = false;
+    return () => {
+      if (restored) return;
+      restored = true;
+      for (const [name, value, priority] of before) {
+        if (value) host.style.setProperty(name, value, priority);
+        else host.style.removeProperty(name);
+      }
+      if (host.style.length === 0 && unstyled.get(host)) host.removeAttribute("style");
+    };
+  }
+  function hostAttributes(host) {
+    const original = /* @__PURE__ */ new Map();
+    const apply = (name, value) => {
+      if (value === null) host.removeAttribute(name);
+      else host.setAttribute(name, value);
+    };
+    return {
+      set(name, value) {
+        if (!original.has(name)) original.set(name, host.getAttribute(name));
+        apply(name, value);
+      },
+      restore() {
+        for (const [name, value] of original) apply(name, value);
+        original.clear();
+      }
+    };
+  }
+  function layer(host, where, tag = "div") {
+    const el = document.createElement(tag);
+    el.setAttribute("data-pica", "");
+    el.setAttribute("aria-hidden", "true");
+    el.style.cssText = `position:absolute;inset:0;pointer-events:none;z-index:${where === "under" ? -1 : 1}`;
+    const styles = {};
+    if (getComputedStyle(host).position === "static") styles.position = "relative";
+    if (where === "under") styles.isolation = "isolate";
+    const restore = styleHost(host, styles);
+    if (where === "under") host.prepend(el);
+    else host.append(el);
+    return {
+      el,
+      remove() {
+        el.remove();
+        restore();
+      }
+    };
+  }
+
+  // lib/palette.ts
+  var TOKEN_FALLBACK = {
+    fg: "currentColor",
+    bg: "transparent",
+    accent: "#13C4A3",
+    muted: "color-mix(in srgb, var(--pica-fg, currentColor) 65%, transparent)"
+  };
+  function cssVar(token) {
+    return `var(--pica-${token}, ${TOKEN_FALLBACK[token]})`;
+  }
+
+  // lib/glyph-grid.ts
+  var measurer;
+  function advanceOf(fontFamily) {
+    if (measurer === void 0) measurer = document.createElement("canvas").getContext("2d");
+    if (!measurer) return 0.6;
+    measurer.font = `100px ${fontFamily}`;
+    return measurer.measureText("M").width / 100 || 0.6;
+  }
+  function measureCell(fontFamily, fontSize, lineHeight) {
+    return { w: fontSize * advanceOf(fontFamily), h: Math.max(1, Math.round(fontSize * lineHeight)) };
+  }
+
+  // lib/loop.ts
+  var MAX_STEP_MS = 100;
+  function createLoop(options) {
+    const { el, frame } = options;
+    let state = { paused: options.paused, time: options.time, fps: options.fps, still: options.still };
+    let t = 0;
+    let last = 0;
+    let raf = 0;
+    let onScreen = true;
+    let tabVisible = typeof document === "undefined" || document.visibilityState !== "hidden";
+    const motionQuery = typeof matchMedia === "function" ? matchMedia("(prefers-reduced-motion: reduce)") : null;
+    let reduced = motionQuery?.matches ?? false;
+    const animating = () => !state.paused && state.time === null && !reduced && onScreen && tabVisible;
+    const heldTime = () => state.time !== null ? state.time : reduced ? state.still : t;
+    function tick(now) {
+      raf = 0;
+      if (!animating()) return;
+      if (last === 0) last = now;
+      const elapsed = now - last;
+      if (elapsed >= 1e3 / Math.max(1, state.fps) - 1) {
+        t += Math.min(elapsed, MAX_STEP_MS);
+        last = now;
+        frame(t, reduced);
+      }
+      raf = requestAnimationFrame(tick);
+    }
+    function sync(drawHeld) {
+      const go = animating();
+      if (go && raf === 0) {
+        last = 0;
+        raf = requestAnimationFrame(tick);
+      } else if (!go && raf !== 0) {
+        cancelAnimationFrame(raf);
+        raf = 0;
+      }
+      if (!go && drawHeld) frame(heldTime(), reduced);
+    }
+    const observer = typeof IntersectionObserver === "function" ? new IntersectionObserver((entries) => {
+      const entry = entries[entries.length - 1];
+      onScreen = entry ? entry.isIntersecting : true;
+      sync(false);
+    }) : null;
+    observer?.observe(el);
+    const onVisibility = () => {
+      tabVisible = document.visibilityState !== "hidden";
+      sync(false);
+    };
+    if (typeof document !== "undefined") document.addEventListener("visibilitychange", onVisibility);
+    const onMotion = () => {
+      reduced = motionQuery?.matches ?? false;
+      sync(true);
+    };
+    motionQuery?.addEventListener("change", onMotion);
+    frame(heldTime(), reduced);
+    sync(false);
+    return {
+      update(next) {
+        const timeChanged = next.time !== void 0 && next.time !== state.time;
+        state = { ...state, ...next };
+        if (state.time !== null) t = state.time;
+        sync(timeChanged || next.paused !== void 0 || next.still !== void 0);
+      },
+      redraw() {
+        frame(heldTime(), reduced);
+      },
+      get reduced() {
+        return reduced;
+      },
+      destroy() {
+        if (raf !== 0) cancelAnimationFrame(raf);
+        raf = 0;
+        observer?.disconnect();
+        if (typeof document !== "undefined") document.removeEventListener("visibilitychange", onVisibility);
+        motionQuery?.removeEventListener("change", onMotion);
+      }
+    };
+  }
+
+  // lib/ascii-almanac.ts
+  var ALMANAC_WIDTH = 48;
+  var ALMANAC_HEIGHT = 20;
+  function almanacMount(initialProps, draw2) {
+    return (host, initial = {}) => {
+      let props = { ...initialProps, ...initial };
+      const attributes = hostAttributes(host);
+      const holder = layer(host, "over");
+      holder.el.style.display = "grid";
+      holder.el.style.placeItems = "center";
+      const pre = document.createElement("pre");
+      pre.setAttribute("data-pica", "");
+      pre.setAttribute("data-part", "art");
+      pre.style.cssText = "margin:0;white-space:pre;line-height:1;pointer-events:auto;user-select:text;font-variant-ligatures:none;-webkit-text-size-adjust:100%";
+      pre.style.fontFamily = GRID_FONT;
+      pre.style.color = cssVar("fg");
+      pre.style.width = ALMANAC_WIDTH + "ch";
+      holder.el.append(pre);
+      const cells = new Int16Array(ALMANAC_WIDTH * ALMANAC_HEIGHT);
+      function write(x, y, text, accent = false) {
+        const start = Math.round(x);
+        const row = Math.round(y);
+        if (row < 0 || row >= ALMANAC_HEIGHT) return;
+        for (let i = Math.max(0, -start); i < Math.min(text.length, ALMANAC_WIDTH - start); i++) {
+          const code = text.charCodeAt(i);
+          cells[row * ALMANAC_WIDTH + start + i] = code === 32 ? 0 : accent ? -code : code;
+        }
+      }
+      const page = {
+        write,
+        stamp(x, y, lines, accent) {
+          lines.forEach((text, row) => write(x, y + row, text, accent));
+        },
+        line(x1, y1, x2, y2, mark, accent) {
+          const steps = Math.max(1, Math.ceil(Math.max(Math.abs(x2 - x1), Math.abs(y2 - y1))));
+          for (let i = 0; i <= steps; i++) write(x1 + (x2 - x1) * i / steps, y1 + (y2 - y1) * i / steps, mark, accent);
+        }
+      };
+      const previous = new Int16Array(cells.length);
+      const rows = Array.from({ length: ALMANAC_HEIGHT }, (_, index) => {
+        const row = document.createElement("span");
+        row.setAttribute("data-pica", "");
+        pre.append(row);
+        if (index < ALMANAC_HEIGHT - 1) pre.append("\n");
+        return row;
+      });
+      const advance = measureCell(GRID_FONT, 100, 1).w / 100;
+      function fit() {
+        const fontSize = Math.min(32, (host.clientWidth - 12) / (ALMANAC_WIDTH * advance), (host.clientHeight - 12) / ALMANAC_HEIGHT);
+        pre.style.fontSize = Math.max(1, fontSize) + "px";
+      }
+      function describe() {
+        const label = props.label.trim();
+        attributes.set("role", label ? "img" : null);
+        attributes.set("aria-label", label || null);
+        attributes.set("aria-hidden", label ? null : "true");
+      }
+      function frame(ms) {
+        cells.fill(0);
+        const rate = Number.isFinite(props.speed) ? Math.max(0.25, Math.min(2, props.speed)) : 1;
+        const phase = Number.isFinite(props.seed) ? (Math.trunc(props.seed) - 1) % 97 * 0.19 : 0;
+        draw2(page, props, Math.max(0, ms) * 1e-3 * rate + Math.abs(phase));
+        rows.forEach((row, y) => {
+          const start = y * ALMANAC_WIDTH;
+          const band = cells.subarray(start, start + ALMANAC_WIDTH);
+          if (band.every((value, x) => value === previous[start + x])) return;
+          previous.set(band, start);
+          let end = band.length;
+          while (end > 0 && band[end - 1] === 0) end--;
+          const runs = [];
+          for (let x = 0; x < end; ) {
+            const accent = (band[x] ?? 0) < 0;
+            let text = "";
+            do {
+              text += String.fromCharCode(Math.abs(band[x++] ?? 0) || 32);
+            } while (x < end && (band[x] ?? 0) < 0 === accent);
+            if (accent) {
+              const span = document.createElement("span");
+              span.setAttribute("data-pica", "");
+              span.style.color = cssVar("accent");
+              span.textContent = text;
+              runs.push(span);
+            } else {
+              runs.push(text);
+            }
+          }
+          row.replaceChildren(...runs);
+        });
+      }
+      fit();
+      describe();
+      const resize = new ResizeObserver(fit);
+      resize.observe(host);
+      const loop = createLoop({ el: host, paused: props.paused, time: props.time, fps: 16, still: 900, frame });
+      attributes.set("data-pica-ready", "true");
+      let active = true;
+      return {
+        update(next) {
+          if (!active) return;
+          props = { ...props, ...next };
+          describe();
+          loop.update({ paused: props.paused, time: props.time });
+          loop.redraw();
+        },
+        destroy() {
+          if (!active) return;
+          active = false;
+          resize.disconnect();
+          loop.destroy();
+          holder.remove();
+          attributes.restore();
+        }
+      };
+    };
+  }
+
+  // registry/ascii/ascii-wind-sock/core.ts
+  var defaults = {
+    scene: "breeze",
+    speed: 1,
+    label: "A striped fabric wind sock lifts and folds around its mast.",
+    paused: false,
+    time: null,
+    seed: 1
+  };
+  function draw(page, props, t) {
+    const mast = 9;
+    const slack = props.scene === "lull";
+    const gale = props.scene === "gale";
+    page.stamp(mast - 2, 1, ["  o", " _|_", "  |"]);
+    page.line(mast, 5, mast, 17, "|");
+    page.line(mast + 1, 5, mast + 1, 17, "|");
+    page.stamp(mast - 5, 17, ["    /||\\", "___/_||_\\___"]);
+    page.line(mast, 3, 14, 4, "-");
+    page.line(mast, 7, 14, 6, "-");
+    const length = slack ? 16 : gale ? 31 : 25;
+    for (let i = 0; i <= length; i++) {
+      const u = i / length;
+      const wave = u * Math.sin(t * 3.8 - 6 * u) + 0.45 * u * Math.sin(t * 6 - 12 * u);
+      const drop = (slack ? 9 : gale ? 0.65 : 4.5) * Math.pow(u, 1.4);
+      const center = 5.4 + wave + drop;
+      const radius = 2.9 - 1.65 * u;
+      const top = Math.round(center - radius);
+      const bottom = Math.round(center + radius);
+      const stripe = Math.floor(u * 7) % 2 === 0;
+      for (let y = top; y <= bottom; y++) {
+        if (y === top || y === bottom) page.write(14 + i, y, i === 0 ? "(" : i === length ? ")" : "_", stripe);
+        else if (i === 0 || i === length) page.write(14 + i, y, "|");
+        else if (stripe) page.write(14 + i, y, "/", true);
+      }
+    }
+  }
+  var mount = almanacMount(defaults, draw);
+  return __toCommonJS(core_exports);
+})();
+
+(function () {
+  var host = document.getElementById("pica");
+  function take(props) {
+    var data = {};
+    for (var key in props) {
+      if (key !== "palette") data[key] = props[key];
+    }
+    var palette = props.palette || {};
+    for (var token in palette) {
+      if (palette[token]) host.style.setProperty("--pica-" + token, palette[token]);
+      else host.style.removeProperty("--pica-" + token);
+    }
+    return data;
+  }
+  var initial = Object.assign({}, {}, window.PICA_PROPS || {});
+  var instance = PicaAsciiWindSock.mount(host, take(initial));
+  window.addEventListener("message", function (event) {
+    if (event.source !== window.parent || !event.data) return;
+    if (event.data.type === "pica:props") instance.update(take(event.data.props));
+    if (event.data.type === "pica:ground") {
+      document.documentElement.setAttribute("data-ground", event.data.ground);
+      instance.update({});
+    }
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,219 @@
+<!doctype html>
+<!--
+  Pica · Field Postcard · field-postcard
+  MIT + Commons Clause · https://github.com/rishabbalak/picagram/blob/main/LICENSE.md
+  Docs and credits: https://github.com/rishabbalak/picagram
+-->
+<html lang="en" data-stage="flow">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Field Postcard · Pica</title>
+<style>:root { --pica-accent: #13C4A3; }
+html, body { margin: 0; height: 100%; background: #0a0a0a; color: #f1f1ef; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+@media (prefers-color-scheme: light) { html:not([data-ground]), html:not([data-ground]) body { background: #f1f1ef; color: #0a0a0a; } }
+html[data-ground="paper"], html[data-ground="paper"] body { background: #f1f1ef; color: #0a0a0a; }
+html[data-ground="checker"] body { background: repeating-conic-gradient(#161616 0% 25%, #0a0a0a 0% 50%) 50% / 24px 24px; }
+#pica { width: 100%; height: 100%; }
+html[data-stage="flow"] #pica, html[data-stage="flow"] #root > * { height: auto; min-height: 100vh; }
+.pica-stage { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: clamp(20px, 3.2vw, 40px); }
+.pica-stage #pica { width: auto; height: auto; }
+.pica-stage span#pica, .pica-stage div#pica { display: inline-block; }</style>
+</head>
+<body>
+<div id="pica"></div>
+<script>
+"use strict";
+var PicaFieldPostcard = (() => {
+  var __defProp = Object.defineProperty;
+  var __getOwnPropDesc = Object.getOwnPropertyDescriptor;
+  var __getOwnPropNames = Object.getOwnPropertyNames;
+  var __hasOwnProp = Object.prototype.hasOwnProperty;
+  var __export = (target, all) => {
+    for (var name in all)
+      __defProp(target, name, { get: all[name], enumerable: true });
+  };
+  var __copyProps = (to, from, except, desc) => {
+    if (from && typeof from === "object" || typeof from === "function") {
+      for (let key of __getOwnPropNames(from))
+        if (!__hasOwnProp.call(to, key) && key !== except)
+          __defProp(to, key, { get: () => from[key], enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable });
+    }
+    return to;
+  };
+  var __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);
+
+  // registry/text-mode/field-postcard/core.ts
+  var core_exports = {};
+  __export(core_exports, {
+    defaults: () => defaults,
+    mount: () => mount
+  });
+
+  // lib/font.ts
+  var GRID_FONT = '"JetBrains Mono", "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace';
+
+  // lib/host.ts
+  function nextSerial() {
+    const g = globalThis;
+    g.__picaSerial = (g.__picaSerial ?? 0) + 1;
+    return g.__picaSerial;
+  }
+  function hostAttributes(host) {
+    const original = /* @__PURE__ */ new Map();
+    const apply = (name, value) => {
+      if (value === null) host.removeAttribute(name);
+      else host.setAttribute(name, value);
+    };
+    return {
+      set(name, value) {
+        if (!original.has(name)) original.set(name, host.getAttribute(name));
+        apply(name, value);
+      },
+      restore() {
+        for (const [name, value] of original) apply(name, value);
+        original.clear();
+      }
+    };
+  }
+  function scope(host) {
+    const id = String(nextSerial());
+    host.setAttribute("data-pica-id", id);
+    const style = document.createElement("style");
+    style.setAttribute("data-pica", "");
+    host.append(style);
+    return {
+      selector: `[data-pica-id="${id}"]`,
+      setRules(css) {
+        style.textContent = css;
+      },
+      destroy() {
+        style.remove();
+        host.removeAttribute("data-pica-id");
+      }
+    };
+  }
+
+  // lib/palette.ts
+  var TOKEN_FALLBACK = {
+    fg: "currentColor",
+    bg: "transparent",
+    accent: "#13C4A3",
+    muted: "color-mix(in srgb, var(--pica-fg, currentColor) 65%, transparent)"
+  };
+  function cssVar(token) {
+    return `var(--pica-${token}, ${TOKEN_FALLBACK[token]})`;
+  }
+
+  // lib/printed-page.ts
+  function printedPart(tag, name, copy) {
+    const element = document.createElement(tag);
+    element.setAttribute("data-pica", "");
+    element.dataset.part = name;
+    if (copy !== void 0) element.textContent = copy;
+    return element;
+  }
+  function mountPrintedPage(defaults2, rules2, compose) {
+    return (host, initial = {}) => {
+      let props = { ...defaults2, ...initial };
+      const attrs = hostAttributes(host);
+      attrs.set("data-pica-id", host.getAttribute("data-pica-id"));
+      const sheet = scope(host);
+      const root = sheet.selector;
+      const own = root + " > article[data-part=page]";
+      const page = printedPart("article", "page");
+      host.append(page);
+      sheet.setRules(`
+      :where(${root}) { display:grid; align-content:center; container-type:inline-size; min-width:0; }
+      ${own} { box-sizing:border-box; width:min(90%,46rem); min-width:0; margin:clamp(1.4rem,5cqi,4rem) auto;
+        color:${cssVar("fg")}; --print-mark:${cssVar("accent")}; --print-mono:${GRID_FONT};
+        line-height:1.4; overflow-wrap:anywhere; font-family:inherit; }
+      ${own} :is(h2,h3,p,pre,dl,dt,dd,ul,ol,address) { margin:0; }
+      ${rules2.replaceAll("&", own)}
+    `);
+      function render() {
+        page.dataset.layout = props.layout;
+        page.replaceChildren();
+        compose(page, props);
+        attrs.set("data-pica-ready", "true");
+      }
+      let mounted = true;
+      render();
+      return {
+        update(next) {
+          if (!mounted) return;
+          props = { ...props, ...next };
+          render();
+        },
+        destroy() {
+          if (!mounted) return;
+          mounted = false;
+          page.remove();
+          sheet.destroy();
+          attrs.restore();
+        }
+      };
+    };
+  }
+
+  // registry/text-mode/field-postcard/core.ts
+  var defaults = {
+    place: "South Jetty",
+    message: "The wind moved the dunes again. We followed yesterday’s fence until it disappeared under the sand.\n\nBack on the evening boat,\nM.",
+    address: "E. Mora\n14 Basin Road\nNorth Reach",
+    layout: "airmail"
+  };
+  var rules = `
+& { border:1px solid currentColor; padding:clamp(1rem,4cqi,2.5rem); display:grid; gap:1.5rem; font-family:Georgia,serif; }
+& header { display:flex; justify-content:space-between; align-items:center; gap:1rem; border-bottom:1px solid; padding-bottom:.85rem; }
+& h2 { font:italic 500 clamp(2rem,4.8cqi,4rem)/1 Georgia,serif; }
+& pre { flex:none; font:600 .83rem/1 var(--print-mono); outline:2px dotted var(--print-mark); outline-offset:4px; }
+& section { display:grid; grid-template-columns:1.35fr 1fr; gap:1.3rem; }
+& p { white-space:pre-line; font-size:clamp(1.05rem,2.1cqi,1.45rem); }
+& address { align-self:center; border-inline-start:1px solid; padding-inline-start:1rem; line-height:1.9; white-space:pre-line; font:500 .95rem/1.9 var(--print-mono); }
+&[data-layout=letter] section { grid-template-columns:1fr; }
+&[data-layout=letter] address { border:0; border-top:1px solid; padding:.7rem 0 0; }
+&[data-layout=corner] header { order:2; border:0; border-top:1px solid; padding:1rem 0 0; }
+@container (max-width:460px) { & section { grid-template-columns:1fr; } & address { padding-inline-start:.75rem; } }
+`;
+  var mount = mountPrintedPage(defaults, rules, (page, props) => {
+    const head = printedPart("header", "postmark");
+    const stamp = printedPart("pre", "stamp", "  /|  \n /_|  \n~~~~~~");
+    stamp.setAttribute("aria-hidden", "true");
+    head.append(printedPart("h2", "place", props.place), stamp);
+    const sides = printedPart("section", "sides");
+    sides.append(printedPart("p", "message", props.message), printedPart("address", "address", props.address));
+    page.append(head, sides);
+  });
+  return __toCommonJS(core_exports);
+})();
+
+(function () {
+  var host = document.getElementById("pica");
+  function take(props) {
+    var data = {};
+    for (var key in props) {
+      if (key !== "palette") data[key] = props[key];
+    }
+    var palette = props.palette || {};
+    for (var token in palette) {
+      if (palette[token]) host.style.setProperty("--pica-" + token, palette[token]);
+      else host.style.removeProperty("--pica-" + token);
+    }
+    return data;
+  }
+  var initial = Object.assign({}, {}, window.PICA_PROPS || {});
+  var instance = PicaFieldPostcard.mount(host, take(initial));
+  window.addEventListener("message", function (event) {
+    if (event.source !== window.parent || !event.data) return;
+    if (event.data.type === "pica:props") instance.update(take(event.data.props));
+    if (event.data.type === "pica:ground") {
+      document.documentElement.setAttribute("data-ground", event.data.ground);
+      instance.update({});
+    }
+  });
+})();
+</script>
+</body>
+</html>

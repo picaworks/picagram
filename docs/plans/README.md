@@ -19,3 +19,4 @@ How to add a plan: write it as `docs/plans/YYYY-MM-DD-<slug>.md`, get it approve
 | `2026-11-15-pixel-worlds.md` | Requested in chat: twenty four original pixel worlds across nature, cities and infrastructure, with isolated authors and integration review |
 | `2026-12-09-fieldwork.md` | Approved in chat: twenty four designs across pixel worlds, ASCII and WebGL, starting with six prototypes |
 | `2026-12-09-small-works.md` | Approved in chat: twenty four designs across pixel worlds, ASCII, WebGL and reusable page assets |
+| `2026-12-10-almanac.md` | Fifty designs across animated and printable ASCII, pixel scenes, WebGL and editorial pieces |

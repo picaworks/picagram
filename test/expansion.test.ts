@@ -28,9 +28,14 @@ describe("standalone first mount", () => {
 });
 
 describe("release filters", () => {
-  it("selects the current Small Works batch", () => {
-    expect(CURRENT_RELEASE).toBe("small-works-2026-12-09");
+  it("selects the fifty Almanac designs and keeps previous batches addressable", () => {
+    const batch = items.filter((entry) => entry.release === CURRENT_RELEASE);
+    expect(CURRENT_RELEASE).toBe("almanac-2026-12-10");
+    expect(new Set(batch.map((entry) => entry.slug)).size).toBe(50);
+    expect(batch.filter((entry) => entry.animated)).toHaveLength(36);
+    expect(batch.every((entry) => entry.presets?.length === 3 && entry.wave === 23)).toBe(true);
     expect(readRelease(CURRENT_RELEASE)).toBe(CURRENT_RELEASE);
+    expect(readRelease("small-works-2026-12-09")).toBe("small-works-2026-12-09");
   });
   const item: CatalogItem = { ...items[0]!, slug: "test-section", title: "Forum Rome", description: "Civic exhibition.", release: CURRENT_RELEASE, category: "sections", facets: ["static", "text"], tags: ["rome"] };
   it("composes batch, search, facets and category", () => {

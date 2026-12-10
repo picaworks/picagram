@@ -18,6 +18,10 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Bellows Camera (`ascii-bellows-camera`)
+
+Original to Picagram.
+
 ## Bench Caliper (`ascii-bench-caliper`)
 
 Original to Picagram.
@@ -54,6 +58,10 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Chambered Nautilus (`ascii-chambered-nautilus`)
+
+Original to Picagram.
+
 ## Circuit Board (`ascii-circuit-board`)
 
 Original to Picagram.
@@ -66,11 +74,19 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Cut Pomegranate (`ascii-cut-pomegranate`)
+
+Original to Picagram.
+
 ## ASCII Diffraction Screen (`ascii-diffraction-screen`)
 
 Original to Picagram.
 
 ## ASCII Elastic Membrane (`ascii-elastic-membrane`)
+
+Original to Picagram.
+
+## Enamel Kettle (`ascii-enamel-kettle`)
 
 Original to Picagram.
 
@@ -94,11 +110,19 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Folding Ruler (`ascii-folding-ruler`)
+
+Original to Picagram.
+
 ## ASCII Folio Ledger (`ascii-folio-ledger`)
 
 Original to Picagram.
 
 ## ASCII Fretboard (`ascii-fretboard`)
+
+Original to Picagram.
+
+## Funicular Crossing (`ascii-funicular-crossing`)
 
 Original to Picagram.
 
@@ -122,6 +146,10 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Handcar (`ascii-handcar`)
+
+Original to Picagram.
+
 ## ASCII Harmonic Stack (`ascii-harmonic-stack`)
 
 Original to Picagram.
@@ -141,6 +169,14 @@ Original to Picagram.
 - Technique from [Ditherpunk](https://surma.dev/things/ditherpunk/) by Surma (Article).
 
 ## Isometric room (`ascii-isometric-room`)
+
+Original to Picagram.
+
+## Jellyfish Bell (`ascii-jellyfish-bell`)
+
+Original to Picagram.
+
+## Kingfisher Perch (`ascii-kingfisher-perch`)
 
 Original to Picagram.
 
@@ -204,6 +240,10 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Pine Cone (`ascii-pine-cone`)
+
+Original to Picagram.
+
 ## Plotter Queue (`ascii-plotter-queue`)
 
 Original to Picagram.
@@ -211,6 +251,10 @@ Original to Picagram.
 ## ASCII Pointer Ripple (`ascii-pointer-ripple`)
 
 - Technique from [play.core](https://github.com/ertdfgcvb/play.core) by Andreas Gysin (Apache-2.0).
+
+## Potter's Wheel (`ascii-potters-wheel`)
+
+Original to Picagram.
 
 ## ASCII Press Wire (`ascii-press-wire`)
 
@@ -248,6 +292,10 @@ Original to Picagram.
 
 Original to Picagram.
 
+## River Gauge (`ascii-river-gauge`)
+
+Original to Picagram.
+
 ## ASCII Rolling Cube (`ascii-rolling-cube`)
 
 Original to Picagram.
@@ -268,7 +316,15 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Seed Parachutes (`ascii-seed-parachutes`)
+
+Original to Picagram.
+
 ## Semaphore Pair (`ascii-semaphore-pair`)
+
+Original to Picagram.
+
+## Sewing Machine (`ascii-sewing-machine`)
 
 Original to Picagram.
 
@@ -289,6 +345,14 @@ Original to Picagram.
 Original to Picagram.
 
 ## ASCII String Modes (`ascii-string-modes`)
+
+Original to Picagram.
+
+## Swallows on Wire (`ascii-swallows-on-wire`)
+
+Original to Picagram.
+
+## Tea Strainer (`ascii-tea-strainer`)
 
 Original to Picagram.
 
@@ -313,6 +377,10 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Umbrella Drip (`ascii-umbrella-drip`)
+
+Original to Picagram.
+
 ## Vacuum Former (`ascii-vacuum-former`)
 
 Original to Picagram.
@@ -321,6 +389,10 @@ Original to Picagram.
 
 - Technique from [play.core](https://github.com/ertdfgcvb/play.core) by Andreas Gysin (Apache-2.0).
 - Technique from [ascii-camera](https://github.com/idevelop/ascii-camera) by Andrei Gheorghe (MIT).
+
+## Walking Compass (`ascii-walking-compass`)
+
+Original to Picagram.
 
 ## ASCII Wave Tank (`ascii-wave-tank`)
 
@@ -334,11 +406,19 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Wind Sock (`ascii-wind-sock`)
+
+Original to Picagram.
+
 ## ASCII Wind Tunnel (`ascii-wind-tunnel`)
 
 Original to Picagram.
 
 ## ASCII Workshop Index (`ascii-workshop-index`)
+
+Original to Picagram.
+
+## Zoetrope Drum (`ascii-zoetrope-drum`)
 
 Original to Picagram.
 
@@ -776,7 +856,15 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Apple Cider Mill (`pixel-apple-cider-mill`)
+
+Original to Picagram.
+
 ## Basalt Crater (`pixel-basalt-crater`)
+
+Original to Picagram.
+
+## Courier Kiosk (`pixel-courier-kiosk`)
 
 Original to Picagram.
 
@@ -785,6 +873,14 @@ Original to Picagram.
 Original to Picagram.
 
 ## Fern Log (`pixel-fern-log`)
+
+Original to Picagram.
+
+## Fire Lookout (`pixel-fire-lookout`)
+
+Original to Picagram.
+
+## Funfair Wheel (`pixel-funfair-wheel`)
 
 Original to Picagram.
 
@@ -800,11 +896,35 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Lava Tube (`pixel-lava-tube`)
+
+Original to Picagram.
+
 ## Lily Pond (`pixel-lily-pond`)
 
 Original to Picagram.
 
+## Linen Yard (`pixel-linen-yard`)
+
+Original to Picagram.
+
+## Observatory Dome (`pixel-observatory-dome`)
+
+Original to Picagram.
+
+## Rooftop Apiary (`pixel-rooftop-apiary`)
+
+Original to Picagram.
+
 ## Salmon Ladder (`pixel-salmon-ladder`)
+
+Original to Picagram.
+
+## Sandhill Roost (`pixel-sandhill-roost`)
+
+Original to Picagram.
+
+## Seaplane Slip (`pixel-seaplane-slip`)
 
 Original to Picagram.
 
@@ -817,6 +937,14 @@ Original to Picagram.
 Original to Picagram.
 
 ## Tidal Shelf (`pixel-tidal-shelf`)
+
+Original to Picagram.
+
+## Tollbooth (`pixel-tollbooth`)
+
+Original to Picagram.
+
+## Tug and Barge (`pixel-tug-and-barge`)
 
 Original to Picagram.
 
@@ -1242,6 +1370,10 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Amber Inclusion (`amber-inclusion`)
+
+Original to Picagram.
+
 ## Aurora (`aurora`)
 
 - Technique from [Simulating the aurora](https://doi.org/10.1002/vis.304) by Gladimir V. G. Baranoski et al. (Paper).
@@ -1261,6 +1393,10 @@ Original to Picagram.
 Original to Picagram.
 
 ## Brushed Alloy (`brushed-alloy`)
+
+Original to Picagram.
+
+## Brushed Record (`brushed-record`)
 
 Original to Picagram.
 
@@ -1306,6 +1442,10 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Diffraction Spokes (`diffraction-spokes`)
+
+Original to Picagram.
+
 ## End Grain (`end-grain`)
 
 Original to Picagram.
@@ -1326,7 +1466,15 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Folded Fanlight (`folded-fanlight`)
+
+Original to Picagram.
+
 ## Folded Vellum (`folded-vellum`)
+
+Original to Picagram.
+
+## Fresnel Steps (`fresnel-steps`)
 
 Original to Picagram.
 
@@ -1354,11 +1502,23 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Ink Marbling Comb (`ink-marbling-comb`)
+
+Original to Picagram.
+
+## Iris Diaphragm (`iris-diaphragm`)
+
+Original to Picagram.
+
 ## Knurled Drum (`knurled-drum`)
 
 Original to Picagram.
 
 ## Laminate Edge (`laminate-edge`)
+
+Original to Picagram.
+
+## Lenslet Page (`lenslet-page`)
 
 Original to Picagram.
 
@@ -1376,6 +1536,10 @@ Original to Picagram.
 - Technique from [Domain warping](https://iquilezles.org/articles/warp/) by Inigo Quilez (Article).
 - Technique from [Improving Noise](https://mrl.cs.nyu.edu/~perlin/paper445.pdf) by Ken Perlin (Paper).
 - Technique from [Ordered dithering](https://en.wikipedia.org/wiki/Ordered_dithering) by Wikipedia (Algorithm, no code).
+
+## Moving Sundial (`moving-sundial`)
+
+Original to Picagram.
 
 ## Orbiting Halftone (`orbiting-halftone`)
 
@@ -1418,6 +1582,10 @@ Original to Picagram.
 
 - Technique from [Simulating Ocean Water](https://jtessen.people.clemson.edu/reports/papers_files/coursenotes2004.pdf) by Jerry Tessendorf (Course notes).
 
+## Salt Terraces (`salt-terraces`)
+
+Original to Picagram.
+
 ## Sand Ripples (`sand-ripples`)
 
 Original to Picagram.
@@ -1447,6 +1615,10 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Soap Bubble Neck (`soap-bubble-neck`)
+
+Original to Picagram.
+
 ## Soap Film Drain (`soap-film-drain`)
 
 Original to Picagram.
@@ -1460,6 +1632,10 @@ Original to Picagram.
 Original to Picagram.
 
 ## Terraced Blocks (`terraced-blocks`)
+
+Original to Picagram.
+
+## Tide Polished Pebble (`tide-polished-pebble`)
 
 Original to Picagram.
 
@@ -1515,6 +1691,30 @@ Original to Picagram.
 
 - Technique from [Braille Patterns, Unicode block U+2800](https://en.wikipedia.org/wiki/Braille_Patterns) by Wikipedia (Reference, no code).
 - Technique from [Ditherpunk](https://surma.dev/things/ditherpunk/) by Surma (Article).
+
+## Ferry Transfer (`ferry-transfer`)
+
+Original to Picagram.
+
+## Field Postcard (`field-postcard`)
+
+Original to Picagram.
+
+## Kitchen Recipe Slip (`kitchen-recipe-slip`)
+
+Original to Picagram.
+
+## Market Tally (`market-tally`)
+
+Original to Picagram.
+
+## Printer’s Colophon (`printers-colophon`)
+
+Original to Picagram.
+
+## Weather Wire (`weather-wire`)
+
+Original to Picagram.
 
 ## Accordion (`accordion`)
 

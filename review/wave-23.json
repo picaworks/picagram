@@ -1,0 +1,252 @@
+{
+  "ascii-bellows-camera": {
+    "decision": "keep",
+    "note": "The zigzag bellows separate the two standards. The round lens study makes a good facing print.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "ascii-chambered-nautilus": {
+    "decision": "keep",
+    "note": "The spiral is legible in a single ink. Enlarging the radial chamber walls gives the detail view a different silhouette.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "ascii-cut-pomegranate": {
+    "decision": "keep",
+    "note": "The crown identifies the fruit before the eye reaches the small clusters of seeds.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "ascii-enamel-kettle": {
+    "decision": "keep",
+    "note": "Clear space below the handle and above the spout keeps the kettle readable at phone width.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "ascii-folding-ruler": {
+    "decision": "keep",
+    "note": "The diagonal leaf connects the two ruled bars, and the enlarged pivot shows how the joint works.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "ascii-funicular-crossing": {
+    "decision": "keep",
+    "note": "A second ink distinguishes the descending car as the two meet on the passing track.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "ascii-handcar": {
+    "decision": "keep",
+    "note": "The green handle and the rail wheels move against a steady line of sleepers.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "ascii-jellyfish-bell": {
+    "decision": "keep",
+    "note": "The bell holds its outline while several long tendrils move beneath it.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "ascii-kingfisher-perch": {
+    "decision": "keep",
+    "note": "The long bill, slanted wing and reed form a recognizable silhouette with very few marks.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "ascii-pine-cone": {
+    "decision": "keep",
+    "note": "The repeated scales taper naturally, and the second drawing gives their notched ends room.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "ascii-potters-wheel": {
+    "decision": "keep",
+    "note": "The rounded shoulder reads above the flat turning wheel, with the slip marks confined to the clay.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "ascii-river-gauge": {
+    "decision": "keep",
+    "note": "The numbered staff makes the movement of the float and waterline readable.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "ascii-seed-parachutes": {
+    "decision": "keep",
+    "note": "The anchored seed head and small airborne parachutes read at different scales.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "ascii-sewing-machine": {
+    "decision": "keep",
+    "note": "The handwheel and needle plate remain separate across an open throat even in the small print.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "ascii-swallows-on-wire": {
+    "decision": "keep",
+    "note": "The wire leads from bird to bird while the moving swallow has clear sky to cross.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "ascii-tea-strainer": {
+    "decision": "keep",
+    "note": "The strainer, falling drops and cup form a clear vertical sequence.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "ascii-umbrella-drip": {
+    "decision": "keep",
+    "note": "The broad canopy carries the composition while falling droplets leave its edges.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "ascii-walking-compass": {
+    "decision": "keep",
+    "note": "The spread legs and central hinge remain clear above the line being measured.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "ascii-wind-sock": {
+    "decision": "keep",
+    "note": "The mast stays fixed while the banded sleeve bends, making the movement easy to follow.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "ascii-zoetrope-drum": {
+    "decision": "keep",
+    "note": "The repeated moving figures read as a strip inside the stationary rim of the drum.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "pixel-apple-cider-mill": {
+    "decision": "keep",
+    "note": "The large moving wheel reads against the mill wall, with a separate bin at the side.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "pixel-courier-kiosk": {
+    "decision": "keep",
+    "note": "The bicycle sits clear of the striped counter in the revised phone view.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "pixel-fire-lookout": {
+    "decision": "keep",
+    "note": "The open timber bracing leaves plenty of air below the cabin and flag.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "pixel-funfair-wheel": {
+    "decision": "keep",
+    "note": "The colored gondolas stay distinct around the large wheel.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "pixel-lava-tube": {
+    "decision": "keep",
+    "note": "The view down the arched passage reveals the moving stream beneath the rocks.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "pixel-linen-yard": {
+    "decision": "keep",
+    "note": "The cloth moves between two fixed posts, making the wind legible in silhouette.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "pixel-observatory-dome": {
+    "decision": "keep",
+    "note": "The opening in the rotating dome exposes the telescope over the short entrance stair.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "pixel-rooftop-apiary": {
+    "decision": "keep",
+    "note": "The moving bees cluster around a visible entrance while the second stack balances the roof.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "pixel-sandhill-roost": {
+    "decision": "keep",
+    "note": "Long necks and separated bodies keep the cranes legible at small scale.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "pixel-seaplane-slip": {
+    "decision": "keep",
+    "note": "The high wing and paired floats are visible on opposite sides of the plane.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "pixel-tollbooth": {
+    "decision": "keep",
+    "note": "The car and the striped barrier now occupy separate parts of the lane.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "pixel-tug-and-barge": {
+    "decision": "keep",
+    "note": "The tow line links two readable silhouettes, and the timber cargo has a defined stack.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "amber-inclusion": {
+    "decision": "keep",
+    "note": "The insect’s wings and body remain distinguishable inside the translucent stone.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "brushed-record": {
+    "decision": "keep",
+    "note": "The tonearm sits clear of the label and the circular grooves supply a quiet moving surface.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "diffraction-spokes": {
+    "decision": "keep",
+    "note": "The plate provides a clear point where the narrow beam opens into a fan.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "folded-fanlight": {
+    "decision": "keep",
+    "note": "The semicircular window keeps its shape while light sweeps across the pleats.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "fresnel-steps": {
+    "decision": "keep",
+    "note": "The outer supports and prism seams give the concentric lens rings a visible structure.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "ink-marbling-comb": {
+    "decision": "keep",
+    "note": "The comb separates untouched bands from the dragged scallops below.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "iris-diaphragm": {
+    "decision": "keep",
+    "note": "The blade seams run to an open center that changes shape as the aperture moves.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "lenslet-page": {
+    "decision": "keep",
+    "note": "The small lenses clearly break up a single crossing line.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "moving-sundial": {
+    "decision": "keep",
+    "note": "The gnomon and its shadow remain distinct against the ruled dial.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "salt-terraces": {
+    "decision": "keep",
+    "note": "The ledges surround a distinct pool, with different island contours across the presets.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "soap-bubble-neck": {
+    "decision": "keep",
+    "note": "The two lobes meet at a narrow waist while the interference bands follow their rims.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "tide-polished-pebble": {
+    "decision": "keep",
+    "note": "The broad stripe and low water rings give the turning stone a clear outline.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "ferry-transfer": {
+    "decision": "keep",
+    "note": "The route has room for two lines, and the tear line clearly separates the departure stub.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "field-postcard": {
+    "decision": "keep",
+    "note": "The small sail stamp balances the postmark without competing with the message or address.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "kitchen-recipe-slip": {
+    "decision": "keep",
+    "note": "The ingredient rail and numbered instructions make the two lists easy to tell apart.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "market-tally": {
+    "decision": "keep",
+    "note": "The plain numeric count remains legible beside the five-stroke groups in every row.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "printers-colophon": {
+    "decision": "keep",
+    "note": "The small printer’s device, edition and closing lines make a clear end mark on a page.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  },
+  "weather-wire": {
+    "decision": "keep",
+    "note": "The headline leads on both grounds. The compact evening setting gives the readings a single column on a phone.",
+    "at": "2026-12-10T22:15:02.602218+00:00"
+  }
+}
