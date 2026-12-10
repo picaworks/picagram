@@ -174,7 +174,7 @@ export function Catalog({ items: allItems }: { items: readonly CatalogItem[] }) 
     if (!item) return;
     setOverrides((all) => ({
       ...all,
-      [item.slug]: diffProps(baseline, presetValues(item.defaults, { ...baseline, ...all[item.slug] }, props)),
+      [item.slug]: diffProps(baseline, presetValues(item.defaults, { ...baseline, ...all[item.slug] }, props, item.preserveOnPreset)),
     }));
   }, [item, baseline]);
 

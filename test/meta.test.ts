@@ -46,6 +46,7 @@ describe.each(entries.map((e) => [e.meta.slug, e] as const))("%s", (_slug, entry
 
   it("presets contain named JSON settings for known props within their controls", () => {
     const presets = meta.presets ?? [];
+    for (const name of meta.preserveOnPreset ?? []) expect(Object.keys(defaults)).toContain(name);
     expect(new Set(presets.map((preset) => preset.name)).size).toBe(presets.length);
     for (const preset of presets) {
       expect(preset.name.trim().length).toBeGreaterThan(0);

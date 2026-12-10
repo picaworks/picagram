@@ -15,9 +15,9 @@ export function diffProps(defaults: Props, current: Props): Props {
 }
 
 /** A preset resets visual settings while retaining supplied content and the user's pause choice. */
-export function presetValues(defaults: Props, current: Props, preset: Readonly<Props>): Props {
+export function presetValues(defaults: Props, current: Props, preset: Readonly<Props>, preserveOnPreset: readonly string[] = []): Props {
   const content: Props = {};
-  for (const name of ["src", "label", "paused"]) {
+  for (const name of ["src", "label", "paused", ...preserveOnPreset]) {
     const value = current[name];
     if (value !== undefined) content[name] = value;
   }

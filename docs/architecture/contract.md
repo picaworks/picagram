@@ -200,4 +200,4 @@ The fields are typed in `lib/meta.ts`.
 
 ## Catalog lifecycle metadata
 
-`archived?: boolean` excludes a component from default discovery without deleting its source or generated files. `presets?: readonly Preset[]` supplies named, described JSON prop configurations for the catalog. Both fields are build-time metadata and add no component runtime dependency. Presets name existing props and respect their control types and ranges.
+`archived?: boolean` excludes a component from default discovery without deleting its source or generated files. `presets?: readonly Preset[]` supplies named, described JSON prop configurations for the catalog. `preserveOnPreset` names extra content props the inspector keeps when applying a preset that does not supply them. These fields add no component runtime dependency. Presets name existing props and respect their control types and ranges.

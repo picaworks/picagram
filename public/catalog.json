@@ -583,6 +583,129 @@
     "gzipBytes": 5558
   },
   {
+    "slug": "ascii-bench-caliper",
+    "title": "Bench Caliper",
+    "category": "ascii",
+    "description": "A moving jaw crosses a fixed scale until it meets the specimen and its gap reading settles.",
+    "tags": [
+      "measure",
+      "caliper",
+      "instrument",
+      "mechanism"
+    ],
+    "facets": [
+      "animated"
+    ],
+    "wave": 21,
+    "release": "small-works-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "capture": 900,
+    "palette": [
+      "fg",
+      "bg",
+      "accent",
+      "muted"
+    ],
+    "controls": {
+      "instrument": {
+        "type": "select",
+        "options": [
+          "outside",
+          "step",
+          "plate"
+        ],
+        "label": "Instrument"
+      },
+      "size": {
+        "type": "number",
+        "min": 6,
+        "max": 16,
+        "step": 1,
+        "label": "Illustrative specimen width"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.5,
+        "max": 2,
+        "step": 0.05,
+        "label": "Stroke rate"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Outside Jaws",
+        "description": "Deep jaws close around the outer faces of a solid block.",
+        "props": {
+          "instrument": "outside"
+        }
+      },
+      {
+        "name": "Step Gauge",
+        "description": "An offset lower jaw meets the exposed shoulder of a stepped block.",
+        "props": {
+          "instrument": "step",
+          "size": 14
+        }
+      },
+      {
+        "name": "Thickness Plate",
+        "description": "Short jaw noses meet the ends of narrow plate stock.",
+        "props": {
+          "instrument": "plate",
+          "size": 6
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiBenchCaliper",
+    "defaults": {
+      "instrument": "outside",
+      "size": 10,
+      "speed": 1,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "instrument": "The jaw shape and the corresponding test specimen.",
+      "size": "Illustrative width of the specimen in whole scale divisions.",
+      "speed": "Rate of the measuring stroke."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "instrument": "\"outside\" | \"step\" | \"plate\"",
+      "size": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 4513
+  },
+  {
     "slug": "ascii-binary-tide",
     "title": "ASCII Binary Tide",
     "category": "ascii",
@@ -2441,6 +2564,133 @@
     "gzipBytes": 4229
   },
   {
+    "slug": "ascii-escapement",
+    "title": "Escapement",
+    "category": "ascii",
+    "description": "Two anchor pallets take turns holding a toothed clock wheel and releasing it to the next catch.",
+    "tags": [
+      "clock",
+      "anchor",
+      "gear",
+      "braille",
+      "mechanism"
+    ],
+    "facets": [
+      "animated"
+    ],
+    "wave": 21,
+    "release": "small-works-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "capture": 1040,
+    "palette": [
+      "fg",
+      "bg",
+      "accent",
+      "muted"
+    ],
+    "controls": {
+      "support": {
+        "type": "select",
+        "options": [
+          "bench",
+          "pendulum",
+          "cutaway"
+        ],
+        "label": "Clock support"
+      },
+      "beat": {
+        "type": "number",
+        "min": 540,
+        "max": 1500,
+        "step": 20,
+        "label": "Time per catch in milliseconds"
+      },
+      "teeth": {
+        "type": "number",
+        "min": 10,
+        "max": 18,
+        "step": 1,
+        "label": "Wheel teeth"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Bench Clock",
+        "description": "The wheel and anchor sit in a low two post frame.",
+        "props": {
+          "support": "bench",
+          "teeth": 14
+        }
+      },
+      {
+        "name": "Tall Pendulum",
+        "description": "A visible pendulum swings in the tall frame beneath a wheel with narrow teeth.",
+        "props": {
+          "support": "pendulum",
+          "teeth": 17,
+          "beat": 1120
+        }
+      },
+      {
+        "name": "Cutaway Clock",
+        "description": "Broad teeth meet the anchor beside a single exposed bracket.",
+        "props": {
+          "support": "cutaway",
+          "teeth": 10,
+          "beat": 820
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiEscapement",
+    "defaults": {
+      "support": "bench",
+      "beat": 960,
+      "teeth": 14,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "support": "The mounting frame around the mechanism.",
+      "beat": "Time between successive pallet catches in milliseconds.",
+      "teeth": "Number of teeth on the escape wheel."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "support": "\"bench\" | \"pendulum\" | \"cutaway\"",
+      "beat": "number",
+      "teeth": "number"
+    },
+    "events": {},
+    "gzipBytes": 5009
+  },
+  {
     "slug": "ascii-exhibition-map",
     "title": "ASCII Exhibition Map",
     "category": "ascii",
@@ -3859,6 +4109,129 @@
     "gzipBytes": 4267
   },
   {
+    "slug": "ascii-groundwater-section",
+    "title": "Groundwater Section",
+    "category": "ascii",
+    "description": "A changing water level crosses fixed geological layers and appears at a bank or in a well.",
+    "tags": [
+      "groundwater",
+      "geology",
+      "section",
+      "water table"
+    ],
+    "facets": [
+      "animated"
+    ],
+    "wave": 21,
+    "release": "small-works-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "capture": 850,
+    "palette": [
+      "fg",
+      "bg",
+      "accent",
+      "muted"
+    ],
+    "controls": {
+      "geology": {
+        "type": "select",
+        "options": [
+          "spring",
+          "well",
+          "confined"
+        ],
+        "label": "Geological section"
+      },
+      "travel": {
+        "type": "number",
+        "min": 1,
+        "max": 3,
+        "step": 1,
+        "label": "Level travel in cells"
+      },
+      "cycle": {
+        "type": "number",
+        "min": 3600,
+        "max": 10000,
+        "step": 200,
+        "label": "Cycle in milliseconds"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Spring Bank",
+        "description": "The water table meets a sloping bank and surfaces at the right edge.",
+        "props": {
+          "geology": "spring"
+        }
+      },
+      {
+        "name": "Observation Well",
+        "description": "A cased well measures the moving table across a shallow basin.",
+        "props": {
+          "geology": "well",
+          "travel": 2
+        }
+      },
+      {
+        "name": "Confined Layer",
+        "description": "A standpipe shows the changing head of a saturated layer between solid beds.",
+        "props": {
+          "geology": "confined",
+          "cycle": 5600
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiGroundwaterSection",
+    "defaults": {
+      "geology": "spring",
+      "travel": 3,
+      "cycle": 7200,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "geology": "The terrain and the structure that makes water elevation visible.",
+      "travel": "Maximum vertical excursion of the illustrated water level in cells.",
+      "cycle": "Duration of one rise and fall in milliseconds."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "geology": "\"spring\" | \"well\" | \"confined\"",
+      "travel": "number",
+      "cycle": "number"
+    },
+    "events": {},
+    "gzipBytes": 4679
+  },
+  {
     "slug": "ascii-gyroscope",
     "title": "ASCII Gyroscope",
     "category": "ascii",
@@ -4140,6 +4513,130 @@
     },
     "events": {},
     "gzipBytes": 4937
+  },
+  {
+    "slug": "ascii-headway-strip",
+    "title": "Headway Strip",
+    "category": "ascii",
+    "description": "Two vehicles cross a fixed route and close their gap as the leader dwells at a station.",
+    "tags": [
+      "transit",
+      "headway",
+      "route",
+      "glyph grid"
+    ],
+    "facets": [
+      "animated"
+    ],
+    "wave": 21,
+    "release": "small-works-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "capture": 2050,
+    "palette": [
+      "fg",
+      "bg",
+      "accent",
+      "muted"
+    ],
+    "controls": {
+      "track": {
+        "type": "select",
+        "options": [
+          "straight",
+          "stops",
+          "terminal"
+        ],
+        "label": "Track layout"
+      },
+      "spacing": {
+        "type": "number",
+        "min": 0.16,
+        "max": 0.3,
+        "step": 0.01,
+        "label": "Departure separation"
+      },
+      "cycle": {
+        "type": "number",
+        "min": 4500,
+        "max": 12000,
+        "step": 100,
+        "label": "Circuit in milliseconds"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Straight Route",
+        "description": "A single stop interrupts the straight outbound track beside a short return.",
+        "props": {
+          "track": "straight"
+        }
+      },
+      {
+        "name": "Two Stops",
+        "description": "Two platforms sit at different levels on a stepped outbound track.",
+        "props": {
+          "track": "stops",
+          "spacing": 0.24
+        }
+      },
+      {
+        "name": "Terminal Loop",
+        "description": "A folded route curls around an upper terminal before returning below.",
+        "props": {
+          "track": "terminal",
+          "spacing": 0.27,
+          "cycle": 9700
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiHeadwayStrip",
+    "defaults": {
+      "track": "straight",
+      "spacing": 0.2,
+      "cycle": 8500,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "track": "Track geometry and station arrangement.",
+      "spacing": "Time separation between the vehicles as a fraction of a circuit.",
+      "cycle": "Time for a complete circuit in milliseconds."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "track": "\"straight\" | \"stops\" | \"terminal\"",
+      "spacing": "number",
+      "cycle": "number"
+    },
+    "events": {},
+    "gzipBytes": 4813
   },
   {
     "slug": "ascii-helix-ladder",
@@ -7490,6 +7987,129 @@
     "gzipBytes": 4786
   },
   {
+    "slug": "ascii-punch-card-feed",
+    "title": "Punch Card Feed",
+    "category": "ascii",
+    "description": "A mechanical head punches a held card one row at a time before the guides feed it forward.",
+    "tags": [
+      "paper",
+      "machine",
+      "punch card",
+      "glyph grid"
+    ],
+    "facets": [
+      "animated"
+    ],
+    "wave": 21,
+    "release": "small-works-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "capture": 1425,
+    "palette": [
+      "fg",
+      "bg",
+      "accent",
+      "muted"
+    ],
+    "controls": {
+      "pattern": {
+        "type": "select",
+        "options": [
+          "alphabet",
+          "stripe",
+          "block"
+        ],
+        "label": "Card pattern"
+      },
+      "interval": {
+        "type": "number",
+        "min": 600,
+        "max": 1650,
+        "step": 25,
+        "label": "Feed interval in milliseconds"
+      },
+      "density": {
+        "type": "number",
+        "min": 0.35,
+        "max": 1,
+        "step": 0.05,
+        "label": "Punch density"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Pattern seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Alphabet",
+        "description": "A repeated letter mask uses a wide card and twin side guides.",
+        "props": {
+          "pattern": "alphabet"
+        }
+      },
+      {
+        "name": "Control Stripe",
+        "description": "Narrow stock carries a steady pair of tracks and a shorter head.",
+        "props": {
+          "pattern": "stripe",
+          "density": 0.6
+        }
+      },
+      {
+        "name": "Block Record",
+        "description": "Opposing blocks of punches alternate on stock with broader support feet.",
+        "props": {
+          "pattern": "block",
+          "density": 0.9
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiPunchCardFeed",
+    "defaults": {
+      "pattern": "alphabet",
+      "interval": 1050,
+      "density": 0.75,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "pattern": "Card pattern and the guides that hold that stock.",
+      "interval": "How long the feed holds each row in milliseconds.",
+      "density": "Amount of the optional marks that go through as punches."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "pattern": "\"alphabet\" | \"stripe\" | \"block\"",
+      "interval": "number",
+      "density": "number"
+    },
+    "events": {},
+    "gzipBytes": 4706
+  },
+  {
     "slug": "ascii-radial-dial",
     "title": "ASCII Radial Dial",
     "category": "ascii",
@@ -7764,6 +8384,130 @@
     },
     "events": {},
     "gzipBytes": 4309
+  },
+  {
+    "slug": "ascii-rangefinder-patch",
+    "title": "Rangefinder Patch",
+    "category": "ascii",
+    "description": "Two halves of a glyph drawing slide into register inside a fixed optical finder.",
+    "tags": [
+      "focus",
+      "optics",
+      "glyph grid",
+      "finder"
+    ],
+    "facets": [
+      "animated"
+    ],
+    "wave": 21,
+    "release": "small-works-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "palette": [
+      "fg",
+      "bg",
+      "accent",
+      "muted"
+    ],
+    "capture": 900,
+    "controls": {
+      "subject": {
+        "type": "select",
+        "options": [
+          "rail",
+          "corner",
+          "post"
+        ],
+        "label": "Optical subject"
+      },
+      "separation": {
+        "type": "number",
+        "min": 2,
+        "max": 6,
+        "step": 1,
+        "label": "Half separation in cells"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.5,
+        "max": 2,
+        "step": 0.05,
+        "label": "Focus sweep rate"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Diagonal Rail",
+        "description": "Two pitched edges meet across the seam when the finder is aligned.",
+        "props": {
+          "subject": "rail",
+          "separation": 5
+        }
+      },
+      {
+        "name": "Corner Frame",
+        "description": "A stepped frame shifts in from the left and meets its lower edge.",
+        "props": {
+          "subject": "corner",
+          "separation": 4
+        }
+      },
+      {
+        "name": "Vertical Post",
+        "description": "A heavy post and thinner datum line realign together.",
+        "props": {
+          "subject": "post",
+          "separation": 6
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiRangefinderPatch",
+    "defaults": {
+      "subject": "rail",
+      "separation": 5,
+      "speed": 1,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "subject": "The subject used to judge when the split image is aligned.",
+      "separation": "Maximum horizontal separation of the two halves in cells.",
+      "speed": "Rate of the focus sweep."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "subject": "\"rail\" | \"corner\" | \"post\"",
+      "separation": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 4609
   },
   {
     "slug": "ascii-release-room",
@@ -17349,6 +18093,137 @@
     "gzipBytes": 3844
   },
   {
+    "slug": "copy-safe-backdrop",
+    "title": "Copy-Safe Backdrop",
+    "category": "effects",
+    "description": "A printed band travels in the margins around a clear area for a direct child marked with data-backdrop-copy.",
+    "tags": [
+      "backdrop",
+      "halftone",
+      "copy",
+      "margin",
+      "print"
+    ],
+    "facets": [
+      "animated",
+      "background",
+      "canvas"
+    ],
+    "wave": 21,
+    "release": "small-works-2026-12-09",
+    "animated": true,
+    "decorative": false,
+    "wraps": "content",
+    "palette": [
+      "fg"
+    ],
+    "capture": 1400,
+    "controls": {
+      "copyZone": {
+        "type": "select",
+        "options": [
+          "left",
+          "center",
+          "right"
+        ],
+        "label": "Copy position"
+      },
+      "protectedWidth": {
+        "type": "number",
+        "min": 0.48,
+        "max": 0.82,
+        "step": 0.01,
+        "label": "Protected width"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0,
+        "max": 1.5,
+        "step": 0.05,
+        "label": "Travel speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause the print band"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Grain seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Left Copy",
+        "description": "A broad left column stays open while the print band moves along the right edge.",
+        "props": {
+          "copyZone": "left",
+          "protectedWidth": 0.62,
+          "speed": 0.7
+        }
+      },
+      {
+        "name": "Center Copy",
+        "description": "Two unequal print bands frame an open center column.",
+        "props": {
+          "copyZone": "center",
+          "protectedWidth": 0.64,
+          "speed": 0.55
+        }
+      },
+      {
+        "name": "Right Copy",
+        "description": "The print band moves along the left edge, clearing a right-hand column for type.",
+        "props": {
+          "copyZone": "right",
+          "protectedWidth": 0.58,
+          "speed": 0.75
+        }
+      }
+    ],
+    "demo": {
+      "children": "<article data-backdrop-copy><h2>Notes from the print room</h2><p>February proofs pair uncoated paper with a coarse halftone.</p></article>"
+    },
+    "original": true,
+    "credits": [],
+    "exportName": "CopySafeBackdrop",
+    "defaults": {
+      "copyZone": "left",
+      "protectedWidth": 0.62,
+      "speed": 0.7,
+      "paused": false,
+      "time": null,
+      "seed": 43
+    },
+    "docs": {
+      "paused": "Pause motion at the current frame.",
+      "time": "Draw at a fixed time in milliseconds when supplied.",
+      "seed": "Seed for the printed dot grain.",
+      "copyZone": "Horizontal position of the space reserved for content.",
+      "protectedWidth": "Fraction of the host width protected from all drawing.",
+      "speed": "Speed of the printed light moving along the band."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "copyZone": "\"left\" | \"center\" | \"right\"",
+      "protectedWidth": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 3618
+  },
+  {
     "slug": "cylinder-roll",
     "title": "Cylinder Roll",
     "category": "effects",
@@ -23001,6 +23876,134 @@
     "gzipBytes": 7765
   },
   {
+    "slug": "bike-service-stand",
+    "title": "Bike Service Stand",
+    "category": "immersive",
+    "description": "A bright spoke marker turns with the raised wheel of a bicycle held in a small workshop stand.",
+    "tags": [
+      "pixel",
+      "isometric",
+      "bicycle",
+      "workshop",
+      "wheel"
+    ],
+    "facets": [
+      "animated",
+      "canvas"
+    ],
+    "wave": 21,
+    "release": "small-works-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "capture": 1400,
+    "controls": {
+      "stand": {
+        "type": "select",
+        "options": [
+          "freewheel",
+          "rear",
+          "bench"
+        ],
+        "label": "Service stand layout"
+      },
+      "coastSeconds": {
+        "type": "number",
+        "min": 4,
+        "max": 12,
+        "step": 0.5,
+        "label": "Seconds per coast"
+      },
+      "spinRate": {
+        "type": "number",
+        "min": 0.6,
+        "max": 1.8,
+        "step": 0.05,
+        "label": "Peak revolutions per second"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause wheel"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Freewheel",
+        "description": "A freestanding post clamps the top tube beside a compact workbench.",
+        "props": {
+          "stand": "freewheel",
+          "coastSeconds": 7.5,
+          "spinRate": 1.05
+        }
+      },
+      {
+        "name": "Rear Stand",
+        "description": "A low stand lifts the rear axle and keeps tools on the far side of the front wheel.",
+        "props": {
+          "stand": "rear",
+          "coastSeconds": 6,
+          "spinRate": 0.85
+        }
+      },
+      {
+        "name": "Bench Rack",
+        "description": "A braced arm reaches out from a long bench to hold the frame.",
+        "props": {
+          "stand": "bench",
+          "coastSeconds": 9,
+          "spinRate": 1.15
+        }
+      }
+    ],
+    "exportName": "BikeServiceStand",
+    "defaults": {
+      "stand": "freewheel",
+      "coastSeconds": 7.5,
+      "spinRate": 1.05,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "stand": "How the stand supports the bike and where the tools sit.",
+      "coastSeconds": "Seconds before the wheel gets another gentle spin.",
+      "spinRate": "Peak revolutions per second immediately after a spin."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "stand": "\"freewheel\" | \"rear\" | \"bench\"",
+      "coastSeconds": "number",
+      "spinRate": "number"
+    },
+    "events": {},
+    "gzipBytes": 7149
+  },
+  {
     "slug": "canal-lock",
     "title": "Canal Lock",
     "category": "immersive",
@@ -25055,6 +26058,134 @@
     "gzipBytes": 3530
   },
   {
+    "slug": "greenhouse-vent",
+    "title": "Greenhouse Vent",
+    "category": "immersive",
+    "description": "A hinged vent rises over exposed seed trays and returns to rest on the roof of a small greenhouse.",
+    "tags": [
+      "pixel",
+      "isometric",
+      "greenhouse",
+      "plants",
+      "vent"
+    ],
+    "facets": [
+      "animated",
+      "canvas"
+    ],
+    "wave": 21,
+    "release": "small-works-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "capture": 1750,
+    "controls": {
+      "layout": {
+        "type": "select",
+        "options": [
+          "lean",
+          "gable",
+          "twin"
+        ],
+        "label": "Greenhouse layout"
+      },
+      "opening": {
+        "type": "number",
+        "min": 25,
+        "max": 65,
+        "step": 1,
+        "label": "Vent opening in degrees"
+      },
+      "cycle": {
+        "type": "number",
+        "min": 5,
+        "max": 12,
+        "step": 0.5,
+        "label": "Seconds per cycle"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause vent"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Lean To",
+        "description": "A gently sloped roof connects a tall rear wall to a low entrance over parallel benches.",
+        "props": {
+          "layout": "lean",
+          "opening": 48,
+          "cycle": 8
+        }
+      },
+      {
+        "name": "Gable Bench",
+        "description": "A steeper roof crease ventilates a long central growing frame.",
+        "props": {
+          "layout": "gable",
+          "opening": 64,
+          "cycle": 9
+        }
+      },
+      {
+        "name": "Twin Bay",
+        "description": "A low second growing bay meets the higher vented enclosure at a step.",
+        "props": {
+          "layout": "twin",
+          "opening": 53,
+          "cycle": 8.5
+        }
+      }
+    ],
+    "exportName": "GreenhouseVent",
+    "defaults": {
+      "layout": "lean",
+      "opening": 48,
+      "cycle": 8,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "layout": "Floor plan and fixed roof structure around the vent.",
+      "opening": "Maximum swing of the vent in degrees, measured from closed.",
+      "cycle": "Seconds for an opening and return."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "layout": "\"lean\" | \"gable\" | \"twin\"",
+      "opening": "number",
+      "cycle": "number"
+    },
+    "events": {},
+    "gzipBytes": 6983
+  },
+  {
     "slug": "lake-union-float-homes",
     "title": "Lake Union Float Homes",
     "category": "immersive",
@@ -25180,6 +26311,134 @@
     },
     "events": {},
     "gzipBytes": 6505
+  },
+  {
+    "slug": "lighthouse-cutaway",
+    "title": "Lighthouse Cutaway",
+    "category": "immersive",
+    "description": "An open lantern room turns a narrow beam across a finite coast and the water below it.",
+    "tags": [
+      "pixel",
+      "isometric",
+      "lighthouse",
+      "coast",
+      "beam"
+    ],
+    "facets": [
+      "animated",
+      "canvas"
+    ],
+    "wave": 21,
+    "release": "small-works-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "capture": 6800,
+    "controls": {
+      "site": {
+        "type": "select",
+        "options": [
+          "headland",
+          "breakwater",
+          "offshore"
+        ],
+        "label": "Coastal site"
+      },
+      "spread": {
+        "type": "number",
+        "min": 6,
+        "max": 18,
+        "step": 1,
+        "label": "Beam half width in degrees"
+      },
+      "sweepSeconds": {
+        "type": "number",
+        "min": 6,
+        "max": 16,
+        "step": 0.5,
+        "label": "Seconds per sweep"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause beam"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Headland",
+        "description": "Rock shelves rise beneath a tower at the end of a low peninsula.",
+        "props": {
+          "site": "headland",
+          "spread": 11,
+          "sweepSeconds": 10
+        }
+      },
+      {
+        "name": "Breakwater",
+        "description": "A stepped concrete mole joins the lantern to an open harbor edge.",
+        "props": {
+          "site": "breakwater",
+          "spread": 8,
+          "sweepSeconds": 11.5
+        }
+      },
+      {
+        "name": "Offshore Rock",
+        "description": "A detached island and small landing sit inside a wider area of open sea.",
+        "props": {
+          "site": "offshore",
+          "spread": 13,
+          "sweepSeconds": 9
+        }
+      }
+    ],
+    "exportName": "LighthouseCutaway",
+    "defaults": {
+      "site": "headland",
+      "spread": 11,
+      "sweepSeconds": 10,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "site": "Shoreline and tower placement around the illuminated water.",
+      "spread": "Half width of the lantern beam in degrees.",
+      "sweepSeconds": "Seconds for the lantern to sweep across the water and back."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "site": "\"headland\" | \"breakwater\" | \"offshore\"",
+      "spread": "number",
+      "sweepSeconds": "number"
+    },
+    "events": {},
+    "gzipBytes": 7085
   },
   {
     "slug": "memory-palace",
@@ -27345,6 +28604,134 @@
     "gzipBytes": 6394
   },
   {
+    "slug": "pixel-salmon-ladder",
+    "title": "Salmon Ladder",
+    "category": "immersive",
+    "description": "A salmon leaps through two open weir slots in a stepped channel and returns through a covered bypass.",
+    "tags": [
+      "pixel",
+      "isometric",
+      "salmon",
+      "water",
+      "weir"
+    ],
+    "facets": [
+      "animated",
+      "canvas"
+    ],
+    "wave": 21,
+    "release": "small-works-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "capture": 1550,
+    "controls": {
+      "layout": {
+        "type": "select",
+        "options": [
+          "straight",
+          "side",
+          "stone"
+        ],
+        "label": "Channel layout"
+      },
+      "fishSize": {
+        "type": "number",
+        "min": 0.85,
+        "max": 1.25,
+        "step": 0.05,
+        "label": "Salmon size"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.5,
+        "max": 1.6,
+        "step": 0.05,
+        "label": "Swim speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause salmon"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Straight Weirs",
+        "description": "Aligned slots climb through three long pools beside a covered return.",
+        "props": {
+          "layout": "straight",
+          "fishSize": 1.1,
+          "speed": 1
+        }
+      },
+      {
+        "name": "Side Step",
+        "description": "Opposite slots and narrowed end pools send the salmon across the channel between leaps.",
+        "props": {
+          "layout": "side",
+          "fishSize": 1.05,
+          "speed": 0.95
+        }
+      },
+      {
+        "name": "Stone Baffles",
+        "description": "Staggered wing walls and broad stone caps divide unequal pools.",
+        "props": {
+          "layout": "stone",
+          "fishSize": 1.15,
+          "speed": 1.05
+        }
+      }
+    ],
+    "exportName": "PixelSalmonLadder",
+    "defaults": {
+      "layout": "straight",
+      "fishSize": 1.1,
+      "speed": 1,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "layout": "The arrangement of the pools and open weir slots.",
+      "fishSize": "Size of the salmon relative to the clear passage.",
+      "speed": "Relative rate of the swimming and leaping cycle."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "layout": "\"straight\" | \"side\" | \"stone\"",
+      "fishSize": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 7434
+  },
+  {
     "slug": "pixel-snowline-traverse",
     "title": "Snowline Traverse",
     "category": "immersive",
@@ -27972,6 +29359,134 @@
     "gzipBytes": 6365
   },
   {
+    "slug": "rooftop-laundry",
+    "title": "Rooftop Laundry",
+    "category": "immersive",
+    "description": "A passing gust lifts two pinned sheets above a small rooftop terrace.",
+    "tags": [
+      "pixel",
+      "isometric",
+      "rooftop",
+      "cloth",
+      "wind"
+    ],
+    "facets": [
+      "animated",
+      "canvas"
+    ],
+    "wave": 21,
+    "release": "small-works-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "capture": 1800,
+    "controls": {
+      "layout": {
+        "type": "select",
+        "options": [
+          "terrace",
+          "yard",
+          "twin"
+        ],
+        "label": "Rooftop layout"
+      },
+      "clothLength": {
+        "type": "number",
+        "min": 0.75,
+        "max": 1.18,
+        "step": 0.01,
+        "label": "Sheet length"
+      },
+      "gust": {
+        "type": "number",
+        "min": 0.25,
+        "max": 1,
+        "step": 0.05,
+        "label": "Gust strength"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause wind"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Roof Terrace",
+        "description": "A long line crosses an open roof between a stair head and a low parapet.",
+        "props": {
+          "layout": "terrace",
+          "clothLength": 1,
+          "gust": 0.7
+        }
+      },
+      {
+        "name": "Narrow Yard",
+        "description": "One short angled line shares a narrow enclosure with a stair head on the opposite side.",
+        "props": {
+          "layout": "yard",
+          "clothLength": 1.12,
+          "gust": 0.55
+        }
+      },
+      {
+        "name": "Twin Lines",
+        "description": "Two lines hang at different heights on a roof with a raised rear terrace.",
+        "props": {
+          "layout": "twin",
+          "clothLength": 0.94,
+          "gust": 0.8
+        }
+      }
+    ],
+    "exportName": "RooftopLaundry",
+    "defaults": {
+      "layout": "terrace",
+      "clothLength": 1,
+      "gust": 0.7,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "layout": "Arrangement of the building, parapet and laundry lines.",
+      "clothLength": "Length of the two sheets relative to the height of the poles.",
+      "gust": "How far the bottom of each sheet lifts in the wind."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "layout": "\"terrace\" | \"yard\" | \"twin\"",
+      "clothLength": "number",
+      "gust": "number"
+    },
+    "events": {},
+    "gzipBytes": 6974
+  },
+  {
     "slug": "rotary-assembly",
     "title": "Rotary Assembly",
     "category": "immersive",
@@ -28470,6 +29985,134 @@
     },
     "events": {},
     "gzipBytes": 6866
+  },
+  {
+    "slug": "snowplow-pass",
+    "title": "Snowplow Pass",
+    "category": "immersive",
+    "description": "A small truck pushes a widening berm along a snowy service lane between two covered vehicle bays.",
+    "tags": [
+      "pixel",
+      "isometric",
+      "snow",
+      "truck",
+      "road"
+    ],
+    "facets": [
+      "animated",
+      "canvas"
+    ],
+    "wave": 21,
+    "release": "small-works-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "capture": 1950,
+    "controls": {
+      "layout": {
+        "type": "select",
+        "options": [
+          "straight",
+          "depot",
+          "ridge"
+        ],
+        "label": "Service lane layout"
+      },
+      "snowWidth": {
+        "type": "number",
+        "min": 2.2,
+        "max": 3.4,
+        "step": 0.05,
+        "label": "Width of cleared snow"
+      },
+      "cycle": {
+        "type": "number",
+        "min": 8,
+        "max": 18,
+        "step": 0.5,
+        "label": "Seconds per pass and return"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause truck"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Straight Service Road",
+        "description": "A straight lane joins two small sheds beside a low snow bank.",
+        "props": {
+          "layout": "straight",
+          "snowWidth": 2.8,
+          "cycle": 12
+        }
+      },
+      {
+        "name": "Depot Corner",
+        "description": "The plow bends beside a loading platform and reaches a shallow covered bay.",
+        "props": {
+          "layout": "depot",
+          "snowWidth": 2.6,
+          "cycle": 10.5
+        }
+      },
+      {
+        "name": "Ridge Lane",
+        "description": "The lane rises diagonally past cut terrain to an elevated shelter.",
+        "props": {
+          "layout": "ridge",
+          "snowWidth": 3.15,
+          "cycle": 13
+        }
+      }
+    ],
+    "exportName": "SnowplowPass",
+    "defaults": {
+      "layout": "straight",
+      "snowWidth": 2.8,
+      "cycle": 12,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "layout": "Service lane and terrain arrangement.",
+      "snowWidth": "Width of the snow strip swept by the blade.",
+      "cycle": "Seconds for a pass and a covered return."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "layout": "\"straight\" | \"depot\" | \"ridge\"",
+      "snowWidth": "number",
+      "cycle": "number"
+    },
+    "events": {},
+    "gzipBytes": 7391
   },
   {
     "slug": "strata-stack",
@@ -41315,6 +42958,134 @@
     "gzipBytes": 5308
   },
   {
+    "slug": "bubble-wrap-compression",
+    "title": "Bubble Wrap Compression",
+    "category": "shaders",
+    "description": "A moving load flattens molded cells in a swatch of bubble wrap, and the cavities recover as the pressure moves on.",
+    "tags": [
+      "plastic",
+      "packaging",
+      "relief",
+      "pressure",
+      "material"
+    ],
+    "facets": [
+      "animated",
+      "shader",
+      "webgl",
+      "dither"
+    ],
+    "wave": 21,
+    "release": "small-works-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "palette": [
+      "fg",
+      "bg"
+    ],
+    "controls": {
+      "path": {
+        "type": "select",
+        "options": [
+          "row",
+          "diagonal",
+          "edge"
+        ],
+        "label": "Pressure path"
+      },
+      "width": {
+        "type": "number",
+        "min": 0.12,
+        "max": 0.36,
+        "step": 0.01,
+        "label": "Pressure width"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0,
+        "max": 1.4,
+        "step": 0.05,
+        "label": "Travel speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause compression"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Mold variation seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Row Press",
+        "description": "A broad load travels straight through the level rows of a wide swatch.",
+        "props": {
+          "path": "row",
+          "width": 0.24,
+          "speed": 0.8
+        }
+      },
+      {
+        "name": "Diagonal Load",
+        "description": "Pressure crosses a tilted, staggered swatch from one corner to the other.",
+        "props": {
+          "path": "diagonal",
+          "width": 0.2,
+          "speed": 0.75
+        }
+      },
+      {
+        "name": "Edge Roll",
+        "description": "A curved front rolls out from the top edge of a compact swatch.",
+        "props": {
+          "path": "edge",
+          "width": 0.28,
+          "speed": 0.7
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "BubbleWrapCompression",
+    "defaults": {
+      "path": "row",
+      "width": 0.24,
+      "speed": 0.8,
+      "paused": false,
+      "time": null,
+      "seed": 37
+    },
+    "docs": {
+      "paused": "Pause at the current frame.",
+      "time": "Draw at a fixed time in milliseconds when supplied.",
+      "seed": "Seed for small variations in molded plastic.",
+      "path": "Route the pressure front takes across the swatch.",
+      "width": "Width of the compressed zone.",
+      "speed": "Rate of travel across the swatch."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "path": "\"row\" | \"diagonal\" | \"edge\"",
+      "width": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 5826
+  },
+  {
     "slug": "capillary-ink",
     "title": "Capillary Ink",
     "category": "shaders",
@@ -44124,6 +45895,137 @@
     "gzipBytes": 5587
   },
   {
+    "slug": "graphite-burnish",
+    "title": "Graphite Burnish",
+    "category": "shaders",
+    "description": "Grazing light reveals the polished overlap of graphite strokes on a paper sample.",
+    "tags": [
+      "graphite",
+      "pencil",
+      "rubbing",
+      "paper",
+      "burnish"
+    ],
+    "facets": [
+      "animated",
+      "shader",
+      "webgl",
+      "dither"
+    ],
+    "wave": 21,
+    "release": "small-works-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "palette": [
+      "fg",
+      "bg"
+    ],
+    "capture": 5000,
+    "controls": {
+      "layout": {
+        "type": "select",
+        "options": [
+          "margin",
+          "diagonal",
+          "crossed"
+        ],
+        "label": "Rubbing arrangement"
+      },
+      "pressure": {
+        "type": "number",
+        "min": 0.35,
+        "max": 0.95,
+        "step": 0.05,
+        "label": "Graphite pressure"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.25,
+        "max": 1.55,
+        "step": 0.05,
+        "label": "Light pace"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause light"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Paper tooth seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Margin Stroke",
+        "description": "Short angled strokes build up in the margin of the sheet.",
+        "props": {
+          "layout": "margin",
+          "pressure": 0.7,
+          "speed": 0.8
+        }
+      },
+      {
+        "name": "Diagonal Study",
+        "description": "Successive broad strokes follow a diagonal and leave several visible starts and stops.",
+        "props": {
+          "layout": "diagonal",
+          "pressure": 0.75,
+          "speed": 0.7,
+          "seed": 6
+        }
+      },
+      {
+        "name": "Crossed Rub",
+        "description": "Two distinct rubbings cross to leave a concentrated polished patch.",
+        "props": {
+          "layout": "crossed",
+          "pressure": 0.85,
+          "speed": 0.9,
+          "seed": 8
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "GraphiteBurnish",
+    "defaults": {
+      "layout": "margin",
+      "pressure": 0.7,
+      "speed": 0.8,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "layout": "The arrangement of the graphite strokes.",
+      "pressure": "Contrast from light rubbing to dense, polished graphite, from 0.35 to 0.95.",
+      "speed": "The pace of the grazing light, from 0.25 to 1.55."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "layout": "\"margin\" | \"diagonal\" | \"crossed\"",
+      "pressure": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 6374
+  },
+  {
     "slug": "hammered-foil",
     "title": "Hammered Foil",
     "category": "shaders",
@@ -44591,6 +46493,137 @@
     },
     "events": {},
     "gzipBytes": 6541
+  },
+  {
+    "slug": "laminate-edge",
+    "title": "Laminate Edge",
+    "category": "shaders",
+    "description": "Grazing light reveals the bonded layers and grain along the cut edge of a finite laminate sample.",
+    "tags": [
+      "laminate",
+      "veneer",
+      "bonding",
+      "cutaway",
+      "material"
+    ],
+    "facets": [
+      "animated",
+      "shader",
+      "webgl",
+      "dither"
+    ],
+    "wave": 21,
+    "release": "small-works-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "palette": [
+      "fg",
+      "bg"
+    ],
+    "capture": 1700,
+    "controls": {
+      "cut": {
+        "type": "select",
+        "options": [
+          "square",
+          "mitre",
+          "offcut"
+        ],
+        "label": "Cut profile"
+      },
+      "layers": {
+        "type": "number",
+        "min": 3,
+        "max": 5,
+        "step": 2,
+        "label": "Bonded layers"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.25,
+        "max": 1.5,
+        "step": 0.05,
+        "label": "Light pace"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause light"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Layer grain seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Square Cut",
+        "description": "Five bonded layers stay level across two straight cut faces.",
+        "props": {
+          "cut": "square",
+          "layers": 5,
+          "speed": 0.85
+        }
+      },
+      {
+        "name": "Mitred Corner",
+        "description": "A diagonal cut exposes three thicker layers around the corner.",
+        "props": {
+          "cut": "mitre",
+          "layers": 3,
+          "speed": 0.7,
+          "seed": 4
+        }
+      },
+      {
+        "name": "Curved Offcut",
+        "description": "Five thin layers follow a continuous curved edge.",
+        "props": {
+          "cut": "offcut",
+          "layers": 5,
+          "speed": 0.95,
+          "seed": 7
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "LaminateEdge",
+    "defaults": {
+      "cut": "square",
+      "layers": 5,
+      "speed": 0.85,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "cut": "The shape of the cut through the bonded layers.",
+      "layers": "The number of bonded layers, either three or five.",
+      "speed": "The speed of the grazing light, from 0.25 to 1.5."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "cut": "\"square\" | \"mitre\" | \"offcut\"",
+      "layers": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 6505
   },
   {
     "slug": "lenticular-ridges",
@@ -46979,6 +49012,138 @@
     "gzipBytes": 5087
   },
   {
+    "slug": "screen-print-pull",
+    "title": "Screen Print Pull",
+    "category": "shaders",
+    "description": "A squeegee deposits ink through a framed stencil and a fresh sheet feeds in after each pull.",
+    "tags": [
+      "print",
+      "silkscreen",
+      "stencil",
+      "ink",
+      "squeegee"
+    ],
+    "facets": [
+      "animated",
+      "shader",
+      "webgl",
+      "dither"
+    ],
+    "wave": 21,
+    "release": "small-works-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "capture": 2800,
+    "controls": {
+      "stencil": {
+        "type": "select",
+        "options": [
+          "letter",
+          "bars",
+          "seal"
+        ],
+        "label": "Stencil shape"
+      },
+      "pigment": {
+        "type": "number",
+        "min": 0.5,
+        "max": 0.94,
+        "step": 0.02,
+        "label": "Ink density"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.25,
+        "max": 1.5,
+        "step": 0.05,
+        "label": "Pull pace"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause the pull"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Ink grain seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Cut Letter",
+        "description": "A block letter gains its strokes as the squeegee descends.",
+        "props": {
+          "stencil": "letter",
+          "pigment": 0.78,
+          "speed": 0.85
+        }
+      },
+      {
+        "name": "Split Bars",
+        "description": "Offset rectangles mark successive sections of the pull.",
+        "props": {
+          "stencil": "bars",
+          "pigment": 0.7,
+          "speed": 0.8,
+          "seed": 9
+        }
+      },
+      {
+        "name": "Round Seal",
+        "description": "A broken ring and a short center mark take a slightly denser coat of ink.",
+        "props": {
+          "stencil": "seal",
+          "pigment": 0.86,
+          "speed": 0.85,
+          "seed": 12
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "ScreenPrintPull",
+    "defaults": {
+      "stencil": "letter",
+      "pigment": 0.78,
+      "speed": 0.85,
+      "seed": 1,
+      "paused": false,
+      "time": null
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "stencil": "The cut shape in the screen.",
+      "pigment": "The density of ink passing through the mesh, from 0.5 to 0.94.",
+      "speed": "The pace of the pull and sheet feed, from 0.25 to 1.5."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "stencil": "\"letter\" | \"bars\" | \"seal\"",
+      "pigment": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 6580
+  },
+  {
     "slug": "shader-flow",
     "title": "Shader Flow",
     "category": "shaders",
@@ -48439,6 +50604,270 @@
     "gzipBytes": 4953
   },
   {
+    "slug": "wet-pavement",
+    "title": "Wet Pavement",
+    "category": "shaders",
+    "description": "A passing light stretches across a patch of pavement and breaks at its dry islands.",
+    "tags": [
+      "tarmac",
+      "asphalt",
+      "rain",
+      "water",
+      "reflection"
+    ],
+    "facets": [
+      "animated",
+      "background",
+      "shader",
+      "webgl",
+      "dither"
+    ],
+    "wave": 21,
+    "release": "small-works-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "palette": [
+      "fg",
+      "bg"
+    ],
+    "capture": 2200,
+    "controls": {
+      "layout": {
+        "type": "select",
+        "options": [
+          "curb",
+          "crosswalk",
+          "shoulder"
+        ],
+        "label": "Road edge"
+      },
+      "wetReach": {
+        "type": "number",
+        "min": 0.35,
+        "max": 0.85,
+        "step": 0.05,
+        "label": "Wet reach"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.25,
+        "max": 1.6,
+        "step": 0.05,
+        "label": "Light pace"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause light"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Aggregate seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Curb Lane",
+        "description": "Water follows a low gutter and skirts one dry island.",
+        "props": {
+          "layout": "curb",
+          "wetReach": 0.7,
+          "speed": 0.85
+        }
+      },
+      {
+        "name": "Crosswalk Edge",
+        "description": "A wet diagonal trades places with painted bars and a dry upper field.",
+        "props": {
+          "layout": "crosswalk",
+          "wetReach": 0.6,
+          "speed": 0.9,
+          "seed": 4
+        }
+      },
+      {
+        "name": "Wide Shoulder",
+        "description": "A wide dry apron opens beside a slanted strip of water.",
+        "props": {
+          "layout": "shoulder",
+          "wetReach": 0.85,
+          "speed": 1.1,
+          "seed": 7
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "WetPavement",
+    "defaults": {
+      "layout": "curb",
+      "wetReach": 0.7,
+      "speed": 0.85,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "layout": "The road markings and the shape of the area that collects water.",
+      "wetReach": "The distance the wet area reaches into the road, from 0.35 to 0.85.",
+      "speed": "The pace of the passing reflection, from 0.25 to 1.6."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "layout": "\"curb\" | \"crosswalk\" | \"shoulder\"",
+      "wetReach": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 6372
+  },
+  {
+    "slug": "window-condensation",
+    "title": "Window Condensation",
+    "category": "shaders",
+    "description": "Water beads merge along one misted edge and leave fine tracks beside a clear area for text.",
+    "tags": [
+      "glass",
+      "condensation",
+      "mist",
+      "water",
+      "droplets"
+    ],
+    "facets": [
+      "animated",
+      "background",
+      "shader",
+      "webgl",
+      "dither"
+    ],
+    "wave": 21,
+    "release": "small-works-2026-12-09",
+    "animated": true,
+    "decorative": true,
+    "palette": [
+      "fg",
+      "bg"
+    ],
+    "capture": 2400,
+    "controls": {
+      "placement": {
+        "type": "select",
+        "options": [
+          "left",
+          "right",
+          "top"
+        ],
+        "label": "Wet edge"
+      },
+      "reach": {
+        "type": "number",
+        "min": 0.7,
+        "max": 1.2,
+        "step": 0.05,
+        "label": "Inward reach"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.2,
+        "max": 1.6,
+        "step": 0.05,
+        "label": "Droplet pace"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause water"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Bead seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Left Streak",
+        "description": "Two runs of water gather on the left and leave a broad clear field beside them.",
+        "props": {
+          "placement": "left",
+          "reach": 1,
+          "speed": 0.9
+        }
+      },
+      {
+        "name": "Right Streak",
+        "description": "A tighter collection of beads leaves reading space to its left.",
+        "props": {
+          "placement": "right",
+          "reach": 0.85,
+          "speed": 0.75,
+          "seed": 7
+        }
+      },
+      {
+        "name": "Top Film",
+        "description": "Short runs descend from a thin horizontal film above the reading area.",
+        "props": {
+          "placement": "top",
+          "reach": 0.9,
+          "speed": 0.8,
+          "seed": 11
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "WindowCondensation",
+    "defaults": {
+      "placement": "left",
+      "reach": 1,
+      "speed": 0.9,
+      "seed": 1,
+      "paused": false,
+      "time": null
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "placement": "The edge that gathers water and reserves the other side for copy.",
+      "reach": "How far the wet area reaches inward, from 0.7 to 1.2.",
+      "speed": "The pace of the water movement, from 0.2 to 1.6."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "placement": "\"left\" | \"right\" | \"top\"",
+      "reach": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 6507
+  },
+  {
     "slug": "worn-enamel",
     "title": "Worn Enamel",
     "category": "shaders",
@@ -49535,6 +51964,211 @@
     },
     "events": {},
     "gzipBytes": 1648
+  },
+  {
+    "slug": "annotated-figure",
+    "title": "Annotated Figure",
+    "category": "ui",
+    "description": "Numbered pins on a fitted picture let readers select captions by keyboard or pointer.",
+    "tags": [
+      "figure",
+      "annotations",
+      "caption",
+      "diagram"
+    ],
+    "facets": [
+      "static",
+      "image",
+      "text",
+      "interactive",
+      "canvas"
+    ],
+    "wave": 21,
+    "release": "small-works-2026-12-09",
+    "animated": false,
+    "decorative": false,
+    "stage": "flow",
+    "palette": [
+      "fg",
+      "bg",
+      "accent",
+      "muted"
+    ],
+    "preserveOnPreset": [
+      "alt",
+      "caption",
+      "annotations",
+      "defaultValue"
+    ],
+    "controlled": {
+      "value": "valueChange"
+    },
+    "controls": {
+      "src": {
+        "type": "textarea",
+        "rows": 2,
+        "label": "Embedded raster"
+      },
+      "alt": {
+        "type": "string",
+        "label": "Alternative text"
+      },
+      "caption": {
+        "type": "string",
+        "label": "Figure caption"
+      },
+      "annotations": {
+        "type": "json",
+        "label": "Annotations"
+      },
+      "layout": {
+        "type": "select",
+        "options": [
+          "rail",
+          "below",
+          "index"
+        ],
+        "label": "Caption layout"
+      },
+      "defaultValue": {
+        "type": "string",
+        "label": "Initial note"
+      }
+    },
+    "interactions": [
+      [
+        {
+          "step": "click",
+          "selector": "[data-note=\"downpipe\"]"
+        },
+        {
+          "step": "expectEvent",
+          "name": "valueChange",
+          "detail": "downpipe"
+        },
+        {
+          "step": "expectAttr",
+          "selector": "[data-note=\"downpipe\"]",
+          "name": "aria-pressed",
+          "value": "true"
+        }
+      ],
+      [
+        {
+          "step": "press",
+          "key": "Tab"
+        },
+        {
+          "step": "expectFocus",
+          "selector": "[data-note=\"inlet\"]"
+        },
+        {
+          "step": "press",
+          "key": "Tab"
+        },
+        {
+          "step": "expectFocus",
+          "selector": "[data-note=\"downpipe\"]"
+        },
+        {
+          "step": "press",
+          "key": "Enter"
+        },
+        {
+          "step": "expectEvent",
+          "name": "valueChange",
+          "detail": "downpipe"
+        }
+      ]
+    ],
+    "presets": [
+      {
+        "name": "Sidebar",
+        "description": "The selected note sits beside the figure when the container is wide.",
+        "props": {
+          "layout": "rail"
+        }
+      },
+      {
+        "name": "Caption Below",
+        "description": "One selected note sits below the figure in a single column.",
+        "props": {
+          "layout": "below"
+        }
+      },
+      {
+        "name": "Print Index",
+        "description": "All notes are available below the picture while the pins still select a reference.",
+        "props": {
+          "layout": "index"
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AnnotatedFigure",
+    "defaults": {
+      "src": "",
+      "alt": "A roof section with a gutter, a bent downpipe and a storage tank.",
+      "caption": "Rainwater collection at the roof edge",
+      "annotations": [
+        {
+          "id": "inlet",
+          "x": 0.54,
+          "y": 0.38,
+          "title": "Gutter inlet",
+          "note": "The pitched roof drains into a low gutter behind the edge trim."
+        },
+        {
+          "id": "downpipe",
+          "x": 0.71,
+          "y": 0.54,
+          "title": "Downpipe",
+          "note": "An offset in the pipe keeps the route clear of the wall and carries water to the tank."
+        },
+        {
+          "id": "tank",
+          "x": 0.8,
+          "y": 0.78,
+          "title": "Storage tank",
+          "note": "The tank sits on a raised base and stores water before it is used in the garden."
+        }
+      ],
+      "layout": "rail",
+      "defaultValue": "inlet",
+      "value": null
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "src": "Optional embedded raster image as a PNG, JPEG, WebP, or AVIF data URL.",
+      "alt": "Alternative text for the supplied picture.",
+      "caption": "Plain language caption for the figure.",
+      "annotations": "Up to six numbered notes in reading order.",
+      "layout": "Where the selected note or full index appears.",
+      "defaultValue": "Initial note identifier in uncontrolled mode.",
+      "value": "Selected note identifier, or null for local selection."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "src": "string",
+      "alt": "string",
+      "caption": "string",
+      "annotations": "readonly FigureAnnotation[]",
+      "layout": "\"rail\" | \"below\" | \"index\"",
+      "defaultValue": "string",
+      "value": "string | null"
+    },
+    "events": {
+      "valueChange": {
+        "doc": "The identifier of the note chosen by the reader.",
+        "detail": "string"
+      }
+    },
+    "gzipBytes": 5465
   },
   {
     "slug": "avatar",
@@ -50690,6 +53324,202 @@
     "gzipBytes": 3259
   },
   {
+    "slug": "comparison-plate",
+    "title": "Comparison Plate",
+    "category": "ui",
+    "description": "A keyboard-operable reveal compares two aligned images, with original geometric studies for use without image files.",
+    "tags": [
+      "comparison",
+      "before and after",
+      "range",
+      "figure",
+      "reveal"
+    ],
+    "facets": [
+      "static",
+      "interactive"
+    ],
+    "wave": 21,
+    "release": "small-works-2026-12-09",
+    "animated": false,
+    "decorative": false,
+    "stage": "flow",
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "preserveOnPreset": [
+      "beforeSrc",
+      "afterSrc",
+      "beforeAlt",
+      "afterAlt",
+      "beforeLabel",
+      "afterLabel"
+    ],
+    "controls": {
+      "beforeSrc": {
+        "type": "textarea",
+        "rows": 2,
+        "label": "Before raster data URL"
+      },
+      "afterSrc": {
+        "type": "textarea",
+        "rows": 2,
+        "label": "After raster data URL"
+      },
+      "beforeAlt": {
+        "type": "string",
+        "label": "Before image description"
+      },
+      "afterAlt": {
+        "type": "string",
+        "label": "After image description"
+      },
+      "beforeLabel": {
+        "type": "string",
+        "label": "Before label"
+      },
+      "afterLabel": {
+        "type": "string",
+        "label": "After label"
+      },
+      "layout": {
+        "type": "select",
+        "options": [
+          "side",
+          "top",
+          "paired"
+        ],
+        "label": "Plate layout"
+      },
+      "defaultValue": {
+        "type": "number",
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "label": "Initial reveal"
+      }
+    },
+    "presets": [
+      {
+        "name": "Side Reveal",
+        "description": "Slide a vertical divider between aligned states.",
+        "props": {
+          "layout": "side",
+          "defaultValue": 52
+        }
+      },
+      {
+        "name": "Top Reveal",
+        "description": "Move a horizontal divider across the paired silhouettes.",
+        "props": {
+          "layout": "top",
+          "defaultValue": 46
+        }
+      },
+      {
+        "name": "Side By Side",
+        "description": "See two complete views in adjacent panels and vary their proportions.",
+        "props": {
+          "layout": "paired",
+          "defaultValue": 50
+        }
+      }
+    ],
+    "interactions": [
+      [
+        {
+          "step": "press",
+          "key": "Tab"
+        },
+        {
+          "step": "expectFocus",
+          "selector": "[data-part=\"reveal-range\"]"
+        },
+        {
+          "step": "press",
+          "key": "ArrowRight"
+        },
+        {
+          "step": "expectEvent",
+          "name": "valueChange",
+          "detail": 53
+        },
+        {
+          "step": "expectAttr",
+          "selector": "[data-part=\"plate\"]",
+          "name": "data-reveal",
+          "value": "53"
+        },
+        {
+          "step": "press",
+          "key": "Home"
+        },
+        {
+          "step": "expectEvent",
+          "name": "valueChange",
+          "detail": 0
+        },
+        {
+          "step": "press",
+          "key": "End"
+        },
+        {
+          "step": "expectEvent",
+          "name": "valueChange",
+          "detail": 100
+        }
+      ]
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "ComparisonPlate",
+    "defaults": {
+      "beforeSrc": "",
+      "afterSrc": "",
+      "beforeAlt": "",
+      "afterAlt": "",
+      "beforeLabel": "Before",
+      "afterLabel": "After",
+      "layout": "side",
+      "defaultValue": 52
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "beforeSrc": "Embedded PNG, JPEG, GIF, WebP or AVIF for the first state.",
+      "afterSrc": "Embedded PNG, JPEG, GIF, WebP or AVIF for the second state.",
+      "beforeAlt": "Alternative text for the embedded image in the first state.",
+      "afterAlt": "Alternative text for the embedded image in the second state.",
+      "beforeLabel": "Visible label for the first state.",
+      "afterLabel": "Visible label for the second state.",
+      "layout": "The direction of the reveal or a pair of separate plates.",
+      "defaultValue": "Amount of the second state to reveal at mount or when this starting value changes, from 0 to 100."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "beforeSrc": "string",
+      "afterSrc": "string",
+      "beforeAlt": "string",
+      "afterAlt": "string",
+      "beforeLabel": "string",
+      "afterLabel": "string",
+      "layout": "\"side\" | \"top\" | \"paired\"",
+      "defaultValue": "number"
+    },
+    "events": {
+      "valueChange": {
+        "doc": "Percentage of the second image requested by keyboard or pointer input.",
+        "detail": "number"
+      }
+    },
+    "gzipBytes": 3200
+  },
+  {
     "slug": "context-menu",
     "title": "Context Menu",
     "category": "ui",
@@ -51271,6 +54101,176 @@
     },
     "events": {},
     "gzipBytes": 1962
+  },
+  {
+    "slug": "evidence-key",
+    "title": "Evidence Key",
+    "category": "ui",
+    "description": "An accessible legend labels line weights, patterns and symbols that remain distinct in monochrome.",
+    "tags": [
+      "legend",
+      "key",
+      "line",
+      "map",
+      "drawing"
+    ],
+    "facets": [
+      "static",
+      "text"
+    ],
+    "wave": 21,
+    "release": "small-works-2026-12-09",
+    "animated": false,
+    "decorative": false,
+    "original": true,
+    "credits": [],
+    "stage": "inline",
+    "host": "div",
+    "palette": [
+      "fg",
+      "accent",
+      "muted"
+    ],
+    "controls": {
+      "title": {
+        "type": "string",
+        "label": "Legend title"
+      },
+      "entries": {
+        "type": "json",
+        "label": "Entries"
+      },
+      "arrangement": {
+        "type": "select",
+        "options": [
+          "rows",
+          "rail",
+          "grid"
+        ],
+        "label": "Legend arrangement"
+      }
+    },
+    "presets": [
+      {
+        "name": "Map",
+        "description": "Route strokes, stops and terrain marks form a short column.",
+        "props": {
+          "title": "Map key",
+          "arrangement": "rows",
+          "entries": [
+            {
+              "mark": "solid",
+              "label": "Signed route"
+            },
+            {
+              "mark": "dashed",
+              "label": "Seasonal route"
+            },
+            {
+              "mark": "point",
+              "label": "Field stop"
+            },
+            {
+              "mark": "hatch",
+              "label": "Wet ground"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Drawing",
+        "description": "Heavy and hidden edges join material and datum symbols in a wrapping rail.",
+        "props": {
+          "title": "Drawing notes",
+          "arrangement": "rail",
+          "entries": [
+            {
+              "mark": "heavy",
+              "label": "Cut edge"
+            },
+            {
+              "mark": "dashed",
+              "label": "Hidden edge"
+            },
+            {
+              "mark": "hatch",
+              "label": "Section fill"
+            },
+            {
+              "mark": "cross",
+              "label": "Datum"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Data",
+        "description": "Forecasts and observations occupy two short columns when space allows.",
+        "props": {
+          "title": "Data key",
+          "arrangement": "grid",
+          "entries": [
+            {
+              "mark": "solid",
+              "label": "Observed"
+            },
+            {
+              "mark": "dotted",
+              "label": "Forecast"
+            },
+            {
+              "mark": "point",
+              "label": "Sample"
+            },
+            {
+              "mark": "square",
+              "label": "Reference"
+            }
+          ]
+        }
+      }
+    ],
+    "exportName": "EvidenceKey",
+    "defaults": {
+      "title": "Map key",
+      "entries": [
+        {
+          "mark": "solid",
+          "label": "Signed route"
+        },
+        {
+          "mark": "dashed",
+          "label": "Seasonal route"
+        },
+        {
+          "mark": "point",
+          "label": "Field stop"
+        },
+        {
+          "mark": "hatch",
+          "label": "Wet ground"
+        }
+      ],
+      "arrangement": "rows"
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "title": "Optional visible title for the legend.",
+      "entries": "Labels and their corresponding line, symbol or pattern samples.",
+      "arrangement": "A column, wrapping rail or paired columns."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "title": "string",
+      "entries": "readonly EvidenceKeyEntry[]",
+      "arrangement": "\"rows\" | \"rail\" | \"grid\""
+    },
+    "events": {},
+    "gzipBytes": 2317
   },
   {
     "slug": "field",
@@ -53704,6 +56704,123 @@
     "gzipBytes": 2527
   },
   {
+    "slug": "specimen-label",
+    "title": "Specimen Label",
+    "category": "ui",
+    "description": "A small reusable label combines a title, source, note and optional identifier.",
+    "tags": [
+      "caption",
+      "source",
+      "object",
+      "figure",
+      "label"
+    ],
+    "facets": [
+      "static",
+      "text"
+    ],
+    "wave": 21,
+    "release": "small-works-2026-12-09",
+    "animated": false,
+    "decorative": false,
+    "original": true,
+    "credits": [],
+    "stage": "inline",
+    "host": "div",
+    "palette": [
+      "fg",
+      "accent",
+      "muted"
+    ],
+    "preserveOnPreset": [
+      "title",
+      "source",
+      "notes",
+      "identifier"
+    ],
+    "controls": {
+      "title": {
+        "type": "string",
+        "label": "Title"
+      },
+      "source": {
+        "type": "string",
+        "label": "Source or credit"
+      },
+      "notes": {
+        "type": "textarea",
+        "rows": 2,
+        "label": "Notes"
+      },
+      "identifier": {
+        "type": "string",
+        "label": "Identifier"
+      },
+      "layout": {
+        "type": "select",
+        "options": [
+          "museum",
+          "credit",
+          "lab"
+        ],
+        "label": "Label layout"
+      }
+    },
+    "presets": [
+      {
+        "name": "Museum Tag",
+        "description": "A slim side rule groups accession, title and note.",
+        "props": {
+          "layout": "museum"
+        }
+      },
+      {
+        "name": "Image Credit",
+        "description": "A slim top rule introduces a smaller caption with the credit line last.",
+        "props": {
+          "layout": "credit"
+        }
+      },
+      {
+        "name": "Lab Plate",
+        "description": "A ruled header separates identifying data from the specimen name.",
+        "props": {
+          "layout": "lab"
+        }
+      }
+    ],
+    "exportName": "SpecimenLabel",
+    "defaults": {
+      "title": "Pressed alder leaf",
+      "source": "Forest floor collection",
+      "notes": "Collected after the first autumn rain.",
+      "identifier": "F.024",
+      "layout": "museum"
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "title": "Primary name of the object, image or figure.",
+      "source": "Collection, maker or credit line, if one is available.",
+      "notes": "Short notes that appear beneath the label.",
+      "identifier": "Optional accession or figure identifier.",
+      "layout": "Arrangement of the title, identifier and supporting text."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "title": "string",
+      "source": "string",
+      "notes": "string",
+      "identifier": "string",
+      "layout": "\"museum\" | \"credit\" | \"lab\""
+    },
+    "events": {},
+    "gzipBytes": 1740
+  },
+  {
     "slug": "spinner",
     "title": "Spinner",
     "category": "ui",
@@ -53783,6 +56900,277 @@
     },
     "events": {},
     "gzipBytes": 2259
+  },
+  {
+    "slug": "swatch-selector",
+    "title": "Swatch Selector",
+    "description": "Labeled pattern swatches with a keyboard-operable choice and a live sample preview.",
+    "category": "ui",
+    "facets": [
+      "static",
+      "text",
+      "interactive"
+    ],
+    "tags": [
+      "swatch",
+      "pattern",
+      "radio",
+      "ink",
+      "finish"
+    ],
+    "wave": 21,
+    "release": "small-works-2026-12-09",
+    "original": true,
+    "credits": [],
+    "animated": false,
+    "decorative": false,
+    "stage": "flow",
+    "palette": [
+      "fg",
+      "bg",
+      "accent",
+      "muted"
+    ],
+    "controlled": {
+      "value": "valueChange"
+    },
+    "controls": {
+      "options": {
+        "type": "json",
+        "label": "Swatches"
+      },
+      "label": {
+        "type": "string",
+        "label": "Group label"
+      },
+      "defaultValue": {
+        "type": "string",
+        "label": "Starting option"
+      }
+    },
+    "presets": [
+      {
+        "name": "Line Set",
+        "description": "Continuous, dashed, and double rules for technical drawings.",
+        "props": {
+          "label": "Line finish",
+          "defaultValue": "solid",
+          "options": [
+            {
+              "id": "solid",
+              "label": "Solid",
+              "kind": "solid",
+              "tone": 0.86,
+              "value": "One continuous rule"
+            },
+            {
+              "id": "dashed",
+              "label": "Dashed",
+              "kind": "dashed",
+              "tone": 0.74,
+              "value": "10 px line · 5 px gap"
+            },
+            {
+              "id": "double",
+              "label": "Double",
+              "kind": "double",
+              "tone": 0.9,
+              "value": "Two parallel rules"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Printed Texture",
+        "description": "Stipple and two directional hatches for printed fills.",
+        "props": {
+          "label": "Printed texture",
+          "defaultValue": "stipple",
+          "options": [
+            {
+              "id": "stipple",
+              "label": "Stipple",
+              "kind": "dots",
+              "tone": 0.92,
+              "value": "6 px pitch"
+            },
+            {
+              "id": "hatch",
+              "label": "Hatch",
+              "kind": "hatch",
+              "tone": 0.74,
+              "value": "135° direction"
+            },
+            {
+              "id": "mesh",
+              "label": "Crosshatch",
+              "kind": "crosshatch",
+              "tone": 0.62,
+              "value": "45° and 135° directions"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Material Samples",
+        "description": "Four surfaces with fine grain, stepped bands, or directional weave.",
+        "props": {
+          "label": "Material sample",
+          "defaultValue": "paper",
+          "options": [
+            {
+              "id": "paper",
+              "label": "Drawing paper",
+              "kind": "grain",
+              "tone": 0.38,
+              "value": "Fine tooth"
+            },
+            {
+              "id": "laminate",
+              "label": "Laminate",
+              "kind": "steps",
+              "tone": 0.67,
+              "value": "Stepped surface"
+            },
+            {
+              "id": "linen",
+              "label": "Linen",
+              "kind": "weave",
+              "tone": 0.48,
+              "value": "Plain weave"
+            },
+            {
+              "id": "board",
+              "label": "Fiberboard",
+              "kind": "hatch",
+              "tone": 0.56,
+              "value": "Diagonal fiber"
+            }
+          ]
+        }
+      }
+    ],
+    "interactions": [
+      [
+        {
+          "step": "click",
+          "selector": "input[data-swatch=\"dashed\"]"
+        },
+        {
+          "step": "expectEvent",
+          "name": "valueChange",
+          "detail": "dashed"
+        },
+        {
+          "step": "expectAttr",
+          "selector": "[data-part=\"preview\"]",
+          "name": "data-value",
+          "value": "dashed"
+        }
+      ],
+      [
+        {
+          "step": "press",
+          "key": "Tab"
+        },
+        {
+          "step": "expectFocus",
+          "selector": "input[data-swatch=\"solid\"]"
+        },
+        {
+          "step": "press",
+          "key": "ArrowRight"
+        },
+        {
+          "step": "expectEvent",
+          "name": "valueChange",
+          "detail": "dashed"
+        },
+        {
+          "step": "expectAttr",
+          "selector": "[data-part=\"preview\"]",
+          "name": "data-value",
+          "value": "dashed"
+        },
+        {
+          "step": "expectFocus",
+          "selector": "input[data-swatch=\"dashed\"]"
+        },
+        {
+          "step": "press",
+          "key": "Space"
+        },
+        {
+          "step": "press",
+          "key": "ArrowRight"
+        },
+        {
+          "step": "expectEvent",
+          "name": "valueChange",
+          "detail": "double"
+        },
+        {
+          "step": "expectAttr",
+          "selector": "[data-part=\"preview\"]",
+          "name": "data-value",
+          "value": "double"
+        }
+      ]
+    ],
+    "exportName": "SwatchSelector",
+    "defaults": {
+      "options": [
+        {
+          "id": "solid",
+          "label": "Solid",
+          "kind": "solid",
+          "tone": 0.86,
+          "value": "One continuous rule"
+        },
+        {
+          "id": "dashed",
+          "label": "Dashed",
+          "kind": "dashed",
+          "tone": 0.74,
+          "value": "10 px line · 5 px gap"
+        },
+        {
+          "id": "double",
+          "label": "Double",
+          "kind": "double",
+          "tone": 0.9,
+          "value": "Two parallel rules"
+        }
+      ],
+      "label": "Line finish",
+      "defaultValue": "solid",
+      "value": null
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "options": "Available swatches in display order.",
+      "label": "Visible legend and accessible name of the radio group.",
+      "defaultValue": "Starting option id when the selection is uncontrolled.",
+      "value": "Controlled option id, or null for uncontrolled selection."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "options": "SwatchOption[]",
+      "label": "string",
+      "defaultValue": "string",
+      "value": "string | null"
+    },
+    "events": {
+      "valueChange": {
+        "doc": "The option id requested through a radio's native pointer or keyboard input.",
+        "detail": "string"
+      }
+    },
+    "gzipBytes": 3490
   },
   {
     "slug": "table",
