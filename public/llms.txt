@@ -10,6 +10,7 @@ Install any component with `npx shadcn@latest add https://picagram.dev/r/<slug>.
 - [Archive tree](https://picagram.dev/c/ascii-archive-tree.md): An expandable archival finding aid with character branch prefixes and editable collection metadata.
 - [ASCII Balance Mobile](https://picagram.dev/c/ascii-balance-mobile.md): An asymmetric suspended mobile carries shaded counterweights on connected rods, with vertical hangers and restrained coupled sways.
 - [ASCII Bellows](https://picagram.dev/c/ascii-bellows.md): A finite pleated bellows expands between two square end plates, with alternating measured face densities and straight corner ribs preserving its depth.
+- [Bellows Camera](https://picagram.dev/c/ascii-bellows-camera.md): A folding field camera stands on a tripod with its bellows extended.
 - [Bench Caliper](https://picagram.dev/c/ascii-bench-caliper.md): A moving jaw crosses a fixed scale until it meets the specimen and its gap reading settles.
 - [ASCII Binary Tide](https://picagram.dev/c/ascii-binary-tide.md): Slow analytic waves gather binary glyphs into broad density bands, with an optional clear center for reading content.
 - [ASCII Braided Cords](https://picagram.dev/c/ascii-braided-cords.md): Three finite shaded glyph cords braid vertically, leaving clear depth gaps as their crossings travel downward.
@@ -18,27 +19,35 @@ Install any component with `npx shadcn@latest add https://picagram.dev/r/<slug>.
 - [ASCII Catenary Net](https://picagram.dev/c/ascii-catenary-net.md): Curved braille cables and transverse ties form a finite hanging net between two upright posts, with fixed attachment rings and a low travelling wave.
 - [ASCII Cellular Tape](https://picagram.dev/c/ascii-cellular-tape.md): An elementary cellular automaton unfolds row by row into a numbered ASCII tape, with its rule table and current generation always visible.
 - [ASCII Chain Drive](https://picagram.dev/c/ascii-chain-drive.md): A closed chain of discrete glyph links drives two unequal toothed sprockets through straight connecting runs.
+- [Chambered Nautilus](https://picagram.dev/c/ascii-chambered-nautilus.md): A nautilus shell opens into a broad, fluted lip.
 - [Circuit Board](https://picagram.dev/c/ascii-circuit-board.md): A character series circuit schematic with a selectable component inventory and readable terminal facts.
 - [Clock Correction](https://picagram.dev/c/ascii-clock-correction.md): A correction scale drifts from a fixed clock reference, then catches up until both index marks align.
 - [Comparison Grid](https://picagram.dev/c/ascii-comparison-grid.md): An aligned character specimen matrix with selectable columns and readable material measurements.
+- [Cut Pomegranate](https://picagram.dev/c/ascii-cut-pomegranate.md): A crowned pomegranate sits open with five pockets of seeds.
 - [ASCII Diffraction Screen](https://picagram.dev/c/ascii-diffraction-screen.md): An analytic illustration of two narrow openings and gently breathing glyph fringes around a stable central band, using illustrative units.
 - [ASCII Elastic Membrane](https://picagram.dev/c/ascii-elastic-membrane.md): A finite rectangular glyph lattice carries smooth standing modes in an oblique view while its edges stay pinned.
+- [Enamel Kettle](https://picagram.dev/c/ascii-enamel-kettle.md): A wide enamel kettle has a bowed handle and a rising spout.
 - [Escapement](https://picagram.dev/c/ascii-escapement.md): Two anchor pallets take turns holding a toothed clock wheel and releasing it to the next catch.
 - [ASCII Exhibition Map](https://picagram.dev/c/ascii-exhibition-map.md): A floor plan drawn in box-drawing glyphs from room rectangles and doors, with a route-ordered room list that selects and fills one room.
 - [ASCII Expanding Truss](https://picagram.dev/c/ascii-expanding-truss.md): A finite circular truss opens through continuous crossed bars, with fine rear links, shared end pins and sliding crossing pins in short slots.
 - [ASCII Folding Fan](https://picagram.dev/c/ascii-folding-fan.md): A finite pleated glyph fan opens gently around a fixed hinge, with alternating shaded faces and visible creases.
+- [Folding Ruler](https://picagram.dev/c/ascii-folding-ruler.md): Three wooden ruler leaves open into a zigzag around two brass pivots.
 - [ASCII Folio Ledger](https://picagram.dev/c/ascii-folio-ledger.md): A portfolio ledger with a character index, open project register, case disclosures and a practical contact brief.
 - [ASCII Fretboard](https://picagram.dev/c/ascii-fretboard.md): A monospace fretboard maps MIDI string tuning and root-relative scale intervals to real pitches, marking roots with brackets.
+- [Funicular Crossing](https://picagram.dev/c/ascii-funicular-crossing.md): Two counterbalanced hillside cars climb and descend past a split in the track.
 - [Garden Plan](https://picagram.dev/c/ascii-garden-plan.md): A fixed character planting bed with seasonal layouts, crop spacing records, and practical notes.
 - [ASCII Gear Train](https://picagram.dev/c/ascii-gear-train.md): Three finite spur gears share one tooth pitch and counterrotate at their tooth count ratios, with open spokes and fixed hub bearings.
 - [ASCII Glyph Carousel](https://picagram.dev/c/ascii-glyph-carousel.md): Upright word panels circle in perspective, with readable front text and dimmer rear panels hidden by nearer faces.
 - [Groundwater Section](https://picagram.dev/c/ascii-groundwater-section.md): A changing water level crosses fixed geological layers and appears at a bank or in a well.
 - [ASCII Gyroscope](https://picagram.dev/c/ascii-gyroscope.md): Three nested glyph wire rings precess around a fixed center, with dim rear arcs and one accent joint revealing their depth.
+- [Handcar](https://picagram.dev/c/ascii-handcar.md): A pump trolley travels along a straight rail while its walking beam rocks over the axle.
 - [ASCII Harmonic Stack](https://picagram.dev/c/ascii-harmonic-stack.md): Offset harmonic profiles drift through a measured glyph field, with overlapping silhouettes and one accented front contour.
 - [Headway Strip](https://picagram.dev/c/ascii-headway-strip.md): Two vehicles cross a fixed route and close their gap as the leader dwells at a station.
 - [ASCII Helix Ladder](https://picagram.dev/c/ascii-helix-ladder.md): Two continuous braille strands rotate around evenly spaced rungs, with a fine rear edge and a heavier near edge.
 - [ASCII Image](https://picagram.dev/c/ascii-image.md): An image drawn as a grid of glyphs, each chosen by the ink it actually puts down in the font in use.
 - [Isometric room](https://picagram.dev/c/ascii-isometric-room.md): A fixed-cell character room elevation with a compact mobile plan, object selection and inventory facts.
+- [Jellyfish Bell](https://picagram.dev/c/ascii-jellyfish-bell.md): A jellyfish contracts its ribbed bell while its trailing tentacles curl through the water.
+- [Kingfisher Perch](https://picagram.dev/c/ascii-kingfisher-perch.md): A kingfisher tips its long bill over a reed.
 - [ASCII Library Catalog](https://picagram.dev/c/ascii-library-catalog.md): A reading collection with a character bookshelf, selectable catalogue rows, useful book notes and a curated reading route.
 - [ASCII Lift Bridge](https://picagram.dev/c/ascii-lift-bridge.md): Two rigid bascule leaves meet over a quiet channel, then open about fixed hinge bearings between braced towers and straight tension links.
 - [ASCII Linkage Rosette](https://picagram.dev/c/ascii-linkage-rosette.md): Radial chains of hinged diamonds open and close together around a small stationary hub.
@@ -54,8 +63,10 @@ Install any component with `npx shadcn@latest add https://picagram.dev/r/<slug>.
 - [Packet Route](https://picagram.dev/c/ascii-packet-route.md): A supplied network route drawn as a character hop map with selectable latency records and an ordered route.
 - [Page Imposition](https://picagram.dev/c/ascii-page-imposition.md): A printed sheet folds around fixed creases to show how numbered panels become a booklet or accordion.
 - [ASCII Piano Roll](https://picagram.dev/c/ascii-piano-roll.md): Supplied notes align by pitch and beat on a monospace grid, with duration-sized bars and accessible controlled selection.
+- [Pine Cone](https://picagram.dev/c/ascii-pine-cone.md): A pine cone hangs point down from a short woody stem.
 - [Plotter Queue](https://picagram.dev/c/ascii-plotter-queue.md): A mechanical carriage draws paths in stroke order, lifts the pen between lines, and feeds the finished sheet through its rollers.
 - [ASCII Pointer Ripple](https://picagram.dev/c/ascii-pointer-ripple.md): A glyph field of low-density noise that sends rippling rings outward from the pointer, as if the grid were water.
+- [Potter's Wheel](https://picagram.dev/c/ascii-potters-wheel.md): Turning clay carries a moving slip mark around a vessel on a low kick wheel.
 - [ASCII Press Wire](https://picagram.dev/c/ascii-press-wire.md): A local wire edition with a character teletype masthead, lead dispatch, timestamped reports and transparent corrections.
 - [Process map](https://picagram.dev/c/ascii-process-map.md): A decision flow drawn in box-drawing characters, with native choices that trace the selected route.
 - [Proofreader's Margin](https://picagram.dev/c/ascii-proofreaders-margin.md): Carets lead to proofreading corrections in the margins of a fixed printed specimen.
@@ -65,27 +76,36 @@ Install any component with `npx shadcn@latest add https://picagram.dev/r/<slug>.
 - [Rangefinder Patch](https://picagram.dev/c/ascii-rangefinder-patch.md): Two halves of a glyph drawing slide into register inside a fixed optical finder.
 - [Release room](https://picagram.dev/c/ascii-release-room.md): A software release page with a character branch graph, version selection and compatibility notes.
 - [ASCII Reveal](https://picagram.dev/c/ascii-reveal.md): Text that resolves from scrambled glyphs into its final characters, left to right.
+- [River Gauge](https://picagram.dev/c/ascii-river-gauge.md): A ruled gauge post stands in moving water while a float follows the changing level.
 - [ASCII Rolling Cube](https://picagram.dev/c/ascii-rolling-cube.md): One solid cube turns through shaded glyph faces with crisp braille edges above a short baseline and an offset contact marker.
 - [ASCII Scissor Lift](https://picagram.dev/c/ascii-scissor-lift.md): Equal-length crossed bars raise a solid load on a level platform, with visible pivots, a sliding foot and a fixed wheeled base.
 - [Score Strip](https://picagram.dev/c/ascii-score-strip.md): Character time tracks with selectable performance movements and a readable cue register.
 - [ASCII Screw Conveyor](https://picagram.dev/c/ascii-screw-conveyor.md): Broad continuous screw flights turn around a diagonal shaft between two bearing blocks, carrying three tiny solid loads inside a lower trough.
 - [Seam Allowance](https://picagram.dev/c/ascii-seam-allowance.md): A stitching point follows a dashed inset seam inside a notched paper sewing pattern.
+- [Seed Parachutes](https://picagram.dev/c/ascii-seed-parachutes.md): Feathered seeds drift away from a dandelion head on a bowed stalk.
 - [Semaphore Pair](https://picagram.dev/c/ascii-semaphore-pair.md): Two signal blades take turns moving around fixed bearings on a gantry, shore mast, or pair of posts.
+- [Sewing Machine](https://picagram.dev/c/ascii-sewing-machine.md): A cast iron sewing machine spans a needle plate and a large handwheel.
 - [ASCII Shuttle Loom](https://picagram.dev/c/ascii-shuttle-loom.md): A finite upright loom lifts alternating warp banks as one shuttle passes through its working shed above a continuously fed woven strip.
 - [ASCII Slat Canopy](https://picagram.dev/c/ascii-slat-canopy.md): Parallel curved slats tilt in a finite open vault, joined by two eaves and a sparse crown rail.
 - [ASCII Solid](https://picagram.dev/c/ascii-solid.md): A torus, sphere, or cube rotated in three dimensions and shaded with the measured ramp.
 - [ASCII Spiral Current](https://picagram.dev/c/ascii-spiral-current.md): Broad interleaved glyph ribbons turn slowly around an open center, with measured density across each trace and one accented outer tip.
 - [ASCII String Modes](https://picagram.dev/c/ascii-string-modes.md): Three separated strings oscillate between fixed anchors, with consecutive standing modes, stationary nodes and sparse preceding traces.
+- [Swallows on Wire](https://picagram.dev/c/ascii-swallows-on-wire.md): A swallow banks above perched birds on a sagging telephone wire.
+- [Tea Strainer](https://picagram.dev/c/ascii-tea-strainer.md): Tea falls from a suspended mesh basket into the open mouth of a cup.
 - [ASCII Tension Sail](https://picagram.dev/c/ascii-tension-sail.md): A finite triangular textile saddle stretches between three visible anchors, with bowed edges, a denser near corner and a gentle interior breeze.
 - [ASCII Text](https://picagram.dev/c/ascii-text.md): A headline rastered from a display face, then redrawn as a grid of glyphs chosen by measured ink and shape.
 - [ASCII Topo](https://picagram.dev/c/ascii-topo.md): Contour lines of a slowly drifting noise height field, drawn like a topographic survey in text.
 - [ASCII Tree Rings](https://picagram.dev/c/ascii-tree-rings.md): Annual growth values determine the spacing of nested, irregular ASCII tree rings, with a selected year's band accented.
+- [Umbrella Drip](https://picagram.dev/c/ascii-umbrella-drip.md): Water slips from the tips of a sheltering umbrella and rings spread on the pavement.
 - [Vacuum Former](https://picagram.dev/c/ascii-vacuum-former.md): A marked sheet lowers between guide rails and bends over the shoulders of a fixed forming die.
 - [ASCII Video](https://picagram.dev/c/ascii-video.md): A video or webcam feed drawn as a live grid of glyphs, chosen each frame by the ink they put down in the font in use.
+- [Walking Compass](https://picagram.dev/c/ascii-walking-compass.md): A hinged drafting compass plants one point, swings its other leg, and steps across a ruled sheet.
 - [ASCII Wave Tank](https://picagram.dev/c/ascii-wave-tank.md): A bounded shallow-water simulation uses measured ASCII density as timed impulses reflect from tank walls and supplied solid barriers.
 - [ASCII Waves](https://picagram.dev/c/ascii-waves.md): Interference between a few drifting circular wave sources, drawn as glyph density that crosses and beats.
 - [Weather Station](https://picagram.dev/c/ascii-weather-station.md): Historical weather samples with a character wind rose, seven day rainfall plot, and readable measurements.
+- [Wind Sock](https://picagram.dev/c/ascii-wind-sock.md): A striped fabric wind sock lifts and folds around its mast.
 - [ASCII Wind Tunnel](https://picagram.dev/c/ascii-wind-tunnel.md): Analytic glyph streamlines bend around a fixed circular obstacle and curl through a drifting wake, with an optional clear center for reading content.
+- [Zoetrope Drum](https://picagram.dev/c/ascii-zoetrope-drum.md): Viewing slots travel around a striped drum above a stationary spindle and foot.
 
 ## Text mode
 
@@ -96,6 +116,12 @@ Install any component with `npx shadcn@latest add https://picagram.dev/r/<slug>.
 - [Block Banner](https://picagram.dev/c/block-banner.md): Large block letters drawn in text from an original five row pixel font, sized to fit the host's width.
 - [Block Image](https://picagram.dev/c/block-image.md): An image drawn with the sixteen quadrant block characters, each matching the corners a 2 by 2 sample fills.
 - [Braille Image](https://picagram.dev/c/braille-image.md): An image drawn with braille characters, each cell's eight dots giving twice the horizontal and four times the vertical resolution of plain ASCII.
+- [Ferry Transfer](https://picagram.dev/c/ferry-transfer.md): A punched paper transfer sets a crossing and departure time on either side of a tear line.
+- [Field Postcard](https://picagram.dev/c/field-postcard.md): A handwritten-length dispatch shares a postcard with its address and a small ASCII postage stamp.
+- [Kitchen Recipe Slip](https://picagram.dev/c/kitchen-recipe-slip.md): A kitchen slip pairs a short ingredient list with numbered instructions in three print layouts.
+- [Market Tally](https://picagram.dev/c/market-tally.md): A market ledger pairs written quantities with legible groups of five tally marks.
+- [Printer’s Colophon](https://picagram.dev/c/printers-colophon.md): A compact imprint closes a publication with a printer’s mark, edition and production credits.
+- [Weather Wire](https://picagram.dev/c/weather-wire.md): An editable station bulletin sets a large observation above a row of measured conditions.
 
 ## Dither
 
@@ -182,10 +208,12 @@ Install any component with `npx shadcn@latest add https://picagram.dev/r/<slug>.
 
 ## Shaders
 
+- [Amber Inclusion](https://picagram.dev/c/amber-inclusion.md): A winged insect, fern tip or air pocket hangs inside a polished piece of resin that turns under the light.
 - [Aurora](https://picagram.dev/c/aurora.md): Layered curtains of accent light standing on bowed lower borders, striated by vertical rays and dithered between a few tone steps on the GPU.
 - [Braided Cable](https://picagram.dev/c/braided-cable.md): A finite S shaped cable carries cylindrical braid bundles through visible over and under crossings, with recessed seams and one restrained moving light.
 - [Bristle Nap](https://picagram.dev/c/bristle-nap.md): A moving brush pass turns the fibers of a short pile swatch and leaves a track that slowly relaxes.
 - [Brushed Alloy](https://picagram.dev/c/brushed-alloy.md): Fine directional grooves on a shallow alloy plate catch two broad moving light bands, with ordered tone and a palette-based CSS fallback.
+- [Brushed Record](https://picagram.dev/c/brushed-record.md): A pickup rides the bands of a turning record as a wedge of light crosses its concentric grooves.
 - [Bubble Wrap Compression](https://picagram.dev/c/bubble-wrap-compression.md): A moving load flattens molded cells in a swatch of bubble wrap, and the cavities recover as the pressure moves on.
 - [Capillary Ink](https://picagram.dev/c/capillary-ink.md): Pigment wicks into directional paper fibers from a fixed edge and leaves an open field for type.
 - [Caustic Field](https://picagram.dev/c/caustic-field.md): The net of bright filaments light draws on a pool floor, refracted through a slow wave surface and dithered on the GPU.
@@ -196,23 +224,30 @@ Install any component with `npx shadcn@latest add https://picagram.dev/r/<slug>.
 - [Crazed Ceramic](https://picagram.dev/c/crazed-ceramic.md): Asymmetric fracture flanks, recessed crack cores and raised glaze lips interrupt a quiet continuous ceramic relief under one grazing reflection.
 - [Cut Paper Relief](https://picagram.dev/c/cut-paper-relief.md): Nested rounded paper cuts gather along the left and lower edges around a clear opening, with light and shadows derived from the same stepped surface.
 - [Deckled Paper](https://picagram.dev/c/deckled-paper.md): One finite deckle-edged sheet holds fine irregular fibers and a shallow bowed face under slow grazing light.
+- [Diffraction Spokes](https://picagram.dev/c/diffraction-spokes.md): A collimated ray meets a ruled grating and opens into a fan of fine changing diffraction orders.
 - [End Grain](https://picagram.dev/c/end-grain.md): Uneven organic growth rings surround an off-center pith, with narrow medullary rays and matte relief under calm grazing light.
 - [Etched Radial](https://picagram.dev/c/etched-radial.md): Concentric machining grooves catch slowly rotating anisotropic highlights around an offset center, with dithered material shading.
 - [Faceted Crystal](https://picagram.dev/c/faceted-crystal.md): A finite crystal lozenge refracts a few reference rules through its continuous table, with connected crown and pavilion facets.
 - [Fluted Shell](https://picagram.dev/c/fluted-shell.md): A bounded concave shell carries radial flutes and a scalloped rim above a fixed hinge under slowly moving light.
 - [Fluted Tunnel](https://picagram.dev/c/fluted-tunnel.md): A finite near lip frames continuous fluted walls and receding chamber joins around an open far aperture under slow grazing light.
+- [Folded Fanlight](https://picagram.dev/c/folded-fanlight.md): A traveling band of daylight crosses radial pleats inside an arched fanlight window.
 - [Folded Vellum](https://picagram.dev/c/folded-vellum.md): One finite accordion sheet carries quiet printed rules through translucent panel overlaps, with connected creases and diffuse paper lighting.
+- [Fresnel Steps](https://picagram.dev/c/fresnel-steps.md): A lighthouse lens catches a traveling beam across stepped glass rings and the small bullseye at its center.
 - [Frost Front](https://picagram.dev/c/frost-front.md): Angular frost stems branch from a cold window edge and leave the center of the pane clear.
 - [Frosted Block](https://picagram.dev/c/frosted-block.md): A finite bevelled glass slab refracts crisp lines through a lightly grained face under slowly moving directional light.
 - [Glass Ripple Lens](https://picagram.dev/c/glass-ripple-lens.md): One offset circular lens refracts a crisp ruled field, with shallow internal ripples, a directional rim highlight, and a quiet outer ground.
 - [Graphite Burnish](https://picagram.dev/c/graphite-burnish.md): Grazing light reveals the polished overlap of graphite strokes on a paper sample.
 - [Hammered Foil](https://picagram.dev/c/hammered-foil.md): Irregular rounded hammer depressions catch a broad directional reflection across a shallow metallic sheet.
 - [Honeycomb Core](https://picagram.dev/c/honeycomb-core.md): A finite stepped slab exposes thick open hexagonal cells, front web rims and shaded interior walls beneath one slow directional light.
+- [Ink Marbling Comb](https://picagram.dev/c/ink-marbling-comb.md): A toothed comb pulls striped ink into feathered curls across a shallow rectangular marbling bath.
+- [Iris Diaphragm](https://picagram.dev/c/iris-diaphragm.md): Overlapping steel leaves open and close around the polygonal eye of a lens diaphragm.
 - [Knurled Drum](https://picagram.dev/c/knurled-drum.md): A finite cylindrical drum turns raised diamond facets under one grazing light, bounded by plain machined rings and a visible end face.
 - [Laminate Edge](https://picagram.dev/c/laminate-edge.md): Grazing light reveals the bonded layers and grain along the cut edge of a finite laminate sample.
+- [Lenslet Page](https://picagram.dev/c/lenslet-page.md): A row of glass lenslets breaks a moving ruled line into bowed magnified segments.
 - [Lenticular Ridges](https://picagram.dev/c/lenticular-ridges.md): Shallow parallel ridges refract an analytic line field while a slow grazing light reveals their curved faces, with a visible CSS fallback.
 - [Liquid Metal](https://picagram.dev/c/liquid-metal.md): Slow blobs merge and part like drops of mercury, each surface mirroring a two band horizon through summed fields and reflection mapping.
 - [Mesh Gradient](https://picagram.dev/c/mesh-gradient.md): A slow mesh of accent and ink fields, folded together by noise and dithered between a few tone steps on the GPU.
+- [Moving Sundial](https://picagram.dev/c/moving-sundial.md): A triangular gnomon casts a turning wedge across a calibrated dial plate.
 - [Orbiting Halftone](https://picagram.dev/c/orbiting-halftone.md): Three broad tone discs drift in small unequal orbits, combining printed coverage on a fixed halftone screen with stationary dot centers.
 - [Peel Test](https://picagram.dev/c/peel-test.md): A laminate lifts from a matte board with a curved free edge that follows the moving line of contact.
 - [Perforated Screen](https://picagram.dev/c/perforated-screen.md): Staggered round holes expose a lower receiving plane beneath a shallow metal sheet, with cylindrical rims and aligned moving shadows.
@@ -223,6 +258,7 @@ Install any component with `npx shadcn@latest add https://picagram.dev/r/<slug>.
 - [Quilted Surface](https://picagram.dev/c/quilted-surface.md): Shallow padded diamond cells catch slow grazing light, with fine recessed seams, dithered faces and a visible CSS fallback.
 - [Ribbed Glass](https://picagram.dev/c/ribbed-glass.md): Broad cylindrical ribs refract a fixed tilted line grid through a finite thick glass slab, with a rolled bevel and a restrained moving reflection.
 - [Ripple Field](https://picagram.dev/c/ripple-field.md): Rings spread from seeded drops on a still surface, dispersing as they travel and cancelling where they cross, dithered on the GPU.
+- [Salt Terraces](https://picagram.dev/c/salt-terraces.md): Thin mineral ledges descend into brine pools where a moving waterline picks out the lowest step.
 - [Sand Ripples](https://picagram.dev/c/sand-ripples.md): A finite low dune patch carries asymmetric windward rises, short sheltered faces and fine sand grain under one slow grazing light.
 - [Satin Ribbon](https://picagram.dev/c/satin-ribbon.md): One finite broad satin ribbon makes a loose S fold and a partial twist, carrying directional fiber sheen between its visible cut edges.
 - [Scan Beam](https://picagram.dev/c/scan-beam.md): A radar plan position display whose accent beam sweeps hairline rings and spokes, lighting seeded echoes that decay in dithered steps.
@@ -230,10 +266,12 @@ Install any component with `npx shadcn@latest add https://picagram.dev/r/<slug>.
 - [Shader Flow](https://picagram.dev/c/shader-flow.md): Hairline contour bands drift through the ground like a slow current, folded by domain-warped noise on the GPU.
 - [Shadow Lattice](https://picagram.dev/c/shadow-lattice.md): A slowly moving grazing light casts coherent, dithered shadows through shallow crossed ribs, with a palette-based CSS fallback.
 - [Smocked Cloth](https://picagram.dev/c/smocked-cloth.md): Fabric folds gather and relax around fixed stitches inside a narrow sewn hem.
+- [Soap Bubble Neck](https://picagram.dev/c/soap-bubble-neck.md): Two hollow soap membranes draw together around a narrow neck while interference fringes slip along their skin.
 - [Soap Film Drain](https://picagram.dev/c/soap-film-drain.md): Bands of uneven thickness descend through a soap film held by a fixed wire frame.
 - [Stippled Silk](https://picagram.dev/c/stippled-silk.md): Fine woven threads bend and compress with broad cloth folds under a slow grazing light, rendered in ordered tone with a CSS fallback.
 - [Stratified Stone](https://picagram.dev/c/stratified-stone.md): Broad stacked sediment faces and bevelled edges reveal a finite stone slab, with displaced bedding across a subordinate fault under grazing light.
 - [Terraced Blocks](https://picagram.dev/c/terraced-blocks.md): Finite staggered rectangular plateaus descend toward one clear opening, with beveled faces and shadows cast by their actual heights.
+- [Tide Polished Pebble](https://picagram.dev/c/tide-polished-pebble.md): Light rolls over a waterworn stone, tracing its mineral seam above a few low ripples.
 - [Tunnel Grid](https://picagram.dev/c/tunnel-grid.md): A slow flight down a tunnel drawn as a hairline grid, mapped by angle and inverse distance into a receding texture.
 - [Twill Weave](https://picagram.dev/c/twill-weave.md): A finite fabric swatch interlaces wide flat bundles in a two over two under twill, with a structural diagonal, fine frayed ends and directional sheen.
 - [Voronoi Drift](https://picagram.dev/c/voronoi-drift.md): A plane divided into territories around slowly drifting sites, each cell a flat dithered accent tone behind a fg hairline.
@@ -416,17 +454,29 @@ Install any component with `npx shadcn@latest add https://picagram.dev/r/<slug>.
 - [Paper theatre](https://picagram.dev/c/paper-theatre.md): An original paper stage with an act program, chapter cues and company notes.
 - [Parcel Switchyard](https://picagram.dev/c/parcel-switchyard.md): A hinged guide routes one parcel at a time from a roller bed into two covered receivers.
 - [Perspective Maze](https://picagram.dev/c/perspective-maze.md): A supplied wall grid becomes a perspective viewport with collision-safe navigation, native controls, and a text-map fallback.
+- [Apple Cider Mill](https://picagram.dev/c/pixel-apple-cider-mill.md): A paddled waterwheel turns beside a gabled cider house and a slatted apple crate.
 - [Basalt Crater](https://picagram.dev/c/pixel-basalt-crater.md): Broken basalt shoulders expose a deep lava well where three broad crust rafts circulate through a connected channel.
+- [Courier Kiosk](https://picagram.dev/c/pixel-courier-kiosk.md): A cargo bicycle travels past the awning and sorted parcel bins of a neighborhood courier kiosk.
 - [Dune Slipface](https://picagram.dev/c/pixel-dune-slipface.md): A low broad dune carries short dry sand releases across a quiet slipface into a contained receiving apron.
 - [Fern Log](https://picagram.dev/c/pixel-fern-log.md): A large curled snail follows the bark of a hollow fallen log between broad, still fern fans.
+- [Fire Lookout](https://picagram.dev/c/pixel-fire-lookout.md): A signal flag ripples above the glazed cabin of a timber fire lookout.
+- [Funfair Wheel](https://picagram.dev/c/pixel-funfair-wheel.md): Hanging gondolas stay upright while an open spoked fairground wheel turns above its boarding platform.
 - [Hanging Waterfall](https://picagram.dev/c/pixel-hanging-waterfall.md): A broad stepped stream spills over split rock strata into a shallow plunge basin and open outlet.
 - [Heron Blind](https://picagram.dev/c/pixel-heron-blind.md): A heron steps through a shallow cutaway wetland and plants its toes in a small ripple.
 - [Kelp Canyon](https://picagram.dev/c/pixel-kelp-canyon.md): A passing current bends broad kelp blades above fixed roots on cutaway stone shelves.
+- [Lava Tube](https://picagram.dev/c/pixel-lava-tube.md): A thick ribbon of lava rolls across the exposed floor of a fractured basalt tube.
 - [Lily Pond](https://picagram.dev/c/pixel-lily-pond.md): A large fish circles broad lily pads and a low cupped lotus in a shallow pond cut into a grassy tile.
+- [Linen Yard](https://picagram.dev/c/pixel-linen-yard.md): Hanging sheets catch a traveling fold between timber laundry posts.
+- [Observatory Dome](https://picagram.dev/c/pixel-observatory-dome.md): A faceted observatory dome turns its open slit and telescope above a squat masonry drum.
+- [Rooftop Apiary](https://picagram.dev/c/pixel-rooftop-apiary.md): Bands of bees make low looping flights between stacked rooftop hives and a planted bed.
 - [Salmon Ladder](https://picagram.dev/c/pixel-salmon-ladder.md): A salmon leaps through two open weir slots in a stepped channel and returns through a covered bypass.
+- [Sandhill Roost](https://picagram.dev/c/pixel-sandhill-roost.md): Long-necked cranes rise and dip their heads among narrow reed islands.
+- [Seaplane Slip](https://picagram.dev/c/pixel-seaplane-slip.md): A high-wing floatplane nods on twin pontoons beside a timber landing slip.
 - [Snowline Traverse](https://picagram.dev/c/pixel-snowline-traverse.md): A skier cuts wide turns across an exposed snowfield with narrow tracks following the slope.
 - [Terraced Garden](https://picagram.dev/c/pixel-terraced-garden.md): Broad crop clumps alternate with bare soil and connected irrigation rills across three deep hillside terraces.
 - [Tidal Shelf](https://picagram.dev/c/pixel-tidal-shelf.md): One connected tide enters coastal cuts, fills exposed pool margins and drains beneath a dry rock ridge.
+- [Tollbooth](https://picagram.dev/c/pixel-tollbooth.md): A striped barrier rises as a small car passes a glazed toll kiosk.
+- [Tug and Barge](https://picagram.dev/c/pixel-tug-and-barge.md): A short tug holds a loaded barge on its towline between channel markers.
 - [Wind Grove](https://picagram.dev/c/pixel-wind-grove.md): Uneven foliage clusters sway on attached branches above exposed roots, a hollow stump and a finite island.
 - [Ridge Cableway](https://picagram.dev/c/ridge-cableway.md): An upright glazed cabin travels on an attached hanger between two hillside terminals along a continuous haul cable.
 - [Rooftop Laundry](https://picagram.dev/c/rooftop-laundry.md): A passing gust lifts two pinned sheets above a small rooftop terrace.

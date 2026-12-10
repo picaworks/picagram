@@ -583,6 +583,101 @@
     "gzipBytes": 5558
   },
   {
+    "slug": "ascii-bellows-camera",
+    "title": "Bellows Camera",
+    "category": "ascii",
+    "description": "A folding field camera stands on a tripod with its bellows extended.",
+    "tags": [
+      "ascii",
+      "print",
+      "illustration",
+      "bellows",
+      "camera"
+    ],
+    "facets": [
+      "static",
+      "text"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": false,
+    "decorative": false,
+    "palette": [
+      "fg"
+    ],
+    "preserveOnPreset": [
+      "caption"
+    ],
+    "controls": {
+      "view": {
+        "type": "select",
+        "label": "Print view",
+        "options": [
+          "subject",
+          "detail",
+          "pair"
+        ]
+      },
+      "caption": {
+        "type": "string",
+        "label": "Caption"
+      },
+      "label": {
+        "type": "string",
+        "label": "Image description"
+      }
+    },
+    "presets": [
+      {
+        "name": "Tripod Elevation",
+        "description": "A folding field camera stands on a tripod with its bellows extended.",
+        "props": {
+          "view": "subject"
+        }
+      },
+      {
+        "name": "Lens Board",
+        "description": "An aperture ring sits inside the front standard.",
+        "props": {
+          "view": "detail"
+        }
+      },
+      {
+        "name": "Facing Studies",
+        "description": "Place the whole subject beside its separately drawn detail.",
+        "props": {
+          "view": "pair"
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiBellowsCamera",
+    "defaults": {
+      "view": "subject",
+      "caption": "",
+      "label": ""
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "view": "Show the whole subject, its enlarged detail, or both studies.",
+      "caption": "Optional line to print below the artwork.",
+      "label": "Optional description to read in place of the drawing."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "view": "\"subject\" | \"detail\" | \"pair\"",
+      "caption": "string",
+      "label": "string"
+    },
+    "events": {},
+    "gzipBytes": 1973
+  },
+  {
     "slug": "ascii-bench-caliper",
     "title": "Bench Caliper",
     "category": "ascii",
@@ -1817,6 +1912,101 @@
     "gzipBytes": 4826
   },
   {
+    "slug": "ascii-chambered-nautilus",
+    "title": "Chambered Nautilus",
+    "category": "ascii",
+    "description": "A nautilus shell opens into a broad, fluted lip.",
+    "tags": [
+      "ascii",
+      "print",
+      "illustration",
+      "chambered",
+      "nautilus"
+    ],
+    "facets": [
+      "static",
+      "text"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": false,
+    "decorative": false,
+    "palette": [
+      "fg"
+    ],
+    "preserveOnPreset": [
+      "caption"
+    ],
+    "controls": {
+      "view": {
+        "type": "select",
+        "label": "Print view",
+        "options": [
+          "subject",
+          "detail",
+          "pair"
+        ]
+      },
+      "caption": {
+        "type": "string",
+        "label": "Caption"
+      },
+      "label": {
+        "type": "string",
+        "label": "Image description"
+      }
+    },
+    "presets": [
+      {
+        "name": "Shell Profile",
+        "description": "A nautilus shell opens into a broad, fluted lip.",
+        "props": {
+          "view": "subject"
+        }
+      },
+      {
+        "name": "Chamber Section",
+        "description": "Radial walls divide a cross section into three chambers.",
+        "props": {
+          "view": "detail"
+        }
+      },
+      {
+        "name": "Facing Studies",
+        "description": "Place the whole subject beside its separately drawn detail.",
+        "props": {
+          "view": "pair"
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiChamberedNautilus",
+    "defaults": {
+      "view": "subject",
+      "caption": "",
+      "label": ""
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "view": "Show the whole subject, its enlarged detail, or both studies.",
+      "caption": "Optional line to print below the artwork.",
+      "label": "Optional description to read in place of the drawing."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "view": "\"subject\" | \"detail\" | \"pair\"",
+      "caption": "string",
+      "label": "string"
+    },
+    "events": {},
+    "gzipBytes": 1986
+  },
+  {
     "slug": "ascii-circuit-board",
     "title": "Circuit Board",
     "category": "ascii",
@@ -2262,6 +2452,101 @@
     "gzipBytes": 3281
   },
   {
+    "slug": "ascii-cut-pomegranate",
+    "title": "Cut Pomegranate",
+    "category": "ascii",
+    "description": "A crowned pomegranate sits open with five pockets of seeds.",
+    "tags": [
+      "ascii",
+      "print",
+      "illustration",
+      "cut",
+      "pomegranate"
+    ],
+    "facets": [
+      "static",
+      "text"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": false,
+    "decorative": false,
+    "palette": [
+      "fg"
+    ],
+    "preserveOnPreset": [
+      "caption"
+    ],
+    "controls": {
+      "view": {
+        "type": "select",
+        "label": "Print view",
+        "options": [
+          "subject",
+          "detail",
+          "pair"
+        ]
+      },
+      "caption": {
+        "type": "string",
+        "label": "Caption"
+      },
+      "label": {
+        "type": "string",
+        "label": "Image description"
+      }
+    },
+    "presets": [
+      {
+        "name": "Cut Fruit",
+        "description": "A crowned pomegranate sits open with five pockets of seeds.",
+        "props": {
+          "view": "subject"
+        }
+      },
+      {
+        "name": "Seed Pocket",
+        "description": "Thin membranes divide the seeds in one cut wedge.",
+        "props": {
+          "view": "detail"
+        }
+      },
+      {
+        "name": "Facing Studies",
+        "description": "Place the whole subject beside its separately drawn detail.",
+        "props": {
+          "view": "pair"
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiCutPomegranate",
+    "defaults": {
+      "view": "subject",
+      "caption": "",
+      "label": ""
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "view": "Show the whole subject, its enlarged detail, or both studies.",
+      "caption": "Optional line to print below the artwork.",
+      "label": "Optional description to read in place of the drawing."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "view": "\"subject\" | \"detail\" | \"pair\"",
+      "caption": "string",
+      "label": "string"
+    },
+    "events": {},
+    "gzipBytes": 2023
+  },
+  {
     "slug": "ascii-diffraction-screen",
     "title": "ASCII Diffraction Screen",
     "category": "ascii",
@@ -2562,6 +2847,101 @@
     },
     "events": {},
     "gzipBytes": 4229
+  },
+  {
+    "slug": "ascii-enamel-kettle",
+    "title": "Enamel Kettle",
+    "category": "ascii",
+    "description": "A wide enamel kettle has a bowed handle and a rising spout.",
+    "tags": [
+      "ascii",
+      "print",
+      "illustration",
+      "enamel",
+      "kettle"
+    ],
+    "facets": [
+      "static",
+      "text"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": false,
+    "decorative": false,
+    "palette": [
+      "fg"
+    ],
+    "preserveOnPreset": [
+      "caption"
+    ],
+    "controls": {
+      "view": {
+        "type": "select",
+        "label": "Print view",
+        "options": [
+          "subject",
+          "detail",
+          "pair"
+        ]
+      },
+      "caption": {
+        "type": "string",
+        "label": "Caption"
+      },
+      "label": {
+        "type": "string",
+        "label": "Image description"
+      }
+    },
+    "presets": [
+      {
+        "name": "Stovetop Profile",
+        "description": "A wide enamel kettle has a bowed handle and a rising spout.",
+        "props": {
+          "view": "subject"
+        }
+      },
+      {
+        "name": "Lid and Knob",
+        "description": "A fitted lid and its knob sit in profile.",
+        "props": {
+          "view": "detail"
+        }
+      },
+      {
+        "name": "Facing Studies",
+        "description": "Place the whole subject beside its separately drawn detail.",
+        "props": {
+          "view": "pair"
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiEnamelKettle",
+    "defaults": {
+      "view": "subject",
+      "caption": "",
+      "label": ""
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "view": "Show the whole subject, its enlarged detail, or both studies.",
+      "caption": "Optional line to print below the artwork.",
+      "label": "Optional description to read in place of the drawing."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "view": "\"subject\" | \"detail\" | \"pair\"",
+      "caption": "string",
+      "label": "string"
+    },
+    "events": {},
+    "gzipBytes": 1943
   },
   {
     "slug": "ascii-escapement",
@@ -3343,6 +3723,101 @@
     "gzipBytes": 5029
   },
   {
+    "slug": "ascii-folding-ruler",
+    "title": "Folding Ruler",
+    "category": "ascii",
+    "description": "Three wooden ruler leaves open into a zigzag around two brass pivots.",
+    "tags": [
+      "ascii",
+      "print",
+      "illustration",
+      "folding",
+      "ruler"
+    ],
+    "facets": [
+      "static",
+      "text"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": false,
+    "decorative": false,
+    "palette": [
+      "fg"
+    ],
+    "preserveOnPreset": [
+      "caption"
+    ],
+    "controls": {
+      "view": {
+        "type": "select",
+        "label": "Print view",
+        "options": [
+          "subject",
+          "detail",
+          "pair"
+        ]
+      },
+      "caption": {
+        "type": "string",
+        "label": "Caption"
+      },
+      "label": {
+        "type": "string",
+        "label": "Image description"
+      }
+    },
+    "presets": [
+      {
+        "name": "Open Measure",
+        "description": "Three wooden ruler leaves open into a zigzag around two brass pivots.",
+        "props": {
+          "view": "subject"
+        }
+      },
+      {
+        "name": "Hinge Detail",
+        "description": "A hinge stud joins two scales marked in opposing directions.",
+        "props": {
+          "view": "detail"
+        }
+      },
+      {
+        "name": "Facing Studies",
+        "description": "Place the whole subject beside its separately drawn detail.",
+        "props": {
+          "view": "pair"
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiFoldingRuler",
+    "defaults": {
+      "view": "subject",
+      "caption": "",
+      "label": ""
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "view": "Show the whole subject, its enlarged detail, or both studies.",
+      "caption": "Optional line to print below the artwork.",
+      "label": "Optional description to read in place of the drawing."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "view": "\"subject\" | \"detail\" | \"pair\"",
+      "caption": "string",
+      "label": "string"
+    },
+    "events": {},
+    "gzipBytes": 1938
+  },
+  {
     "slug": "ascii-folio-ledger",
     "title": "ASCII Folio Ledger",
     "category": "ascii",
@@ -3565,6 +4040,124 @@
     },
     "events": {},
     "gzipBytes": 2427
+  },
+  {
+    "slug": "ascii-funicular-crossing",
+    "title": "Funicular Crossing",
+    "category": "ascii",
+    "description": "Two counterbalanced hillside cars climb and descend past a split in the track.",
+    "tags": [
+      "transport",
+      "cable",
+      "incline",
+      "illustration",
+      "printable"
+    ],
+    "facets": [
+      "animated",
+      "text"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": false,
+    "capture": 900,
+    "palette": [
+      "fg",
+      "accent"
+    ],
+    "controls": {
+      "scene": {
+        "type": "select",
+        "options": [
+          "hillside",
+          "viaduct",
+          "summit"
+        ],
+        "label": "Track section"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.25,
+        "max": 2,
+        "step": 0.05,
+        "label": "Cable speed"
+      },
+      "label": {
+        "type": "string",
+        "label": "Accessible description"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Hillside Loop",
+        "description": "Two cars meet at a short passing loop on an open slope.",
+        "props": {
+          "scene": "hillside"
+        }
+      },
+      {
+        "name": "Masonry Viaduct",
+        "description": "Pier arches support the cable line.",
+        "props": {
+          "scene": "viaduct"
+        }
+      },
+      {
+        "name": "Summit Station",
+        "description": "A pitched station roof marks the top terminal.",
+        "props": {
+          "scene": "summit"
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiFunicularCrossing",
+    "defaults": {
+      "scene": "hillside",
+      "speed": 1,
+      "label": "Two counterbalanced hillside cars climb and descend past a split in the track.",
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "scene": "Track section.",
+      "speed": "Cable speed as a multiple of the normal pace.",
+      "label": "Accessible description of the illustration. An empty label makes it decorative."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "scene": "\"hillside\" | \"viaduct\" | \"summit\"",
+      "speed": "number",
+      "label": "string"
+    },
+    "events": {},
+    "gzipBytes": 3357
   },
   {
     "slug": "ascii-garden-plan",
@@ -4367,6 +4960,124 @@
     "gzipBytes": 4340
   },
   {
+    "slug": "ascii-handcar",
+    "title": "Handcar",
+    "category": "ascii",
+    "description": "A pump trolley travels along a straight rail while its walking beam rocks over the axle.",
+    "tags": [
+      "rail",
+      "lever",
+      "transport",
+      "illustration",
+      "printable"
+    ],
+    "facets": [
+      "animated",
+      "text"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": false,
+    "capture": 900,
+    "palette": [
+      "fg",
+      "accent"
+    ],
+    "controls": {
+      "scene": {
+        "type": "select",
+        "options": [
+          "ties",
+          "trestle",
+          "cut"
+        ],
+        "label": "Track setting"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.25,
+        "max": 2,
+        "step": 0.05,
+        "label": "Pump rate"
+      },
+      "label": {
+        "type": "string",
+        "label": "Accessible description"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Sleeper Track",
+        "description": "Exposed sleepers pass under the iron wheels.",
+        "props": {
+          "scene": "ties"
+        }
+      },
+      {
+        "name": "Open Trestle",
+        "description": "Triangular timber braces support an elevated track.",
+        "props": {
+          "scene": "trestle"
+        }
+      },
+      {
+        "name": "Rock Cutting",
+        "description": "The trolley crosses a shallow cutting between two banks.",
+        "props": {
+          "scene": "cut"
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiHandcar",
+    "defaults": {
+      "scene": "ties",
+      "speed": 1,
+      "label": "A pump trolley travels along a straight rail while its walking beam rocks over the axle.",
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "scene": "Track setting.",
+      "speed": "Pump rate as a multiple of the normal pace.",
+      "label": "Accessible description of the illustration. An empty label makes it decorative."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "scene": "\"ties\" | \"trestle\" | \"cut\"",
+      "speed": "number",
+      "label": "string"
+    },
+    "events": {},
+    "gzipBytes": 3371
+  },
+  {
     "slug": "ascii-harmonic-stack",
     "title": "ASCII Harmonic Stack",
     "category": "ascii",
@@ -5033,6 +5744,219 @@
     },
     "events": {},
     "gzipBytes": 3064
+  },
+  {
+    "slug": "ascii-jellyfish-bell",
+    "title": "Jellyfish Bell",
+    "category": "ascii",
+    "description": "A jellyfish contracts its ribbed bell while its trailing tentacles curl through the water.",
+    "tags": [
+      "ocean",
+      "jellyfish",
+      "pulse",
+      "illustration",
+      "printable"
+    ],
+    "facets": [
+      "animated",
+      "text"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": false,
+    "capture": 900,
+    "palette": [
+      "fg",
+      "accent"
+    ],
+    "controls": {
+      "scene": {
+        "type": "select",
+        "options": [
+          "moon",
+          "nettle",
+          "twin"
+        ],
+        "label": "Species silhouette"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.25,
+        "max": 2,
+        "step": 0.05,
+        "label": "Pulse rate"
+      },
+      "label": {
+        "type": "string",
+        "label": "Accessible description"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Moon Bell",
+        "description": "A wide, low bell hangs above a veil of fine tentacles.",
+        "props": {
+          "scene": "moon"
+        }
+      },
+      {
+        "name": "Sea Nettle",
+        "description": "A vaulted crown pulls three long streamers.",
+        "props": {
+          "scene": "nettle"
+        }
+      },
+      {
+        "name": "Nursery Pair",
+        "description": "Two small bells pulse out of phase.",
+        "props": {
+          "scene": "twin"
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiJellyfishBell",
+    "defaults": {
+      "scene": "moon",
+      "speed": 1,
+      "label": "A jellyfish contracts its ribbed bell while its trailing tentacles curl through the water.",
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "scene": "Species silhouette.",
+      "speed": "Pulse rate as a multiple of the normal pace.",
+      "label": "Accessible description of the illustration. An empty label makes it decorative."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "scene": "\"moon\" | \"nettle\" | \"twin\"",
+      "speed": "number",
+      "label": "string"
+    },
+    "events": {},
+    "gzipBytes": 3423
+  },
+  {
+    "slug": "ascii-kingfisher-perch",
+    "title": "Kingfisher Perch",
+    "category": "ascii",
+    "description": "A kingfisher tips its long bill over a reed.",
+    "tags": [
+      "ascii",
+      "print",
+      "illustration",
+      "kingfisher",
+      "perch"
+    ],
+    "facets": [
+      "static",
+      "text"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": false,
+    "decorative": false,
+    "palette": [
+      "fg"
+    ],
+    "preserveOnPreset": [
+      "caption"
+    ],
+    "controls": {
+      "view": {
+        "type": "select",
+        "label": "Print view",
+        "options": [
+          "subject",
+          "detail",
+          "pair"
+        ]
+      },
+      "caption": {
+        "type": "string",
+        "label": "Caption"
+      },
+      "label": {
+        "type": "string",
+        "label": "Image description"
+      }
+    },
+    "presets": [
+      {
+        "name": "Bird on Reed",
+        "description": "A kingfisher tips its long bill over a reed.",
+        "props": {
+          "view": "subject"
+        }
+      },
+      {
+        "name": "Clasping Foot",
+        "description": "A hooked foot clasps the reed in a separate close study.",
+        "props": {
+          "view": "detail"
+        }
+      },
+      {
+        "name": "Facing Studies",
+        "description": "Place the whole subject beside its separately drawn detail.",
+        "props": {
+          "view": "pair"
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiKingfisherPerch",
+    "defaults": {
+      "view": "subject",
+      "caption": "",
+      "label": ""
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "view": "Show the whole subject, its enlarged detail, or both studies.",
+      "caption": "Optional line to print below the artwork.",
+      "label": "Optional description to read in place of the drawing."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "view": "\"subject\" | \"detail\" | \"pair\"",
+      "caption": "string",
+      "label": "string"
+    },
+    "events": {},
+    "gzipBytes": 1984
   },
   {
     "slug": "ascii-library-catalog",
@@ -7287,6 +8211,101 @@
     "gzipBytes": 3624
   },
   {
+    "slug": "ascii-pine-cone",
+    "title": "Pine Cone",
+    "category": "ascii",
+    "description": "A pine cone hangs point down from a short woody stem.",
+    "tags": [
+      "ascii",
+      "print",
+      "illustration",
+      "pine",
+      "cone"
+    ],
+    "facets": [
+      "static",
+      "text"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": false,
+    "decorative": false,
+    "palette": [
+      "fg"
+    ],
+    "preserveOnPreset": [
+      "caption"
+    ],
+    "controls": {
+      "view": {
+        "type": "select",
+        "label": "Print view",
+        "options": [
+          "subject",
+          "detail",
+          "pair"
+        ]
+      },
+      "caption": {
+        "type": "string",
+        "label": "Caption"
+      },
+      "label": {
+        "type": "string",
+        "label": "Image description"
+      }
+    },
+    "presets": [
+      {
+        "name": "Hanging Cone",
+        "description": "A pine cone hangs point down from a short woody stem.",
+        "props": {
+          "view": "subject"
+        }
+      },
+      {
+        "name": "Overlapping Scales",
+        "description": "Three overlapping scales reveal their notched tips.",
+        "props": {
+          "view": "detail"
+        }
+      },
+      {
+        "name": "Facing Studies",
+        "description": "Place the whole subject beside its separately drawn detail.",
+        "props": {
+          "view": "pair"
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiPineCone",
+    "defaults": {
+      "view": "subject",
+      "caption": "",
+      "label": ""
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "view": "Show the whole subject, its enlarged detail, or both studies.",
+      "caption": "Optional line to print below the artwork.",
+      "label": "Optional description to read in place of the drawing."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "view": "\"subject\" | \"detail\" | \"pair\"",
+      "caption": "string",
+      "label": "string"
+    },
+    "events": {},
+    "gzipBytes": 1944
+  },
+  {
     "slug": "ascii-plotter-queue",
     "title": "Plotter Queue",
     "category": "ascii",
@@ -7566,6 +8585,124 @@
     },
     "events": {},
     "gzipBytes": 5224
+  },
+  {
+    "slug": "ascii-potters-wheel",
+    "title": "Potter's Wheel",
+    "category": "ascii",
+    "description": "Turning clay carries a moving slip mark around a vessel on a low kick wheel.",
+    "tags": [
+      "studio",
+      "ceramics",
+      "vessel",
+      "illustration",
+      "printable"
+    ],
+    "facets": [
+      "animated",
+      "text"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": false,
+    "capture": 900,
+    "palette": [
+      "fg",
+      "accent"
+    ],
+    "controls": {
+      "scene": {
+        "type": "select",
+        "options": [
+          "jar",
+          "bowl",
+          "bottle"
+        ],
+        "label": "Vessel profile"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.25,
+        "max": 2,
+        "step": 0.05,
+        "label": "Wheel speed"
+      },
+      "label": {
+        "type": "string",
+        "label": "Accessible description"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Storage Jar",
+        "description": "A shouldered jar turns on the clay bat.",
+        "props": {
+          "scene": "jar"
+        }
+      },
+      {
+        "name": "Open Bowl",
+        "description": "A wide, shallow vessel sits below its elliptical lip.",
+        "props": {
+          "scene": "bowl"
+        }
+      },
+      {
+        "name": "Bottle Neck",
+        "description": "A narrow neck rises from full clay shoulders.",
+        "props": {
+          "scene": "bottle"
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiPottersWheel",
+    "defaults": {
+      "scene": "jar",
+      "speed": 1,
+      "label": "Turning clay carries a moving slip mark around a vessel on a low kick wheel.",
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "scene": "Vessel profile.",
+      "speed": "Wheel speed as a multiple of the normal pace.",
+      "label": "Accessible description of the illustration. An empty label makes it decorative."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "scene": "\"jar\" | \"bowl\" | \"bottle\"",
+      "speed": "number",
+      "label": "string"
+    },
+    "events": {},
+    "gzipBytes": 3454
   },
   {
     "slug": "ascii-press-wire",
@@ -8745,6 +9882,124 @@
     "gzipBytes": 2080
   },
   {
+    "slug": "ascii-river-gauge",
+    "title": "River Gauge",
+    "category": "ascii",
+    "description": "A ruled gauge post stands in moving water while a float follows the changing level.",
+    "tags": [
+      "river",
+      "hydrology",
+      "measurement",
+      "illustration",
+      "printable"
+    ],
+    "facets": [
+      "animated",
+      "text"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": false,
+    "capture": 900,
+    "palette": [
+      "fg",
+      "accent"
+    ],
+    "controls": {
+      "scene": {
+        "type": "select",
+        "options": [
+          "bank",
+          "pier",
+          "flood"
+        ],
+        "label": "Gauge location"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.25,
+        "max": 2,
+        "step": 0.05,
+        "label": "Current rate"
+      },
+      "label": {
+        "type": "string",
+        "label": "Accessible description"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Reed Bank",
+        "description": "A near-bank reading staff shares the waterline with reeds.",
+        "props": {
+          "scene": "bank"
+        }
+      },
+      {
+        "name": "Pier Piles",
+        "description": "A gauge hangs from the bracing of a timber landing.",
+        "props": {
+          "scene": "pier"
+        }
+      },
+      {
+        "name": "High Water",
+        "description": "The current reaches the upper marks on the gauge.",
+        "props": {
+          "scene": "flood"
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiRiverGauge",
+    "defaults": {
+      "scene": "bank",
+      "speed": 1,
+      "label": "A ruled gauge post stands in moving water while a float follows the changing level.",
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "scene": "Gauge location.",
+      "speed": "Current rate as a multiple of the normal pace.",
+      "label": "Accessible description of the illustration. An empty label makes it decorative."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "scene": "\"bank\" | \"pier\" | \"flood\"",
+      "speed": "number",
+      "label": "string"
+    },
+    "events": {},
+    "gzipBytes": 3346
+  },
+  {
     "slug": "ascii-rolling-cube",
     "title": "ASCII Rolling Cube",
     "category": "ascii",
@@ -9535,6 +10790,124 @@
     "gzipBytes": 5247
   },
   {
+    "slug": "ascii-seed-parachutes",
+    "title": "Seed Parachutes",
+    "category": "ascii",
+    "description": "Feathered seeds drift away from a dandelion head on a bowed stalk.",
+    "tags": [
+      "botany",
+      "wind",
+      "dandelion",
+      "illustration",
+      "printable"
+    ],
+    "facets": [
+      "animated",
+      "text"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": false,
+    "capture": 900,
+    "palette": [
+      "fg",
+      "accent"
+    ],
+    "controls": {
+      "scene": {
+        "type": "select",
+        "options": [
+          "bank",
+          "eddy",
+          "gust"
+        ],
+        "label": "Seed flight"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.25,
+        "max": 2,
+        "step": 0.05,
+        "label": "Wind speed"
+      },
+      "label": {
+        "type": "string",
+        "label": "Accessible description"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Meadow Bank",
+        "description": "Three seeds float across the open side of a standing flower.",
+        "props": {
+          "scene": "bank"
+        }
+      },
+      {
+        "name": "Hedgerow Eddy",
+        "description": "A compact seed head releases seeds into deeper arcs.",
+        "props": {
+          "scene": "eddy"
+        }
+      },
+      {
+        "name": "Crosswind",
+        "description": "A leaning stalk sends a longer procession across the page.",
+        "props": {
+          "scene": "gust"
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiSeedParachutes",
+    "defaults": {
+      "scene": "bank",
+      "speed": 1,
+      "label": "Feathered seeds drift away from a dandelion head on a bowed stalk.",
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "scene": "Seed flight.",
+      "speed": "Wind speed as a multiple of the normal pace.",
+      "label": "Accessible description of the illustration. An empty label makes it decorative."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "scene": "\"bank\" | \"eddy\" | \"gust\"",
+      "speed": "number",
+      "label": "string"
+    },
+    "events": {},
+    "gzipBytes": 3297
+  },
+  {
     "slug": "ascii-semaphore-pair",
     "title": "Semaphore Pair",
     "category": "ascii",
@@ -9660,6 +11033,101 @@
     },
     "events": {},
     "gzipBytes": 4707
+  },
+  {
+    "slug": "ascii-sewing-machine",
+    "title": "Sewing Machine",
+    "category": "ascii",
+    "description": "A cast iron sewing machine spans a needle plate and a large handwheel.",
+    "tags": [
+      "ascii",
+      "print",
+      "illustration",
+      "sewing",
+      "machine"
+    ],
+    "facets": [
+      "static",
+      "text"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": false,
+    "decorative": false,
+    "palette": [
+      "fg"
+    ],
+    "preserveOnPreset": [
+      "caption"
+    ],
+    "controls": {
+      "view": {
+        "type": "select",
+        "label": "Print view",
+        "options": [
+          "subject",
+          "detail",
+          "pair"
+        ]
+      },
+      "caption": {
+        "type": "string",
+        "label": "Caption"
+      },
+      "label": {
+        "type": "string",
+        "label": "Image description"
+      }
+    },
+    "presets": [
+      {
+        "name": "Workshop Profile",
+        "description": "A cast iron sewing machine spans a needle plate and a large handwheel.",
+        "props": {
+          "view": "subject"
+        }
+      },
+      {
+        "name": "Presser Foot",
+        "description": "A second study follows the thread down to the foot.",
+        "props": {
+          "view": "detail"
+        }
+      },
+      {
+        "name": "Facing Studies",
+        "description": "Place the whole subject beside its separately drawn detail.",
+        "props": {
+          "view": "pair"
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiSewingMachine",
+    "defaults": {
+      "view": "subject",
+      "caption": "",
+      "label": ""
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "view": "Show the whole subject, its enlarged detail, or both studies.",
+      "caption": "Optional line to print below the artwork.",
+      "label": "Optional description to read in place of the drawing."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "view": "\"subject\" | \"detail\" | \"pair\"",
+      "caption": "string",
+      "label": "string"
+    },
+    "events": {},
+    "gzipBytes": 1960
   },
   {
     "slug": "ascii-shuttle-loom",
@@ -10383,6 +11851,242 @@
     "gzipBytes": 3995
   },
   {
+    "slug": "ascii-swallows-on-wire",
+    "title": "Swallows on Wire",
+    "category": "ascii",
+    "description": "A swallow banks above perched birds on a sagging telephone wire.",
+    "tags": [
+      "birds",
+      "telephone",
+      "flight",
+      "illustration",
+      "printable"
+    ],
+    "facets": [
+      "animated",
+      "text"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": false,
+    "capture": 900,
+    "palette": [
+      "fg",
+      "accent"
+    ],
+    "controls": {
+      "scene": {
+        "type": "select",
+        "options": [
+          "span",
+          "pole",
+          "double"
+        ],
+        "label": "Wire crossing"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.25,
+        "max": 2,
+        "step": 0.05,
+        "label": "Flight speed"
+      },
+      "label": {
+        "type": "string",
+        "label": "Accessible description"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Open Span",
+        "description": "A single wire dips between two unseen poles.",
+        "props": {
+          "scene": "span"
+        }
+      },
+      {
+        "name": "Crossarm",
+        "description": "Insulators and a timber pole break the skyline.",
+        "props": {
+          "scene": "pole"
+        }
+      },
+      {
+        "name": "Double Wire",
+        "description": "Two sagging wires divide the flock into tiers.",
+        "props": {
+          "scene": "double"
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiSwallowsOnWire",
+    "defaults": {
+      "scene": "span",
+      "speed": 1,
+      "label": "A swallow banks above perched birds on a sagging telephone wire.",
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "scene": "Wire crossing.",
+      "speed": "Flight speed as a multiple of the normal pace.",
+      "label": "Accessible description of the illustration. An empty label makes it decorative."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "scene": "\"span\" | \"pole\" | \"double\"",
+      "speed": "number",
+      "label": "string"
+    },
+    "events": {},
+    "gzipBytes": 3377
+  },
+  {
+    "slug": "ascii-tea-strainer",
+    "title": "Tea Strainer",
+    "category": "ascii",
+    "description": "Tea falls from a suspended mesh basket into the open mouth of a cup.",
+    "tags": [
+      "tea",
+      "kitchen",
+      "mesh",
+      "illustration",
+      "printable"
+    ],
+    "facets": [
+      "animated",
+      "text"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": false,
+    "capture": 900,
+    "palette": [
+      "fg",
+      "accent"
+    ],
+    "controls": {
+      "scene": {
+        "type": "select",
+        "options": [
+          "cup",
+          "glass",
+          "bowl"
+        ],
+        "label": "Brewing vessel"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.25,
+        "max": 2,
+        "step": 0.05,
+        "label": "Drip rate"
+      },
+      "label": {
+        "type": "string",
+        "label": "Accessible description"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Breakfast Cup",
+        "description": "A round handled cup catches the falling tea.",
+        "props": {
+          "scene": "cup"
+        }
+      },
+      {
+        "name": "Tasting Glass",
+        "description": "A narrow glass sits beneath the sieve.",
+        "props": {
+          "scene": "glass"
+        }
+      },
+      {
+        "name": "Tea Bowl",
+        "description": "A low footed bowl catches the stream in a broad pool.",
+        "props": {
+          "scene": "bowl"
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiTeaStrainer",
+    "defaults": {
+      "scene": "cup",
+      "speed": 1,
+      "label": "Tea falls from a suspended mesh basket into the open mouth of a cup.",
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "scene": "Brewing vessel.",
+      "speed": "Drip rate as a multiple of the normal pace.",
+      "label": "Accessible description of the illustration. An empty label makes it decorative."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "scene": "\"cup\" | \"glass\" | \"bowl\"",
+      "speed": "number",
+      "label": "string"
+    },
+    "events": {},
+    "gzipBytes": 3289
+  },
+  {
     "slug": "ascii-tension-sail",
     "title": "ASCII Tension Sail",
     "category": "ascii",
@@ -10984,6 +12688,124 @@
     "gzipBytes": 4323
   },
   {
+    "slug": "ascii-umbrella-drip",
+    "title": "Umbrella Drip",
+    "category": "ascii",
+    "description": "Water slips from the tips of a sheltering umbrella and rings spread on the pavement.",
+    "tags": [
+      "rain",
+      "shelter",
+      "puddle",
+      "illustration",
+      "printable"
+    ],
+    "facets": [
+      "animated",
+      "text"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": false,
+    "capture": 900,
+    "palette": [
+      "fg",
+      "accent"
+    ],
+    "controls": {
+      "scene": {
+        "type": "select",
+        "options": [
+          "dome",
+          "golf",
+          "parasol"
+        ],
+        "label": "Canopy shape"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.25,
+        "max": 2,
+        "step": 0.05,
+        "label": "Rain rate"
+      },
+      "label": {
+        "type": "string",
+        "label": "Accessible description"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Dome Canopy",
+        "description": "A round umbrella sends rain toward its scalloped rim.",
+        "props": {
+          "scene": "dome"
+        }
+      },
+      {
+        "name": "Golf Canopy",
+        "description": "A low, wide canopy catches a broad run of rain.",
+        "props": {
+          "scene": "golf"
+        }
+      },
+      {
+        "name": "Pointed Parasol",
+        "description": "A high-peaked canopy directs water to close-set tips.",
+        "props": {
+          "scene": "parasol"
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiUmbrellaDrip",
+    "defaults": {
+      "scene": "dome",
+      "speed": 1,
+      "label": "Water slips from the tips of a sheltering umbrella and rings spread on the pavement.",
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "scene": "Canopy shape.",
+      "speed": "Rain rate as a multiple of the normal pace.",
+      "label": "Accessible description of the illustration. An empty label makes it decorative."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "scene": "\"dome\" | \"golf\" | \"parasol\"",
+      "speed": "number",
+      "label": "string"
+    },
+    "events": {},
+    "gzipBytes": 3389
+  },
+  {
     "slug": "ascii-vacuum-former",
     "title": "Vacuum Former",
     "category": "ascii",
@@ -11259,6 +13081,124 @@
     },
     "events": {},
     "gzipBytes": 5792
+  },
+  {
+    "slug": "ascii-walking-compass",
+    "title": "Walking Compass",
+    "category": "ascii",
+    "description": "A hinged drafting compass plants one point, swings its other leg, and steps across a ruled sheet.",
+    "tags": [
+      "drafting",
+      "survey",
+      "instrument",
+      "illustration",
+      "printable"
+    ],
+    "facets": [
+      "animated",
+      "text"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": false,
+    "capture": 200,
+    "palette": [
+      "fg",
+      "accent"
+    ],
+    "controls": {
+      "scene": {
+        "type": "select",
+        "options": [
+          "baseline",
+          "contour",
+          "bench"
+        ],
+        "label": "Survey path"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.25,
+        "max": 2,
+        "step": 0.05,
+        "label": "Pacing rate"
+      },
+      "label": {
+        "type": "string",
+        "label": "Accessible description"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Base Line",
+        "description": "The instrument measures equal intervals along one rule.",
+        "props": {
+          "scene": "baseline"
+        }
+      },
+      {
+        "name": "Contour Survey",
+        "description": "The compass steps above a sheet of terrain contours.",
+        "props": {
+          "scene": "contour"
+        }
+      },
+      {
+        "name": "Bench Rule",
+        "description": "A ticked engineer's rule sits under the steel feet.",
+        "props": {
+          "scene": "bench"
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiWalkingCompass",
+    "defaults": {
+      "scene": "baseline",
+      "speed": 1,
+      "label": "A hinged drafting compass plants one point, swings its other leg, and steps across a ruled sheet.",
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "scene": "Survey path.",
+      "speed": "Pacing rate as a multiple of the normal pace.",
+      "label": "Accessible description of the illustration. An empty label makes it decorative."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "scene": "\"baseline\" | \"contour\" | \"bench\"",
+      "speed": "number",
+      "label": "string"
+    },
+    "events": {},
+    "gzipBytes": 3354
   },
   {
     "slug": "ascii-wave-tank",
@@ -11818,6 +13758,124 @@
     "gzipBytes": 3340
   },
   {
+    "slug": "ascii-wind-sock",
+    "title": "Wind Sock",
+    "category": "ascii",
+    "description": "A striped fabric wind sock lifts and folds around its mast.",
+    "tags": [
+      "airport",
+      "wind",
+      "fabric",
+      "illustration",
+      "printable"
+    ],
+    "facets": [
+      "animated",
+      "text"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": false,
+    "capture": 900,
+    "palette": [
+      "fg",
+      "accent"
+    ],
+    "controls": {
+      "scene": {
+        "type": "select",
+        "options": [
+          "breeze",
+          "gale",
+          "lull"
+        ],
+        "label": "Wind condition"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.25,
+        "max": 2,
+        "step": 0.05,
+        "label": "Flutter rate"
+      },
+      "label": {
+        "type": "string",
+        "label": "Accessible description"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Field Breeze",
+        "description": "A tapered sock hangs at an easy angle from the mast.",
+        "props": {
+          "scene": "breeze"
+        }
+      },
+      {
+        "name": "Crossfield Gale",
+        "description": "A stretched sleeve streams nearly level.",
+        "props": {
+          "scene": "gale"
+        }
+      },
+      {
+        "name": "Hangar Lull",
+        "description": "The slack sleeve folds steeply toward the pole.",
+        "props": {
+          "scene": "lull"
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiWindSock",
+    "defaults": {
+      "scene": "breeze",
+      "speed": 1,
+      "label": "A striped fabric wind sock lifts and folds around its mast.",
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "scene": "Wind condition.",
+      "speed": "Flutter rate as a multiple of the normal pace.",
+      "label": "Accessible description of the illustration. An empty label makes it decorative."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "scene": "\"breeze\" | \"gale\" | \"lull\"",
+      "speed": "number",
+      "label": "string"
+    },
+    "events": {},
+    "gzipBytes": 3281
+  },
+  {
     "slug": "ascii-wind-tunnel",
     "title": "ASCII Wind Tunnel",
     "category": "ascii",
@@ -12150,6 +14208,124 @@
     },
     "events": {},
     "gzipBytes": 3820
+  },
+  {
+    "slug": "ascii-zoetrope-drum",
+    "title": "Zoetrope Drum",
+    "category": "ascii",
+    "description": "Viewing slots travel around a striped drum above a stationary spindle and foot.",
+    "tags": [
+      "optics",
+      "cinema",
+      "rotation",
+      "illustration",
+      "printable"
+    ],
+    "facets": [
+      "animated",
+      "text"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": false,
+    "capture": 900,
+    "palette": [
+      "fg",
+      "accent"
+    ],
+    "controls": {
+      "scene": {
+        "type": "select",
+        "options": [
+          "horse",
+          "wave",
+          "flight"
+        ],
+        "label": "Picture band"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.25,
+        "max": 2,
+        "step": 0.05,
+        "label": "Drum speed"
+      },
+      "label": {
+        "type": "string",
+        "label": "Accessible description"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase seed"
+      }
+    },
+    "presets": [
+      {
+        "name": "Gallop Strip",
+        "description": "A running horse repeats around the lower band.",
+        "props": {
+          "scene": "horse"
+        }
+      },
+      {
+        "name": "Rolling Wave",
+        "description": "A wave crest travels between pairs of slots.",
+        "props": {
+          "scene": "wave"
+        }
+      },
+      {
+        "name": "Wing Study",
+        "description": "Alternating wing positions sweep around a tall narrow drum.",
+        "props": {
+          "scene": "flight"
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "AsciiZoetropeDrum",
+    "defaults": {
+      "scene": "horse",
+      "speed": 1,
+      "label": "Viewing slots travel around a striped drum above a stationary spindle and foot.",
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "scene": "Picture band.",
+      "speed": "Drum speed as a multiple of the normal pace.",
+      "label": "Accessible description of the illustration. An empty label makes it decorative."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "scene": "\"horse\" | \"wave\" | \"flight\"",
+      "speed": "number",
+      "label": "string"
+    },
+    "events": {},
+    "gzipBytes": 3360
   },
   {
     "slug": "bar-chart",
@@ -27715,6 +29891,116 @@
     "gzipBytes": 5207
   },
   {
+    "slug": "pixel-apple-cider-mill",
+    "title": "Apple Cider Mill",
+    "category": "immersive",
+    "description": "A paddled waterwheel turns beside a gabled cider house and a slatted apple crate.",
+    "tags": [
+      "pixel",
+      "isometric",
+      "mill",
+      "harvest"
+    ],
+    "facets": [
+      "animated",
+      "canvas"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "controls": {
+      "layout": {
+        "type": "select",
+        "options": [
+          "press",
+          "harvest",
+          "lean-to"
+        ],
+        "label": "Mill yard"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.4,
+        "max": 1.8,
+        "step": 0.1,
+        "label": "Motion speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause motion"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase"
+      }
+    },
+    "presets": [
+      {
+        "name": "Press Yard",
+        "description": "One apple crate sits beside the low timber mill.",
+        "props": {
+          "layout": "press"
+        }
+      },
+      {
+        "name": "Harvest Stack",
+        "description": "A second fruit bin and a higher loft fill the yard.",
+        "props": {
+          "layout": "harvest"
+        }
+      },
+      {
+        "name": "Covered Bin",
+        "description": "A timber canopy shelters the side of the mill.",
+        "props": {
+          "layout": "lean-to"
+        }
+      }
+    ],
+    "exportName": "PixelAppleCiderMill",
+    "defaults": {
+      "layout": "press",
+      "speed": 1,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "layout": "Choose the mill yard shown in the scene.",
+      "speed": "Relative speed of the scene's moving parts."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "layout": "\"press\" | \"harvest\" | \"lean-to\"",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 6472
+  },
+  {
     "slug": "pixel-basalt-crater",
     "title": "Basalt Crater",
     "category": "immersive",
@@ -27840,6 +30126,116 @@
     },
     "events": {},
     "gzipBytes": 5998
+  },
+  {
+    "slug": "pixel-courier-kiosk",
+    "title": "Courier Kiosk",
+    "category": "immersive",
+    "description": "A cargo bicycle travels past the awning and sorted parcel bins of a neighborhood courier kiosk.",
+    "tags": [
+      "pixel",
+      "isometric",
+      "bicycle",
+      "city"
+    ],
+    "facets": [
+      "animated",
+      "canvas"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "controls": {
+      "layout": {
+        "type": "select",
+        "options": [
+          "market",
+          "dispatch",
+          "shelter"
+        ],
+        "label": "Dispatch stand"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.4,
+        "max": 1.8,
+        "step": 0.1,
+        "label": "Motion speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause motion"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase"
+      }
+    },
+    "presets": [
+      {
+        "name": "Market Stop",
+        "description": "A broad striped awning shades three parcel boxes.",
+        "props": {
+          "layout": "market"
+        }
+      },
+      {
+        "name": "Dispatch Counter",
+        "description": "A tall locker wall stands beside the counter.",
+        "props": {
+          "layout": "dispatch"
+        }
+      },
+      {
+        "name": "Rain Shelter",
+        "description": "A deeper canopy and side screen shelter the waiting parcels.",
+        "props": {
+          "layout": "shelter"
+        }
+      }
+    ],
+    "exportName": "PixelCourierKiosk",
+    "defaults": {
+      "layout": "market",
+      "speed": 1,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "layout": "Choose the dispatch stand shown in the scene.",
+      "speed": "Relative speed of the scene's moving parts."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "layout": "\"market\" | \"dispatch\" | \"shelter\"",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 6815
   },
   {
     "slug": "pixel-dune-slipface",
@@ -28094,6 +30490,226 @@
     },
     "events": {},
     "gzipBytes": 7090
+  },
+  {
+    "slug": "pixel-fire-lookout",
+    "title": "Fire Lookout",
+    "category": "immersive",
+    "description": "A signal flag ripples above the glazed cabin of a timber fire lookout.",
+    "tags": [
+      "pixel",
+      "isometric",
+      "forestry",
+      "signal"
+    ],
+    "facets": [
+      "animated",
+      "canvas"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "controls": {
+      "layout": {
+        "type": "select",
+        "options": [
+          "ridge",
+          "headland",
+          "forest"
+        ],
+        "label": "Lookout setting"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.4,
+        "max": 1.8,
+        "step": 0.1,
+        "label": "Motion speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause motion"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase"
+      }
+    },
+    "presets": [
+      {
+        "name": "Ridge Station",
+        "description": "A tall braced cabin stands above a pair of firs.",
+        "props": {
+          "layout": "ridge"
+        }
+      },
+      {
+        "name": "Coastal Headland",
+        "description": "A low rocky shoulder supports a broad lookout deck.",
+        "props": {
+          "layout": "headland"
+        }
+      },
+      {
+        "name": "Forest Post",
+        "description": "A closer cluster of firs frames the raised cabin.",
+        "props": {
+          "layout": "forest"
+        }
+      }
+    ],
+    "exportName": "PixelFireLookout",
+    "defaults": {
+      "layout": "ridge",
+      "speed": 1,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "layout": "Choose the lookout setting shown in the scene.",
+      "speed": "Relative speed of the scene's moving parts."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "layout": "\"ridge\" | \"headland\" | \"forest\"",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 6544
+  },
+  {
+    "slug": "pixel-funfair-wheel",
+    "title": "Funfair Wheel",
+    "category": "immersive",
+    "description": "Hanging gondolas stay upright while an open spoked fairground wheel turns above its boarding platform.",
+    "tags": [
+      "pixel",
+      "isometric",
+      "fairground",
+      "wheel"
+    ],
+    "facets": [
+      "animated",
+      "canvas"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "controls": {
+      "layout": {
+        "type": "select",
+        "options": [
+          "classic",
+          "compact",
+          "jubilee"
+        ],
+        "label": "Wheel assembly"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.4,
+        "max": 1.8,
+        "step": 0.1,
+        "label": "Motion speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause motion"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase"
+      }
+    },
+    "presets": [
+      {
+        "name": "Eight Cars",
+        "description": "A pair of rim hoops carries eight upright passenger cars.",
+        "props": {
+          "layout": "classic"
+        }
+      },
+      {
+        "name": "Six Cars",
+        "description": "A smaller six-car wheel leaves the loading deck open.",
+        "props": {
+          "layout": "compact"
+        }
+      },
+      {
+        "name": "Jubilee Wheel",
+        "description": "Ten narrow cars and extra spokes give the big wheel a fine rim.",
+        "props": {
+          "layout": "jubilee"
+        }
+      }
+    ],
+    "exportName": "PixelFunfairWheel",
+    "defaults": {
+      "layout": "classic",
+      "speed": 1,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "layout": "Choose the wheel assembly shown in the scene.",
+      "speed": "Relative speed of the scene's moving parts."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "layout": "\"classic\" | \"compact\" | \"jubilee\"",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 6311
   },
   {
     "slug": "pixel-hanging-waterfall",
@@ -28477,6 +31093,116 @@
     "gzipBytes": 7087
   },
   {
+    "slug": "pixel-lava-tube",
+    "title": "Lava Tube",
+    "category": "immersive",
+    "description": "A thick ribbon of lava rolls across the exposed floor of a fractured basalt tube.",
+    "tags": [
+      "pixel",
+      "isometric",
+      "geology",
+      "basalt"
+    ],
+    "facets": [
+      "animated",
+      "canvas"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "controls": {
+      "layout": {
+        "type": "select",
+        "options": [
+          "arch",
+          "skylight",
+          "rift"
+        ],
+        "label": "Tube section"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.4,
+        "max": 1.8,
+        "step": 0.1,
+        "label": "Motion speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause motion"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase"
+      }
+    },
+    "presets": [
+      {
+        "name": "Basalt Arch",
+        "description": "A natural rock bridge spans the exposed flow.",
+        "props": {
+          "layout": "arch"
+        }
+      },
+      {
+        "name": "Twin Skylights",
+        "description": "Two narrow arches split the channel into alternating openings.",
+        "props": {
+          "layout": "skylight"
+        }
+      },
+      {
+        "name": "Open Rift",
+        "description": "A broken pair of pillars leaves the middle of the flow open.",
+        "props": {
+          "layout": "rift"
+        }
+      }
+    ],
+    "exportName": "PixelLavaTube",
+    "defaults": {
+      "layout": "arch",
+      "speed": 1,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "layout": "Choose the tube section shown in the scene.",
+      "speed": "Relative speed of the scene's moving parts."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "layout": "\"arch\" | \"skylight\" | \"rift\"",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 6591
+  },
+  {
     "slug": "pixel-lily-pond",
     "title": "Lily Pond",
     "category": "immersive",
@@ -28602,6 +31328,336 @@
     },
     "events": {},
     "gzipBytes": 6394
+  },
+  {
+    "slug": "pixel-linen-yard",
+    "title": "Linen Yard",
+    "category": "immersive",
+    "description": "Hanging sheets catch a traveling fold between timber laundry posts.",
+    "tags": [
+      "pixel",
+      "isometric",
+      "textile",
+      "laundry"
+    ],
+    "facets": [
+      "animated",
+      "canvas"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "controls": {
+      "layout": {
+        "type": "select",
+        "options": [
+          "wash",
+          "quilts",
+          "double"
+        ],
+        "label": "Drying lines"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.4,
+        "max": 1.8,
+        "step": 0.1,
+        "label": "Motion speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause motion"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase"
+      }
+    },
+    "presets": [
+      {
+        "name": "Wash Day",
+        "description": "Three broad sheets billow along one long line.",
+        "props": {
+          "layout": "wash"
+        }
+      },
+      {
+        "name": "Quilt Rack",
+        "description": "Two deep quilts carry contrasting stitched bands.",
+        "props": {
+          "layout": "quilts"
+        }
+      },
+      {
+        "name": "Double Line",
+        "description": "Four smaller cloths alternate between front and back ropes.",
+        "props": {
+          "layout": "double"
+        }
+      }
+    ],
+    "exportName": "PixelLinenYard",
+    "defaults": {
+      "layout": "wash",
+      "speed": 1,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "layout": "Choose the drying lines shown in the scene.",
+      "speed": "Relative speed of the scene's moving parts."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "layout": "\"wash\" | \"quilts\" | \"double\"",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 6471
+  },
+  {
+    "slug": "pixel-observatory-dome",
+    "title": "Observatory Dome",
+    "category": "immersive",
+    "description": "A faceted observatory dome turns its open slit and telescope above a squat masonry drum.",
+    "tags": [
+      "pixel",
+      "isometric",
+      "astronomy",
+      "telescope"
+    ],
+    "facets": [
+      "animated",
+      "canvas"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "controls": {
+      "layout": {
+        "type": "select",
+        "options": [
+          "summit",
+          "annex",
+          "array"
+        ],
+        "label": "Observatory site"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.4,
+        "max": 1.8,
+        "step": 0.1,
+        "label": "Motion speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause motion"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase"
+      }
+    },
+    "presets": [
+      {
+        "name": "Summit Instrument",
+        "description": "A single observatory and short entry stair occupy a stone pad.",
+        "props": {
+          "layout": "summit"
+        }
+      },
+      {
+        "name": "Service Annex",
+        "description": "A flat operations wing joins the drum.",
+        "props": {
+          "layout": "annex"
+        }
+      },
+      {
+        "name": "Twin Station",
+        "description": "A small auxiliary dome stands beside the main telescope.",
+        "props": {
+          "layout": "array"
+        }
+      }
+    ],
+    "exportName": "PixelObservatoryDome",
+    "defaults": {
+      "layout": "summit",
+      "speed": 1,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "layout": "Choose the observatory site shown in the scene.",
+      "speed": "Relative speed of the scene's moving parts."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "layout": "\"summit\" | \"annex\" | \"array\"",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 6420
+  },
+  {
+    "slug": "pixel-rooftop-apiary",
+    "title": "Rooftop Apiary",
+    "category": "immersive",
+    "description": "Bands of bees make low looping flights between stacked rooftop hives and a planted bed.",
+    "tags": [
+      "pixel",
+      "isometric",
+      "bees",
+      "garden"
+    ],
+    "facets": [
+      "animated",
+      "canvas"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "controls": {
+      "layout": {
+        "type": "select",
+        "options": [
+          "pair",
+          "rows",
+          "nursery"
+        ],
+        "label": "Hive yard"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.4,
+        "max": 1.8,
+        "step": 0.1,
+        "label": "Motion speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause motion"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase"
+      }
+    },
+    "presets": [
+      {
+        "name": "Two Colonies",
+        "description": "A pair of offset hive stacks opens onto the roof garden.",
+        "props": {
+          "layout": "pair"
+        }
+      },
+      {
+        "name": "Honey Flow",
+        "description": "Three towers of supers share the roof.",
+        "props": {
+          "layout": "rows"
+        }
+      },
+      {
+        "name": "Starter Colony",
+        "description": "One squat hive faces two broad forage beds.",
+        "props": {
+          "layout": "nursery"
+        }
+      }
+    ],
+    "exportName": "PixelRooftopApiary",
+    "defaults": {
+      "layout": "pair",
+      "speed": 1,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "layout": "Choose the hive yard shown in the scene.",
+      "speed": "Relative speed of the scene's moving parts."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "layout": "\"pair\" | \"rows\" | \"nursery\"",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 6457
   },
   {
     "slug": "pixel-salmon-ladder",
@@ -28730,6 +31786,226 @@
     },
     "events": {},
     "gzipBytes": 7434
+  },
+  {
+    "slug": "pixel-sandhill-roost",
+    "title": "Sandhill Roost",
+    "category": "immersive",
+    "description": "Long-necked cranes rise and dip their heads among narrow reed islands.",
+    "tags": [
+      "pixel",
+      "isometric",
+      "birds",
+      "wetland"
+    ],
+    "facets": [
+      "animated",
+      "canvas"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "controls": {
+      "layout": {
+        "type": "select",
+        "options": [
+          "pair",
+          "flock",
+          "island"
+        ],
+        "label": "Flock arrangement"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.4,
+        "max": 1.8,
+        "step": 0.1,
+        "label": "Motion speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause motion"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase"
+      }
+    },
+    "presets": [
+      {
+        "name": "Reed Pair",
+        "description": "Two cranes share a shallow shelf beside the reeds.",
+        "props": {
+          "layout": "pair"
+        }
+      },
+      {
+        "name": "Marsh Flock",
+        "description": "A third bird feeds behind the leading pair.",
+        "props": {
+          "layout": "flock"
+        }
+      },
+      {
+        "name": "Lone Island",
+        "description": "One crane wades beside a broad isolated reed bank.",
+        "props": {
+          "layout": "island"
+        }
+      }
+    ],
+    "exportName": "PixelSandhillRoost",
+    "defaults": {
+      "layout": "pair",
+      "speed": 1,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "layout": "Choose the flock arrangement shown in the scene.",
+      "speed": "Relative speed of the scene's moving parts."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "layout": "\"pair\" | \"flock\" | \"island\"",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 6528
+  },
+  {
+    "slug": "pixel-seaplane-slip",
+    "title": "Seaplane Slip",
+    "category": "immersive",
+    "description": "A high-wing floatplane nods on twin pontoons beside a timber landing slip.",
+    "tags": [
+      "pixel",
+      "isometric",
+      "aviation",
+      "waterfront"
+    ],
+    "facets": [
+      "animated",
+      "canvas"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "controls": {
+      "layout": {
+        "type": "select",
+        "options": [
+          "pier",
+          "boathouse",
+          "buoys"
+        ],
+        "label": "Mooring"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.4,
+        "max": 1.8,
+        "step": 0.1,
+        "label": "Motion speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause motion"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase"
+      }
+    },
+    "presets": [
+      {
+        "name": "Finger Pier",
+        "description": "The floatplane rides beside a narrow piling dock.",
+        "props": {
+          "layout": "pier"
+        }
+      },
+      {
+        "name": "Boathouse",
+        "description": "A pitched-roof shelter stands at the head of the slip.",
+        "props": {
+          "layout": "boathouse"
+        }
+      },
+      {
+        "name": "Buoy Field",
+        "description": "Two tall marker buoys share the open mooring.",
+        "props": {
+          "layout": "buoys"
+        }
+      }
+    ],
+    "exportName": "PixelSeaplaneSlip",
+    "defaults": {
+      "layout": "pier",
+      "speed": 1,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "layout": "Choose the mooring shown in the scene.",
+      "speed": "Relative speed of the scene's moving parts."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "layout": "\"pier\" | \"boathouse\" | \"buoys\"",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 6753
   },
   {
     "slug": "pixel-snowline-traverse",
@@ -29112,6 +32388,226 @@
     },
     "events": {},
     "gzipBytes": 6268
+  },
+  {
+    "slug": "pixel-tollbooth",
+    "title": "Tollbooth",
+    "category": "immersive",
+    "description": "A striped barrier rises as a small car passes a glazed toll kiosk.",
+    "tags": [
+      "pixel",
+      "isometric",
+      "street",
+      "transit"
+    ],
+    "facets": [
+      "animated",
+      "canvas"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "controls": {
+      "layout": {
+        "type": "select",
+        "options": [
+          "single",
+          "checkpoint",
+          "rural"
+        ],
+        "label": "Crossing"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.4,
+        "max": 1.8,
+        "step": 0.1,
+        "label": "Motion speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause motion"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase"
+      }
+    },
+    "presets": [
+      {
+        "name": "Single Lane",
+        "description": "One wide canopy shades a single island and lifting arm.",
+        "props": {
+          "layout": "single"
+        }
+      },
+      {
+        "name": "Checkpoint",
+        "description": "An extended canopy and a second closed arm frame the crossing.",
+        "props": {
+          "layout": "checkpoint"
+        }
+      },
+      {
+        "name": "Country Crossing",
+        "description": "A smaller booth stands beside a verge of firs.",
+        "props": {
+          "layout": "rural"
+        }
+      }
+    ],
+    "exportName": "PixelTollbooth",
+    "defaults": {
+      "layout": "single",
+      "speed": 1,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "layout": "Choose the crossing shown in the scene.",
+      "speed": "Relative speed of the scene's moving parts."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "layout": "\"single\" | \"checkpoint\" | \"rural\"",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 6622
+  },
+  {
+    "slug": "pixel-tug-and-barge",
+    "title": "Tug and Barge",
+    "category": "immersive",
+    "description": "A short tug holds a loaded barge on its towline between channel markers.",
+    "tags": [
+      "pixel",
+      "isometric",
+      "shipping",
+      "water"
+    ],
+    "facets": [
+      "animated",
+      "canvas"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "controls": {
+      "layout": {
+        "type": "select",
+        "options": [
+          "timber",
+          "freight",
+          "empty"
+        ],
+        "label": "Cargo"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0.4,
+        "max": 1.8,
+        "step": 0.1,
+        "label": "Motion speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause motion"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase"
+      }
+    },
+    "presets": [
+      {
+        "name": "Log Tow",
+        "description": "A timber raft rides behind the wheelhouse.",
+        "props": {
+          "layout": "timber"
+        }
+      },
+      {
+        "name": "Freight Deck",
+        "description": "Two stacks of lidded cargo replace the log deck.",
+        "props": {
+          "layout": "freight"
+        }
+      },
+      {
+        "name": "Light Barge",
+        "description": "An empty coaming exposes the open deck.",
+        "props": {
+          "layout": "empty"
+        }
+      }
+    ],
+    "exportName": "PixelTugAndBarge",
+    "defaults": {
+      "layout": "timber",
+      "speed": 1,
+      "paused": false,
+      "time": null,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "layout": "Choose the cargo shown in the scene.",
+      "speed": "Relative speed of the scene's moving parts."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "layout": "\"timber\" | \"freight\" | \"empty\"",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 6650
   },
   {
     "slug": "pixel-wind-grove",
@@ -42251,6 +45747,135 @@
     "gzipBytes": 7197
   },
   {
+    "slug": "amber-inclusion",
+    "title": "Amber Inclusion",
+    "category": "shaders",
+    "description": "A winged insect, fern tip or air pocket hangs inside a polished piece of resin that turns under the light.",
+    "tags": [
+      "resin",
+      "fossil",
+      "amber",
+      "insect",
+      "specimen"
+    ],
+    "facets": [
+      "animated",
+      "shader",
+      "webgl",
+      "dither"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "controls": {
+      "form": {
+        "type": "select",
+        "options": [
+          "midge",
+          "frond",
+          "bubbles"
+        ],
+        "label": "Construction"
+      },
+      "depth": {
+        "type": "number",
+        "min": 0,
+        "max": 1,
+        "step": 0.05,
+        "label": "Inclusion depth"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0,
+        "max": 2,
+        "step": 0.05,
+        "label": "Motion speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase"
+      }
+    },
+    "presets": [
+      {
+        "name": "Winged Midge",
+        "description": "A veined insect sits diagonally inside a cabochon.",
+        "props": {
+          "form": "midge",
+          "depth": 0.65,
+          "speed": 0.65
+        }
+      },
+      {
+        "name": "Fern Tip",
+        "description": "A stem and paired leaves cross a tall resin shard.",
+        "props": {
+          "form": "frond",
+          "depth": 0.8,
+          "speed": 0.5
+        }
+      },
+      {
+        "name": "Air Pockets",
+        "description": "A trail of bubbles follows one edge of a rounded drop.",
+        "props": {
+          "form": "bubbles",
+          "depth": 0.45,
+          "speed": 0.95
+        }
+      }
+    ],
+    "exportName": "AmberInclusion",
+    "defaults": {
+      "form": "midge",
+      "depth": 0.65,
+      "speed": 0.65,
+      "time": null,
+      "paused": false,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "form": "Select the construction shown in the plate.",
+      "depth": "Increase the parallax of the inclusion through the resin.",
+      "speed": "Set motion speed, with zero holding the opening pose."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "form": "\"midge\" | \"frond\" | \"bubbles\"",
+      "depth": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 5878
+  },
+  {
     "slug": "aurora",
     "title": "Aurora",
     "category": "shaders",
@@ -42956,6 +46581,135 @@
     },
     "events": {},
     "gzipBytes": 5308
+  },
+  {
+    "slug": "brushed-record",
+    "title": "Brushed Record",
+    "category": "shaders",
+    "description": "A pickup rides the bands of a turning record as a wedge of light crosses its concentric grooves.",
+    "tags": [
+      "record",
+      "audio",
+      "grooves",
+      "pickup",
+      "platter"
+    ],
+    "facets": [
+      "animated",
+      "shader",
+      "webgl",
+      "dither"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "controls": {
+      "form": {
+        "type": "select",
+        "options": [
+          "single",
+          "album",
+          "acetate"
+        ],
+        "label": "Construction"
+      },
+      "tracks": {
+        "type": "number",
+        "min": 0,
+        "max": 1,
+        "step": 0.05,
+        "label": "Track spacing"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0,
+        "max": 2,
+        "step": 0.05,
+        "label": "Motion speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase"
+      }
+    },
+    "presets": [
+      {
+        "name": "Seven Inch",
+        "description": "A large center label and long straight pickup frame the side.",
+        "props": {
+          "form": "single",
+          "tracks": 0.65,
+          "speed": 0.8
+        }
+      },
+      {
+        "name": "Long Play",
+        "description": "A small label leaves a wide playing surface with many tracks.",
+        "props": {
+          "form": "album",
+          "tracks": 0.35,
+          "speed": 0.6
+        }
+      },
+      {
+        "name": "Test Cut",
+        "description": "A notched paper label and bare disc show a sparse reference cut.",
+        "props": {
+          "form": "acetate",
+          "tracks": 0.9,
+          "speed": 1.1
+        }
+      }
+    ],
+    "exportName": "BrushedRecord",
+    "defaults": {
+      "form": "single",
+      "tracks": 0.65,
+      "speed": 0.8,
+      "time": null,
+      "paused": false,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "form": "Select the construction shown in the plate.",
+      "tracks": "Increase the spacing between the etched track bands.",
+      "speed": "Set motion speed, with zero holding the opening pose."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "form": "\"single\" | \"album\" | \"acetate\"",
+      "tracks": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 5358
   },
   {
     "slug": "bubble-wrap-compression",
@@ -44514,6 +48268,135 @@
     "gzipBytes": 5742
   },
   {
+    "slug": "diffraction-spokes",
+    "title": "Diffraction Spokes",
+    "category": "shaders",
+    "description": "A collimated ray meets a ruled grating and opens into a fan of fine changing diffraction orders.",
+    "tags": [
+      "optics",
+      "diffraction",
+      "fan",
+      "grating",
+      "rays"
+    ],
+    "facets": [
+      "animated",
+      "shader",
+      "webgl",
+      "dither"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "controls": {
+      "form": {
+        "type": "select",
+        "options": [
+          "bench",
+          "split",
+          "upright"
+        ],
+        "label": "Construction"
+      },
+      "spread": {
+        "type": "number",
+        "min": 0,
+        "max": 1,
+        "step": 0.05,
+        "label": "Fan spread"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0,
+        "max": 2,
+        "step": 0.05,
+        "label": "Motion speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase"
+      }
+    },
+    "presets": [
+      {
+        "name": "Optical Bench",
+        "description": "A level incident beam opens into a single long fan.",
+        "props": {
+          "form": "bench",
+          "spread": 0.65,
+          "speed": 0.85
+        }
+      },
+      {
+        "name": "Split Order",
+        "description": "Twin fans leave the upper and lower sides of a tilted grating.",
+        "props": {
+          "form": "split",
+          "spread": 0.85,
+          "speed": 0.7
+        }
+      },
+      {
+        "name": "Vertical Scan",
+        "description": "The grating stands below a rising, narrow fan.",
+        "props": {
+          "form": "upright",
+          "spread": 0.35,
+          "speed": 1.15
+        }
+      }
+    ],
+    "exportName": "DiffractionSpokes",
+    "defaults": {
+      "form": "bench",
+      "spread": 0.65,
+      "speed": 0.85,
+      "time": null,
+      "paused": false,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "form": "Select the construction shown in the plate.",
+      "spread": "Widen the angle between adjacent diffraction orders.",
+      "speed": "Set motion speed, with zero holding the opening pose."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "form": "\"bench\" | \"split\" | \"upright\"",
+      "spread": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 5268
+  },
+  {
     "slug": "end-grain",
     "title": "End Grain",
     "category": "shaders",
@@ -45287,6 +49170,134 @@
     "gzipBytes": 6181
   },
   {
+    "slug": "folded-fanlight",
+    "title": "Folded Fanlight",
+    "category": "shaders",
+    "description": "A traveling band of daylight crosses radial pleats inside an arched fanlight window.",
+    "tags": [
+      "architecture",
+      "window",
+      "fanlight",
+      "folded",
+      "daylight"
+    ],
+    "facets": [
+      "animated",
+      "shader",
+      "webgl",
+      "dither"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg"
+    ],
+    "controls": {
+      "form": {
+        "type": "select",
+        "options": [
+          "arch",
+          "quarter",
+          "oculus"
+        ],
+        "label": "Construction"
+      },
+      "folds": {
+        "type": "number",
+        "min": 0,
+        "max": 1,
+        "step": 0.05,
+        "label": "Pleat count"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0,
+        "max": 2,
+        "step": 0.05,
+        "label": "Motion speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase"
+      }
+    },
+    "presets": [
+      {
+        "name": "Transom",
+        "description": "A full half-round transom rests on a double sill.",
+        "props": {
+          "form": "arch",
+          "folds": 0.65,
+          "speed": 0.7
+        }
+      },
+      {
+        "name": "Corner Light",
+        "description": "A quarter window fans upward from its left corner.",
+        "props": {
+          "form": "quarter",
+          "folds": 0.35,
+          "speed": 0.55
+        }
+      },
+      {
+        "name": "Oculus",
+        "description": "The folds meet at the center of a circular attic light.",
+        "props": {
+          "form": "oculus",
+          "folds": 0.85,
+          "speed": 0.95
+        }
+      }
+    ],
+    "exportName": "FoldedFanlight",
+    "defaults": {
+      "form": "arch",
+      "folds": 0.65,
+      "speed": 0.7,
+      "time": null,
+      "paused": false,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "form": "Select the construction shown in the plate.",
+      "folds": "Increase the number of folds separated by narrow ribs.",
+      "speed": "Set motion speed, with zero holding the opening pose."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "form": "\"arch\" | \"quarter\" | \"oculus\"",
+      "folds": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 5206
+  },
+  {
     "slug": "folded-vellum",
     "title": "Folded Vellum",
     "category": "shaders",
@@ -45441,6 +49452,135 @@
     },
     "events": {},
     "gzipBytes": 6208
+  },
+  {
+    "slug": "fresnel-steps",
+    "title": "Fresnel Steps",
+    "category": "shaders",
+    "description": "A lighthouse lens catches a traveling beam across stepped glass rings and the small bullseye at its center.",
+    "tags": [
+      "optics",
+      "lens",
+      "lighthouse",
+      "glass",
+      "refraction"
+    ],
+    "facets": [
+      "animated",
+      "shader",
+      "webgl",
+      "dither"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "controls": {
+      "form": {
+        "type": "select",
+        "options": [
+          "tower",
+          "porthole",
+          "twin"
+        ],
+        "label": "Construction"
+      },
+      "pitch": {
+        "type": "number",
+        "min": 0,
+        "max": 1,
+        "step": 0.05,
+        "label": "Prism spacing"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0,
+        "max": 2,
+        "step": 0.05,
+        "label": "Motion speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase"
+      }
+    },
+    "presets": [
+      {
+        "name": "Lantern Room",
+        "description": "A tall barrel lens shows the lamp through broad horizontal prisms.",
+        "props": {
+          "form": "tower",
+          "pitch": 0.55,
+          "speed": 0.85
+        }
+      },
+      {
+        "name": "Bullseye Panel",
+        "description": "Round nested prisms fill a square brass carrier.",
+        "props": {
+          "form": "porthole",
+          "pitch": 0.25,
+          "speed": 0.6
+        }
+      },
+      {
+        "name": "Twin Beacon",
+        "description": "Two smaller barrels turn through the beam side by side.",
+        "props": {
+          "form": "twin",
+          "pitch": 0.8,
+          "speed": 1.05
+        }
+      }
+    ],
+    "exportName": "FresnelSteps",
+    "defaults": {
+      "form": "tower",
+      "pitch": 0.55,
+      "speed": 0.85,
+      "time": null,
+      "paused": false,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "form": "Select the construction shown in the plate.",
+      "pitch": "Spread the stepped rings farther apart.",
+      "speed": "Set motion speed, with zero holding the opening pose."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "form": "\"tower\" | \"porthole\" | \"twin\"",
+      "pitch": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 5348
   },
   {
     "slug": "frost-front",
@@ -46339,6 +50479,263 @@
     "gzipBytes": 6705
   },
   {
+    "slug": "ink-marbling-comb",
+    "title": "Ink Marbling Comb",
+    "category": "shaders",
+    "description": "A toothed comb pulls striped ink into feathered curls across a shallow rectangular marbling bath.",
+    "tags": [
+      "marbling",
+      "ink",
+      "ebru",
+      "comb",
+      "paper"
+    ],
+    "facets": [
+      "animated",
+      "shader",
+      "webgl",
+      "dither"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "controls": {
+      "form": {
+        "type": "select",
+        "options": [
+          "feather",
+          "return",
+          "rake"
+        ],
+        "label": "Construction"
+      },
+      "teeth": {
+        "type": "number",
+        "min": 0,
+        "max": 1,
+        "step": 0.05,
+        "label": "Tooth spacing"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0,
+        "max": 2,
+        "step": 0.05,
+        "label": "Motion speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase"
+      }
+    },
+    "presets": [
+      {
+        "name": "Feather Pull",
+        "description": "Parallel teeth draw one row of long feathers through the bath.",
+        "props": {
+          "form": "feather",
+          "teeth": 0.65,
+          "speed": 0.7
+        }
+      },
+      {
+        "name": "Return Pass",
+        "description": "Offset teeth pull an opposing row between the first feathers.",
+        "props": {
+          "form": "return",
+          "teeth": 0.4,
+          "speed": 0.85
+        }
+      },
+      {
+        "name": "Broad Rake",
+        "description": "A diagonal rake cuts widely spaced chevrons through the ink.",
+        "props": {
+          "form": "rake",
+          "teeth": 0.85,
+          "speed": 0.55
+        }
+      }
+    ],
+    "exportName": "InkMarblingComb",
+    "defaults": {
+      "form": "feather",
+      "teeth": 0.65,
+      "speed": 0.7,
+      "time": null,
+      "paused": false,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "form": "Select the construction shown in the plate.",
+      "teeth": "Increase the gap between successive teeth of the comb.",
+      "speed": "Set motion speed, with zero holding the opening pose."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "form": "\"feather\" | \"return\" | \"rake\"",
+      "teeth": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 5346
+  },
+  {
+    "slug": "iris-diaphragm",
+    "title": "Iris Diaphragm",
+    "category": "shaders",
+    "description": "Overlapping steel leaves open and close around the polygonal eye of a lens diaphragm.",
+    "tags": [
+      "aperture",
+      "optics",
+      "instrument",
+      "blades",
+      "metal"
+    ],
+    "facets": [
+      "animated",
+      "shader",
+      "webgl",
+      "dither"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg"
+    ],
+    "controls": {
+      "form": {
+        "type": "select",
+        "options": [
+          "hexagon",
+          "octagon",
+          "square"
+        ],
+        "label": "Construction"
+      },
+      "opening": {
+        "type": "number",
+        "min": 0,
+        "max": 1,
+        "step": 0.05,
+        "label": "Aperture travel"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0,
+        "max": 2,
+        "step": 0.05,
+        "label": "Motion speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase"
+      }
+    },
+    "presets": [
+      {
+        "name": "Six Leaves",
+        "description": "Six broad leaves form a crisp hexagonal throat.",
+        "props": {
+          "form": "hexagon",
+          "opening": 0.65,
+          "speed": 0.85
+        }
+      },
+      {
+        "name": "Eight Leaves",
+        "description": "Narrower steel leaves make a fine octagonal iris.",
+        "props": {
+          "form": "octagon",
+          "opening": 0.95,
+          "speed": 0.55
+        }
+      },
+      {
+        "name": "Four Leaves",
+        "description": "Four broad plates slide around a square opening.",
+        "props": {
+          "form": "square",
+          "opening": 0.45,
+          "speed": 1.1
+        }
+      }
+    ],
+    "exportName": "IrisDiaphragm",
+    "defaults": {
+      "form": "hexagon",
+      "opening": 0.65,
+      "speed": 0.85,
+      "time": null,
+      "paused": false,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "form": "Select the construction shown in the plate.",
+      "opening": "Increase how far the iris opens on a stroke.",
+      "speed": "Set motion speed, with zero holding the opening pose."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "form": "\"hexagon\" | \"octagon\" | \"square\"",
+      "opening": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 5261
+  },
+  {
     "slug": "knurled-drum",
     "title": "Knurled Drum",
     "category": "shaders",
@@ -46624,6 +51021,135 @@
     },
     "events": {},
     "gzipBytes": 6505
+  },
+  {
+    "slug": "lenslet-page",
+    "title": "Lenslet Page",
+    "category": "shaders",
+    "description": "A row of glass lenslets breaks a moving ruled line into bowed magnified segments.",
+    "tags": [
+      "glass",
+      "print",
+      "ruling",
+      "lens",
+      "magnification"
+    ],
+    "facets": [
+      "animated",
+      "shader",
+      "webgl",
+      "dither"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "controls": {
+      "form": {
+        "type": "select",
+        "options": [
+          "sheet",
+          "ribbon",
+          "staggered"
+        ],
+        "label": "Construction"
+      },
+      "power": {
+        "type": "number",
+        "min": 0,
+        "max": 1,
+        "step": 0.05,
+        "label": "Lens power"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0,
+        "max": 2,
+        "step": 0.05,
+        "label": "Motion speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase"
+      }
+    },
+    "presets": [
+      {
+        "name": "Contact Sheet",
+        "description": "Round lenslets sit in three rows on a wide paper sheet.",
+        "props": {
+          "form": "sheet",
+          "power": 0.7,
+          "speed": 0.8
+        }
+      },
+      {
+        "name": "Pocket Strip",
+        "description": "Five lenses run along a slim carrier with a single rule.",
+        "props": {
+          "form": "ribbon",
+          "power": 0.95,
+          "speed": 0.6
+        }
+      },
+      {
+        "name": "Offset Rows",
+        "description": "Alternating rows put the ruled line through different lens centers.",
+        "props": {
+          "form": "staggered",
+          "power": 0.45,
+          "speed": 1.1
+        }
+      }
+    ],
+    "exportName": "LensletPage",
+    "defaults": {
+      "form": "sheet",
+      "power": 0.7,
+      "speed": 0.8,
+      "time": null,
+      "paused": false,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "form": "Select the construction shown in the plate.",
+      "power": "Increase the displacement of the line inside each lens.",
+      "speed": "Set motion speed, with zero holding the opening pose."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "form": "\"sheet\" | \"ribbon\" | \"staggered\"",
+      "power": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 5251
   },
   {
     "slug": "lenticular-ridges",
@@ -47082,6 +51608,134 @@
     },
     "events": {},
     "gzipBytes": 4764
+  },
+  {
+    "slug": "moving-sundial",
+    "title": "Moving Sundial",
+    "category": "shaders",
+    "description": "A triangular gnomon casts a turning wedge across a calibrated dial plate.",
+    "tags": [
+      "sundial",
+      "shadow",
+      "time",
+      "brass",
+      "dial"
+    ],
+    "facets": [
+      "animated",
+      "shader",
+      "webgl",
+      "dither"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg"
+    ],
+    "controls": {
+      "form": {
+        "type": "select",
+        "options": [
+          "oval",
+          "tablet",
+          "half"
+        ],
+        "label": "Construction"
+      },
+      "travel": {
+        "type": "number",
+        "min": 0,
+        "max": 1,
+        "step": 0.05,
+        "label": "Shadow arc"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0,
+        "max": 2,
+        "step": 0.05,
+        "label": "Motion speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase"
+      }
+    },
+    "presets": [
+      {
+        "name": "Garden Dial",
+        "description": "An oval bronze face carries a ring of cut hour marks.",
+        "props": {
+          "form": "oval",
+          "travel": 0.75,
+          "speed": 0.7
+        }
+      },
+      {
+        "name": "Survey Tablet",
+        "description": "A square slab sets the hour arc inside straight edges.",
+        "props": {
+          "form": "tablet",
+          "travel": 1,
+          "speed": 0.55
+        }
+      },
+      {
+        "name": "Noon Sector",
+        "description": "A short sector concentrates the marks in a half circle.",
+        "props": {
+          "form": "half",
+          "travel": 0.45,
+          "speed": 1.05
+        }
+      }
+    ],
+    "exportName": "MovingSundial",
+    "defaults": {
+      "form": "oval",
+      "travel": 0.75,
+      "speed": 0.7,
+      "time": null,
+      "paused": false,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "form": "Select the construction shown in the plate.",
+      "travel": "Widen the daily sweep of the shadow.",
+      "speed": "Set motion speed, with zero holding the opening pose."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "form": "\"oval\" | \"tablet\" | \"half\"",
+      "travel": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 5518
   },
   {
     "slug": "orbiting-halftone",
@@ -48559,6 +53213,135 @@
     "gzipBytes": 5181
   },
   {
+    "slug": "salt-terraces",
+    "title": "Salt Terraces",
+    "category": "shaders",
+    "description": "Thin mineral ledges descend into brine pools where a moving waterline picks out the lowest step.",
+    "tags": [
+      "salt",
+      "geology",
+      "pools",
+      "brine",
+      "contours"
+    ],
+    "facets": [
+      "animated",
+      "shader",
+      "webgl",
+      "dither"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "controls": {
+      "form": {
+        "type": "select",
+        "options": [
+          "basin",
+          "chain",
+          "inlet"
+        ],
+        "label": "Construction"
+      },
+      "levels": {
+        "type": "number",
+        "min": 0,
+        "max": 1,
+        "step": 0.05,
+        "label": "Ledge count"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0,
+        "max": 2,
+        "step": 0.05,
+        "label": "Motion speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase"
+      }
+    },
+    "presets": [
+      {
+        "name": "Dry Basin",
+        "description": "One broad pool sits inside raised irregular salt shelves.",
+        "props": {
+          "form": "basin",
+          "levels": 0.6,
+          "speed": 0.65
+        }
+      },
+      {
+        "name": "Pool Chain",
+        "description": "Three shallow basins meet along a narrow mineral ridge.",
+        "props": {
+          "form": "chain",
+          "levels": 0.8,
+          "speed": 0.8
+        }
+      },
+      {
+        "name": "Tidal Inlet",
+        "description": "An open channel feeds an elongated pool from the east.",
+        "props": {
+          "form": "inlet",
+          "levels": 0.35,
+          "speed": 0.55
+        }
+      }
+    ],
+    "exportName": "SaltTerraces",
+    "defaults": {
+      "form": "basin",
+      "levels": 0.6,
+      "speed": 0.65,
+      "time": null,
+      "paused": false,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "form": "Select the construction shown in the plate.",
+      "levels": "Increase the number of mineral shelves above the waterline.",
+      "speed": "Set motion speed, with zero holding the opening pose."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "form": "\"basin\" | \"chain\" | \"inlet\"",
+      "levels": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 5406
+  },
+  {
     "slug": "sand-ripples",
     "title": "Sand Ripples",
     "category": "shaders",
@@ -49580,6 +54363,135 @@
     "gzipBytes": 6171
   },
   {
+    "slug": "soap-bubble-neck",
+    "title": "Soap Bubble Neck",
+    "category": "shaders",
+    "description": "Two hollow soap membranes draw together around a narrow neck while interference fringes slip along their skin.",
+    "tags": [
+      "soap",
+      "membrane",
+      "bubbles",
+      "neck",
+      "physics"
+    ],
+    "facets": [
+      "animated",
+      "shader",
+      "webgl",
+      "dither"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg",
+      "accent"
+    ],
+    "controls": {
+      "form": {
+        "type": "select",
+        "options": [
+          "pair",
+          "pendant",
+          "cluster"
+        ],
+        "label": "Construction"
+      },
+      "tension": {
+        "type": "number",
+        "min": 0,
+        "max": 1,
+        "step": 0.05,
+        "label": "Neck tension"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0,
+        "max": 2,
+        "step": 0.05,
+        "label": "Motion speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase"
+      }
+    },
+    "presets": [
+      {
+        "name": "Joined Pair",
+        "description": "Unequal chambers stretch sideways across a common neck.",
+        "props": {
+          "form": "pair",
+          "tension": 0.65,
+          "speed": 0.85
+        }
+      },
+      {
+        "name": "Pendant",
+        "description": "A smaller chamber hangs below a tilting membrane.",
+        "props": {
+          "form": "pendant",
+          "tension": 0.85,
+          "speed": 0.6
+        }
+      },
+      {
+        "name": "Third Chamber",
+        "description": "A third lobe rises from the shoulder of the joined pair.",
+        "props": {
+          "form": "cluster",
+          "tension": 0.4,
+          "speed": 1
+        }
+      }
+    ],
+    "exportName": "SoapBubbleNeck",
+    "defaults": {
+      "form": "pair",
+      "tension": 0.65,
+      "speed": 0.85,
+      "time": null,
+      "paused": false,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "form": "Select the construction shown in the plate.",
+      "tension": "Thin the film between the two bubble chambers.",
+      "speed": "Set motion speed, with zero holding the opening pose."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "form": "\"pair\" | \"pendant\" | \"cluster\"",
+      "tension": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 5374
+  },
+  {
     "slug": "soap-film-drain",
     "title": "Soap Film Drain",
     "category": "shaders",
@@ -50171,6 +55083,134 @@
     },
     "events": {},
     "gzipBytes": 5846
+  },
+  {
+    "slug": "tide-polished-pebble",
+    "title": "Tide Polished Pebble",
+    "category": "shaders",
+    "description": "Light rolls over a waterworn stone, tracing its mineral seam above a few low ripples.",
+    "tags": [
+      "coast",
+      "pebble",
+      "stone",
+      "water",
+      "geology"
+    ],
+    "facets": [
+      "animated",
+      "shader",
+      "webgl",
+      "dither"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": true,
+    "decorative": true,
+    "original": true,
+    "credits": [],
+    "palette": [
+      "fg",
+      "bg"
+    ],
+    "controls": {
+      "form": {
+        "type": "select",
+        "options": [
+          "banded",
+          "split",
+          "eye"
+        ],
+        "label": "Construction"
+      },
+      "polish": {
+        "type": "number",
+        "min": 0,
+        "max": 1,
+        "step": 0.05,
+        "label": "Surface polish"
+      },
+      "speed": {
+        "type": "number",
+        "min": 0,
+        "max": 2,
+        "step": 0.05,
+        "label": "Motion speed"
+      },
+      "paused": {
+        "type": "boolean",
+        "label": "Pause"
+      },
+      "time": {
+        "type": "number",
+        "min": 0,
+        "max": 60000,
+        "step": 100,
+        "label": "Fixed time in milliseconds"
+      },
+      "seed": {
+        "type": "number",
+        "min": 1,
+        "max": 99,
+        "step": 1,
+        "label": "Starting phase"
+      }
+    },
+    "presets": [
+      {
+        "name": "Banded Flint",
+        "description": "A long flat stone carries a pale seam across its flank.",
+        "props": {
+          "form": "banded",
+          "polish": 0.75,
+          "speed": 0.65
+        }
+      },
+      {
+        "name": "Split Basalt",
+        "description": "A short angular cobble shows two narrow mineral cracks.",
+        "props": {
+          "form": "split",
+          "polish": 0.45,
+          "speed": 0.55
+        }
+      },
+      {
+        "name": "Eye Agate",
+        "description": "An upright oval holds nested mineral eyes above the tide.",
+        "props": {
+          "form": "eye",
+          "polish": 0.9,
+          "speed": 0.85
+        }
+      }
+    ],
+    "exportName": "TidePolishedPebble",
+    "defaults": {
+      "form": "banded",
+      "polish": 0.75,
+      "speed": 0.65,
+      "time": null,
+      "paused": false,
+      "seed": 1
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "form": "Select the construction shown in the plate.",
+      "polish": "Tighten the moving highlight and clarify the mineral seam.",
+      "speed": "Set motion speed, with zero holding the opening pose."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "form": "\"banded\" | \"split\" | \"eye\"",
+      "polish": "number",
+      "speed": "number"
+    },
+    "events": {},
+    "gzipBytes": 5567
   },
   {
     "slug": "tunnel-grid",
@@ -51751,6 +56791,677 @@
     },
     "events": {},
     "gzipBytes": 4682
+  },
+  {
+    "slug": "ferry-transfer",
+    "title": "Ferry Transfer",
+    "category": "text-mode",
+    "description": "A punched paper transfer sets a crossing and departure time on either side of a tear line.",
+    "tags": [
+      "ticket",
+      "ferry",
+      "seattle",
+      "typography"
+    ],
+    "facets": [
+      "static",
+      "text"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": false,
+    "decorative": false,
+    "palette": [
+      "fg",
+      "accent"
+    ],
+    "stage": "flow",
+    "preserveOnPreset": [
+      "line",
+      "route",
+      "sailing",
+      "valid"
+    ],
+    "controls": {
+      "line": {
+        "type": "string",
+        "label": "Service name"
+      },
+      "route": {
+        "type": "textarea",
+        "rows": 4,
+        "label": "Crossing"
+      },
+      "sailing": {
+        "type": "string",
+        "label": "Departure time"
+      },
+      "valid": {
+        "type": "string",
+        "label": "Validity note"
+      },
+      "layout": {
+        "type": "select",
+        "label": "Layout",
+        "options": [
+          "stub",
+          "stack",
+          "strip"
+        ]
+      }
+    },
+    "presets": [
+      {
+        "name": "Ticket Stub",
+        "description": "A perforated edge separates the sailing time from the route.",
+        "props": {
+          "layout": "stub"
+        }
+      },
+      {
+        "name": "Pocket Transfer",
+        "description": "The time slips below a horizontal tear line.",
+        "props": {
+          "layout": "stack"
+        }
+      },
+      {
+        "name": "Boarding Strip",
+        "description": "A bold route sits between two printed edge rules.",
+        "props": {
+          "layout": "strip"
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "FerryTransfer",
+    "defaults": {
+      "line": "Sound Passage",
+      "route": "Pier 52\nWinslow",
+      "sailing": "08:40",
+      "valid": "Foot passenger / one crossing",
+      "layout": "stub"
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "line": "Service name.",
+      "route": "Crossing.",
+      "sailing": "Departure time.",
+      "valid": "Validity note.",
+      "layout": "Arrangement of the printed piece."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "line": "string",
+      "route": "string",
+      "sailing": "string",
+      "valid": "string",
+      "layout": "\"stub\" | \"stack\" | \"strip\""
+    },
+    "events": {},
+    "gzipBytes": 1849
+  },
+  {
+    "slug": "field-postcard",
+    "title": "Field Postcard",
+    "category": "text-mode",
+    "description": "A handwritten-length dispatch shares a postcard with its address and a small ASCII postage stamp.",
+    "tags": [
+      "correspondence",
+      "postage",
+      "ascii",
+      "travel"
+    ],
+    "facets": [
+      "static",
+      "text"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": false,
+    "decorative": false,
+    "palette": [
+      "fg",
+      "accent"
+    ],
+    "stage": "flow",
+    "preserveOnPreset": [
+      "place",
+      "message",
+      "address"
+    ],
+    "controls": {
+      "place": {
+        "type": "string",
+        "label": "Postmark"
+      },
+      "message": {
+        "type": "textarea",
+        "rows": 4,
+        "label": "Message"
+      },
+      "address": {
+        "type": "textarea",
+        "rows": 4,
+        "label": "Address"
+      },
+      "layout": {
+        "type": "select",
+        "label": "Layout",
+        "options": [
+          "airmail",
+          "letter",
+          "corner"
+        ]
+      }
+    },
+    "presets": [
+      {
+        "name": "Across the Water",
+        "description": "Address and message sit on opposite sides of a divided back.",
+        "props": {
+          "layout": "airmail"
+        }
+      },
+      {
+        "name": "Letter Side",
+        "description": "The dispatch takes the full width above its address.",
+        "props": {
+          "layout": "letter"
+        }
+      },
+      {
+        "name": "Stamped Corner",
+        "description": "The postmark and stamp sit at the foot of the note.",
+        "props": {
+          "layout": "corner"
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "FieldPostcard",
+    "defaults": {
+      "place": "South Jetty",
+      "message": "The wind moved the dunes again. We followed yesterday’s fence until it disappeared under the sand.\n\nBack on the evening boat,\nM.",
+      "address": "E. Mora\n14 Basin Road\nNorth Reach",
+      "layout": "airmail"
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "place": "Postmark.",
+      "message": "Message.",
+      "address": "Address.",
+      "layout": "Arrangement of the printed piece."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "place": "string",
+      "message": "string",
+      "address": "string",
+      "layout": "\"airmail\" | \"letter\" | \"corner\""
+    },
+    "events": {},
+    "gzipBytes": 1945
+  },
+  {
+    "slug": "kitchen-recipe-slip",
+    "title": "Kitchen Recipe Slip",
+    "category": "text-mode",
+    "description": "A kitchen slip pairs a short ingredient list with numbered instructions in three print layouts.",
+    "tags": [
+      "food",
+      "recipe",
+      "print",
+      "list"
+    ],
+    "facets": [
+      "static",
+      "text"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": false,
+    "decorative": false,
+    "palette": [
+      "fg",
+      "accent"
+    ],
+    "stage": "flow",
+    "preserveOnPreset": [
+      "dish",
+      "yieldNote",
+      "ingredients",
+      "method"
+    ],
+    "controls": {
+      "dish": {
+        "type": "string",
+        "label": "Dish name"
+      },
+      "yieldNote": {
+        "type": "string",
+        "label": "Yield"
+      },
+      "ingredients": {
+        "type": "textarea",
+        "rows": 4,
+        "label": "Ingredients"
+      },
+      "method": {
+        "type": "textarea",
+        "rows": 4,
+        "label": "Steps"
+      },
+      "layout": {
+        "type": "select",
+        "label": "Layout",
+        "options": [
+          "counter",
+          "book",
+          "slip"
+        ]
+      }
+    },
+    "presets": [
+      {
+        "name": "Counter Card",
+        "description": "Ingredients and numbered steps share a two-column card.",
+        "props": {
+          "layout": "counter"
+        }
+      },
+      {
+        "name": "Cookbook Leaf",
+        "description": "An open serif heading leads into stacked lists.",
+        "props": {
+          "layout": "book"
+        }
+      },
+      {
+        "name": "Pantry Slip",
+        "description": "A compact, narrow slip carries its yield in the margin.",
+        "props": {
+          "layout": "slip"
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "KitchenRecipeSlip",
+    "defaults": {
+      "dish": "Pear & rye toast",
+      "yieldNote": "Two slices",
+      "ingredients": "1 firm pear\n2 slices rye bread\n1 spoon salted butter\nA pinch of cracked pepper",
+      "method": "Cut the pear into thin fans.\nToast the rye and butter it while warm.\nLay the fruit across the toast and finish with pepper.",
+      "layout": "counter"
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "dish": "Dish name.",
+      "yieldNote": "Yield.",
+      "ingredients": "Ingredients.",
+      "method": "Steps.",
+      "layout": "Arrangement of the printed piece."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "dish": "string",
+      "yieldNote": "string",
+      "ingredients": "string",
+      "method": "string",
+      "layout": "\"counter\" | \"book\" | \"slip\""
+    },
+    "events": {},
+    "gzipBytes": 2039
+  },
+  {
+    "slug": "market-tally",
+    "title": "Market Tally",
+    "category": "text-mode",
+    "description": "A market ledger pairs written quantities with legible groups of five tally marks.",
+    "tags": [
+      "tally",
+      "market",
+      "ledger",
+      "inventory"
+    ],
+    "facets": [
+      "static",
+      "text"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": false,
+    "decorative": false,
+    "palette": [
+      "fg",
+      "accent"
+    ],
+    "stage": "flow",
+    "preserveOnPreset": [
+      "heading",
+      "items",
+      "unit"
+    ],
+    "controls": {
+      "heading": {
+        "type": "string",
+        "label": "Ledger title"
+      },
+      "items": {
+        "type": "textarea",
+        "rows": 4,
+        "label": "Item and count per line"
+      },
+      "unit": {
+        "type": "string",
+        "label": "Ledger note"
+      },
+      "layout": {
+        "type": "select",
+        "label": "Layout",
+        "options": [
+          "book",
+          "receipt",
+          "board"
+        ]
+      }
+    },
+    "presets": [
+      {
+        "name": "Counting Book",
+        "description": "Names, tally strokes and totals align in ruled rows.",
+        "props": {
+          "layout": "book"
+        }
+      },
+      {
+        "name": "Dock Receipt",
+        "description": "A narrow receipt stacks the tally under each name.",
+        "props": {
+          "layout": "receipt"
+        }
+      },
+      {
+        "name": "Market Board",
+        "description": "A heavy top rule anchors larger names and quiet counts.",
+        "props": {
+          "layout": "board"
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "MarketTally",
+    "defaults": {
+      "heading": "Saturday landing",
+      "items": "Crab pots / 12\nSalmon crates / 7\nIce sacks / 15\nCoiled lines / 4",
+      "unit": "Counts at the fish pier",
+      "layout": "book"
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "heading": "Ledger title.",
+      "items": "Item and count per line.",
+      "unit": "Ledger note.",
+      "layout": "Arrangement of the printed piece."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "heading": "string",
+      "items": "string",
+      "unit": "string",
+      "layout": "\"book\" | \"receipt\" | \"board\""
+    },
+    "events": {},
+    "gzipBytes": 2103
+  },
+  {
+    "slug": "printers-colophon",
+    "title": "Printer’s Colophon",
+    "category": "text-mode",
+    "description": "A compact imprint closes a publication with a printer’s mark, edition and production credits.",
+    "tags": [
+      "book",
+      "edition",
+      "credits",
+      "typography"
+    ],
+    "facets": [
+      "static",
+      "text"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": false,
+    "decorative": false,
+    "palette": [
+      "fg",
+      "accent"
+    ],
+    "stage": "flow",
+    "preserveOnPreset": [
+      "imprint",
+      "edition",
+      "credits",
+      "mark"
+    ],
+    "controls": {
+      "imprint": {
+        "type": "string",
+        "label": "Press name"
+      },
+      "edition": {
+        "type": "string",
+        "label": "Edition"
+      },
+      "credits": {
+        "type": "textarea",
+        "rows": 4,
+        "label": "Production notes"
+      },
+      "mark": {
+        "type": "textarea",
+        "rows": 4,
+        "label": "Printer’s mark"
+      },
+      "layout": {
+        "type": "select",
+        "label": "Layout",
+        "options": [
+          "seal",
+          "margin",
+          "foot"
+        ]
+      }
+    },
+    "presets": [
+      {
+        "name": "Press Mark",
+        "description": "A centered printer’s mark sits above the imprint.",
+        "props": {
+          "layout": "seal"
+        }
+      },
+      {
+        "name": "Margin Device",
+        "description": "The printer’s device moves into the margin beside its credit.",
+        "props": {
+          "layout": "margin"
+        }
+      },
+      {
+        "name": "Endpaper",
+        "description": "A last-page rule closes a left-aligned imprint with the device at its foot.",
+        "props": {
+          "layout": "foot"
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "PrintersColophon",
+    "defaults": {
+      "imprint": "Low Water Press",
+      "edition": "First impression",
+      "credits": "Set beside the turning basin.\nPrinted on the last clear day of October.",
+      "mark": " >< \n/  \\\n\\  /\n >< ",
+      "layout": "seal"
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "imprint": "Press name.",
+      "edition": "Edition.",
+      "credits": "Production notes.",
+      "mark": "Printer’s mark.",
+      "layout": "Arrangement of the printed piece."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "imprint": "string",
+      "edition": "string",
+      "credits": "string",
+      "mark": "string",
+      "layout": "\"seal\" | \"margin\" | \"foot\""
+    },
+    "events": {},
+    "gzipBytes": 1848
+  },
+  {
+    "slug": "weather-wire",
+    "title": "Weather Wire",
+    "category": "text-mode",
+    "description": "An editable station bulletin sets a large observation above a row of measured conditions.",
+    "tags": [
+      "broadcast",
+      "weather",
+      "editorial",
+      "bulletin"
+    ],
+    "facets": [
+      "static",
+      "text"
+    ],
+    "wave": 23,
+    "release": "almanac-2026-12-10",
+    "animated": false,
+    "decorative": false,
+    "palette": [
+      "fg",
+      "accent"
+    ],
+    "stage": "flow",
+    "preserveOnPreset": [
+      "station",
+      "reading",
+      "conditions",
+      "issued"
+    ],
+    "controls": {
+      "station": {
+        "type": "string",
+        "label": "Station name"
+      },
+      "reading": {
+        "type": "string",
+        "label": "Headline observation"
+      },
+      "conditions": {
+        "type": "textarea",
+        "rows": 4,
+        "label": "Readings with units"
+      },
+      "issued": {
+        "type": "string",
+        "label": "Observation time"
+      },
+      "layout": {
+        "type": "select",
+        "label": "Layout",
+        "options": [
+          "wire",
+          "mast",
+          "dispatch"
+        ]
+      }
+    },
+    "presets": [
+      {
+        "name": "Morning Wire",
+        "description": "A large headline rises above a ruled row of observations.",
+        "props": {
+          "layout": "wire"
+        }
+      },
+      {
+        "name": "Signal Mast",
+        "description": "Readings descend a single ruled column.",
+        "props": {
+          "layout": "mast"
+        }
+      },
+      {
+        "name": "Evening Dispatch",
+        "description": "A compact two-column setting sets the headline beside its readings.",
+        "props": {
+          "layout": "dispatch"
+        }
+      }
+    ],
+    "original": true,
+    "credits": [],
+    "exportName": "WeatherWire",
+    "defaults": {
+      "station": "West Point",
+      "reading": "Fog lifting",
+      "conditions": "Wind / SW 08 kt\nVisibility / 2.5 nm\nPressure / 1017 hPa",
+      "issued": "07:15 PST",
+      "layout": "wire"
+    },
+    "docs": {
+      "paused": "Stop animating and hold the current frame.",
+      "time": "Render exactly this animation time, in milliseconds, and do not animate. Null animates.",
+      "seed": "Seed for every random choice, so the same seed always draws the same frame.",
+      "station": "Station name.",
+      "reading": "Headline observation.",
+      "conditions": "Readings with units.",
+      "issued": "Observation time.",
+      "layout": "Arrangement of the printed piece."
+    },
+    "types": {
+      "paused": "boolean",
+      "time": "number | null",
+      "seed": "number",
+      "station": "string",
+      "reading": "string",
+      "conditions": "string",
+      "issued": "string",
+      "layout": "\"wire\" | \"mast\" | \"dispatch\""
+    },
+    "events": {},
+    "gzipBytes": 2080
   },
   {
     "slug": "accordion",

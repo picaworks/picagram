@@ -6,9 +6,10 @@ import type { Json } from "../../lib/types";
 import type { PaletteProp } from "../../lib/use-pica";
 import generated from "../../public/catalog.json";
 
-export const CURRENT_RELEASE = "small-works-2026-12-09";
+export const CURRENT_RELEASE = "almanac-2026-12-10";
 export const RELEASES = [
-  { id: CURRENT_RELEASE, title: "Small Works" },
+  { id: CURRENT_RELEASE, title: "Almanac" },
+  { id: "small-works-2026-12-09", title: "Small Works" },
   { id: "fieldwork-2026-12-09", title: "Fieldwork" },
   { id: "pixel-worlds-2026-11-15", title: "Pixel worlds" },
   { id: "mechanisms-surfaces-2026-11-14", title: "Mechanisms and surfaces" },
