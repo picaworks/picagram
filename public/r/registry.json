@@ -124,6 +124,26 @@
       }
     },
     {
+      "name": "ascii-bubble-level",
+      "type": "registry:component",
+      "title": "Bubble Level",
+      "description": "A spirit level bubble slides past fixed reference marks and settles after each simulated tilt.",
+      "categories": [
+        "ascii"
+      ],
+      "files": [
+        {
+          "path": "public/react/ascii-bubble-level.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
       "name": "ascii-cam-follower",
       "type": "registry:component",
       "title": "ASCII Cam Follower",
@@ -234,6 +254,26 @@
       "files": [
         {
           "path": "public/react/ascii-circuit-board.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
+      "name": "ascii-clock-correction",
+      "type": "registry:component",
+      "title": "Clock Correction",
+      "description": "A correction scale drifts from a fixed clock reference, then catches up until both index marks align.",
+      "categories": [
+        "ascii"
+      ],
+      "files": [
+        {
+          "path": "public/react/ascii-clock-correction.tsx",
           "type": "registry:component"
         }
       ],
@@ -874,6 +914,26 @@
       }
     },
     {
+      "name": "ascii-page-imposition",
+      "type": "registry:component",
+      "title": "Page Imposition",
+      "description": "A printed sheet folds around fixed creases to show how numbered panels become a booklet or accordion.",
+      "categories": [
+        "ascii"
+      ],
+      "files": [
+        {
+          "path": "public/react/ascii-page-imposition.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
       "name": "ascii-piano-roll",
       "type": "registry:component",
       "title": "ASCII Piano Roll",
@@ -884,6 +944,26 @@
       "files": [
         {
           "path": "public/react/ascii-piano-roll.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
+      "name": "ascii-plotter-queue",
+      "type": "registry:component",
+      "title": "Plotter Queue",
+      "description": "A mechanical carriage draws paths in stroke order, lifts the pen between lines, and feeds the finished sheet through its rollers.",
+      "categories": [
+        "ascii"
+      ],
+      "files": [
+        {
+          "path": "public/react/ascii-plotter-queue.tsx",
           "type": "registry:component"
         }
       ],
@@ -952,6 +1032,26 @@
       "files": [
         {
           "path": "public/react/ascii-process-map.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
+      "name": "ascii-proofreaders-margin",
+      "type": "registry:component",
+      "title": "Proofreader's Margin",
+      "description": "Carets lead to proofreading corrections in the margins of a fixed printed specimen.",
+      "categories": [
+        "ascii"
+      ],
+      "files": [
+        {
+          "path": "public/react/ascii-proofreaders-margin.tsx",
           "type": "registry:component"
         }
       ],
@@ -1120,6 +1220,46 @@
       "files": [
         {
           "path": "public/react/ascii-screw-conveyor.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
+      "name": "ascii-seam-allowance",
+      "type": "registry:component",
+      "title": "Seam Allowance",
+      "description": "A stitching point follows a dashed inset seam inside a notched paper sewing pattern.",
+      "categories": [
+        "ascii"
+      ],
+      "files": [
+        {
+          "path": "public/react/ascii-seam-allowance.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
+      "name": "ascii-semaphore-pair",
+      "type": "registry:component",
+      "title": "Semaphore Pair",
+      "description": "Two signal blades take turns moving around fixed bearings on a gantry, shore mast, or pair of posts.",
+      "categories": [
+        "ascii"
+      ],
+      "files": [
+        {
+          "path": "public/react/ascii-semaphore-pair.tsx",
           "type": "registry:component"
         }
       ],
@@ -1351,6 +1491,26 @@
       "files": [
         {
           "path": "public/react/ascii-tree-rings.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
+      "name": "ascii-vacuum-former",
+      "type": "registry:component",
+      "title": "Vacuum Former",
+      "description": "A marked sheet lowers between guide rails and bends over the shoulders of a fixed forming die.",
+      "categories": [
+        "ascii"
+      ],
+      "files": [
+        {
+          "path": "public/react/ascii-vacuum-former.tsx",
           "type": "registry:component"
         }
       ],
@@ -3623,6 +3783,26 @@
       }
     },
     {
+      "name": "deicing-bay",
+      "type": "registry:component",
+      "title": "Deicing Bay",
+      "description": "A truck's articulated boom sweeps a narrow spray across the wing of a parked plane.",
+      "categories": [
+        "immersive"
+      ],
+      "files": [
+        {
+          "path": "public/react/deicing-bay.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
       "name": "elliott-bay-ferry-pier",
       "type": "registry:component",
       "title": "Elliott Bay Ferry Pier",
@@ -3693,6 +3873,26 @@
       "files": [
         {
           "path": "public/react/freight-siding.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
+      "name": "gas-works-kite-hill",
+      "type": "registry:component",
+      "title": "Gas Works Kite Hill",
+      "description": "A diamond kite leans into the wind over a cutaway Seattle park with preserved gasworks and a low lake shore.",
+      "categories": [
+        "immersive"
+      ],
+      "files": [
+        {
+          "path": "public/react/gas-works-kite-hill.tsx",
           "type": "registry:component"
         }
       ],
@@ -3791,6 +3991,26 @@
       }
     },
     {
+      "name": "night-bakery",
+      "type": "registry:component",
+      "title": "Night Bakery",
+      "description": "An oven door opens onto a lit chamber and loaves roll out along a rail onto a low workbench.",
+      "categories": [
+        "immersive"
+      ],
+      "files": [
+        {
+          "path": "public/react/night-bakery.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
       "name": "orbit-view",
       "type": "registry:component",
       "title": "Orbit View",
@@ -3826,6 +4046,26 @@
       }
     },
     {
+      "name": "orchard-hoist",
+      "type": "registry:component",
+      "title": "Orchard Hoist",
+      "description": "A turning pulley lifts one fruit crate from an orchard path to a raised loading deck.",
+      "categories": [
+        "immersive"
+      ],
+      "files": [
+        {
+          "path": "public/react/orchard-hoist.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
       "name": "paper-theatre",
       "type": "registry:component",
       "title": "Paper theatre",
@@ -3836,6 +4076,26 @@
       "files": [
         {
           "path": "public/react/paper-theatre.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
+      "name": "parcel-switchyard",
+      "type": "registry:component",
+      "title": "Parcel Switchyard",
+      "description": "A hinged guide routes one parcel at a time from a roller bed into two covered receivers.",
+      "categories": [
+        "immersive"
+      ],
+      "files": [
+        {
+          "path": "public/react/parcel-switchyard.tsx",
           "type": "registry:component"
         }
       ],
@@ -3946,6 +4206,46 @@
       }
     },
     {
+      "name": "pixel-heron-blind",
+      "type": "registry:component",
+      "title": "Heron Blind",
+      "description": "A heron steps through a shallow cutaway wetland and plants its toes in a small ripple.",
+      "categories": [
+        "immersive"
+      ],
+      "files": [
+        {
+          "path": "public/react/pixel-heron-blind.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
+      "name": "pixel-kelp-canyon",
+      "type": "registry:component",
+      "title": "Kelp Canyon",
+      "description": "A passing current bends broad kelp blades above fixed roots on cutaway stone shelves.",
+      "categories": [
+        "immersive"
+      ],
+      "files": [
+        {
+          "path": "public/react/pixel-kelp-canyon.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
       "name": "pixel-lily-pond",
       "type": "registry:component",
       "title": "Lily Pond",
@@ -3956,6 +4256,26 @@
       "files": [
         {
           "path": "public/react/pixel-lily-pond.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
+      "name": "pixel-snowline-traverse",
+      "type": "registry:component",
+      "title": "Snowline Traverse",
+      "description": "A skier cuts wide turns across an exposed snowfield with narrow tracks following the slope.",
+      "categories": [
+        "immersive"
+      ],
+      "files": [
+        {
+          "path": "public/react/pixel-snowline-traverse.tsx",
           "type": "registry:component"
         }
       ],
@@ -6206,6 +6526,26 @@
       }
     },
     {
+      "name": "bristle-nap",
+      "type": "registry:component",
+      "title": "Bristle Nap",
+      "description": "A moving brush pass turns the fibers of a short pile swatch and leaves a track that slowly relaxes.",
+      "categories": [
+        "shaders"
+      ],
+      "files": [
+        {
+          "path": "public/react/bristle-nap.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
       "name": "brushed-alloy",
       "type": "registry:component",
       "title": "Brushed Alloy",
@@ -6216,6 +6556,26 @@
       "files": [
         {
           "path": "public/react/brushed-alloy.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
+      "name": "capillary-ink",
+      "type": "registry:component",
+      "title": "Capillary Ink",
+      "description": "Pigment wicks into directional paper fibers from a fixed edge and leaves an open field for type.",
+      "categories": [
+        "shaders"
+      ],
+      "files": [
+        {
+          "path": "public/react/capillary-ink.tsx",
           "type": "registry:component"
         }
       ],
@@ -6536,6 +6896,26 @@
       }
     },
     {
+      "name": "frost-front",
+      "type": "registry:component",
+      "title": "Frost Front",
+      "description": "Angular frost stems branch from a cold window edge and leave the center of the pane clear.",
+      "categories": [
+        "shaders"
+      ],
+      "files": [
+        {
+          "path": "public/react/frost-front.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
       "name": "frosted-block",
       "type": "registry:component",
       "title": "Frosted Block",
@@ -6753,6 +7133,26 @@
       }
     },
     {
+      "name": "peel-test",
+      "type": "registry:component",
+      "title": "Peel Test",
+      "description": "A laminate lifts from a matte board with a curved free edge that follows the moving line of contact.",
+      "categories": [
+        "shaders"
+      ],
+      "files": [
+        {
+          "path": "public/react/peel-test.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
       "name": "perforated-screen",
       "type": "registry:component",
       "title": "Perforated Screen",
@@ -6838,6 +7238,26 @@
       "files": [
         {
           "path": "public/react/prismatic-tiles.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
+      "name": "pumice-section",
+      "type": "registry:component",
+      "title": "Pumice Section",
+      "description": "Slow raking light reveals recessed cavities at three scales in a cut face of volcanic rock.",
+      "categories": [
+        "shaders"
+      ],
+      "files": [
+        {
+          "path": "public/react/pumice-section.tsx",
           "type": "registry:component"
         }
       ],
@@ -7039,6 +7459,46 @@
       }
     },
     {
+      "name": "smocked-cloth",
+      "type": "registry:component",
+      "title": "Smocked Cloth",
+      "description": "Fabric folds gather and relax around fixed stitches inside a narrow sewn hem.",
+      "categories": [
+        "shaders"
+      ],
+      "files": [
+        {
+          "path": "public/react/smocked-cloth.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
+      "name": "soap-film-drain",
+      "type": "registry:component",
+      "title": "Soap Film Drain",
+      "description": "Bands of uneven thickness descend through a soap film held by a fixed wire frame.",
+      "categories": [
+        "shaders"
+      ],
+      "files": [
+        {
+          "path": "public/react/soap-film-drain.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
       "name": "stippled-silk",
       "type": "registry:component",
       "title": "Stippled Silk",
@@ -7172,6 +7632,26 @@
             "license": "Paper"
           }
         ]
+      }
+    },
+    {
+      "name": "worn-enamel",
+      "type": "registry:component",
+      "title": "Worn Enamel",
+      "description": "Grazing light crosses an enamel plate and picks out the exposed metal along its chipped rim.",
+      "categories": [
+        "shaders"
+      ],
+      "files": [
+        {
+          "path": "public/react/worn-enamel.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
       }
     },
     {
