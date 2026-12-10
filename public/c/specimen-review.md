@@ -2,6 +2,8 @@
 
 > A science and culture review with an original specimen drawing, comparison table and numbered annotations.
 
+Archived from default discovery. Existing files and installation URLs remain available.
+
 Category: sections. Tags: editorial, specimen-review, publication, page. Static. Size: 3.9 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
 
 ## Install

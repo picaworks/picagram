@@ -164,26 +164,6 @@
       }
     },
     {
-      "name": "ascii-campus-directory",
-      "type": "registry:component",
-      "title": "Campus directory",
-      "description": "A campus guide with a character site map, department selection and accessible visiting directions.",
-      "categories": [
-        "ascii"
-      ],
-      "files": [
-        {
-          "path": "public/react/ascii-campus-directory.tsx",
-          "type": "registry:component"
-        }
-      ],
-      "meta": {
-        "license": "MIT + Commons Clause",
-        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
-        "credits": []
-      }
-    },
-    {
       "name": "ascii-catenary-net",
       "type": "registry:component",
       "title": "ASCII Catenary Net",
@@ -374,26 +354,6 @@
       "files": [
         {
           "path": "public/react/ascii-expanding-truss.tsx",
-          "type": "registry:component"
-        }
-      ],
-      "meta": {
-        "license": "MIT + Commons Clause",
-        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
-        "credits": []
-      }
-    },
-    {
-      "name": "ascii-expedition-log",
-      "type": "registry:component",
-      "title": "Expedition log",
-      "description": "An expedition dossier with an elevation transect, field observations and a working supply checklist.",
-      "categories": [
-        "ascii"
-      ],
-      "files": [
-        {
-          "path": "public/react/ascii-expedition-log.tsx",
           "type": "registry:component"
         }
       ],
@@ -1398,26 +1358,6 @@
       }
     },
     {
-      "name": "ascii-terminal-journal",
-      "type": "registry:component",
-      "title": "ASCII Terminal Journal",
-      "description": "An authored reading page with a text mode masthead, chapter links, margin observations and a field note prompt.",
-      "categories": [
-        "ascii"
-      ],
-      "files": [
-        {
-          "path": "public/react/ascii-terminal-journal.tsx",
-          "type": "registry:component"
-        }
-      ],
-      "meta": {
-        "license": "MIT + Commons Clause",
-        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
-        "credits": []
-      }
-    },
-    {
       "name": "ascii-text",
       "type": "registry:component",
       "title": "ASCII Text",
@@ -1626,26 +1566,6 @@
       "files": [
         {
           "path": "public/react/ascii-wind-tunnel.tsx",
-          "type": "registry:component"
-        }
-      ],
-      "meta": {
-        "license": "MIT + Commons Clause",
-        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
-        "credits": []
-      }
-    },
-    {
-      "name": "ascii-workshop-index",
-      "type": "registry:component",
-      "title": "ASCII Workshop Index",
-      "description": "An open workshop portfolio with character tool studies, a material register, a making sequence and a commission brief.",
-      "categories": [
-        "ascii"
-      ],
-      "files": [
-        {
-          "path": "public/react/ascii-workshop-index.tsx",
           "type": "registry:component"
         }
       ],
@@ -5360,26 +5280,6 @@
       }
     },
     {
-      "name": "city-atlas",
-      "type": "registry:component",
-      "title": "City Atlas",
-      "description": "An urban publication with an original block map, address index and district narratives.",
-      "categories": [
-        "sections"
-      ],
-      "files": [
-        {
-          "path": "public/react/city-atlas.tsx",
-          "type": "registry:component"
-        }
-      ],
-      "meta": {
-        "license": "MIT + Commons Clause",
-        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
-        "credits": []
-      }
-    },
-    {
       "name": "clay-hero",
       "type": "registry:component",
       "title": "Clay Hero",
@@ -5600,46 +5500,6 @@
       }
     },
     {
-      "name": "field-dispatch",
-      "type": "registry:component",
-      "title": "Field Dispatch",
-      "description": "A travel dispatch with an original route diagram, dated telegrams and a field notebook.",
-      "categories": [
-        "sections"
-      ],
-      "files": [
-        {
-          "path": "public/react/field-dispatch.tsx",
-          "type": "registry:component"
-        }
-      ],
-      "meta": {
-        "license": "MIT + Commons Clause",
-        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
-        "credits": []
-      }
-    },
-    {
-      "name": "folio-index",
-      "type": "registry:component",
-      "title": "Folio index",
-      "description": "A designer portfolio with a numbered project index, project dossiers, and a practice statement.",
-      "categories": [
-        "sections"
-      ],
-      "files": [
-        {
-          "path": "public/react/folio-index.tsx",
-          "type": "registry:component"
-        }
-      ],
-      "meta": {
-        "license": "MIT + Commons Clause",
-        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
-        "credits": []
-      }
-    },
-    {
       "name": "forum-rome",
       "type": "registry:component",
       "title": "Forum Rome",
@@ -5690,26 +5550,6 @@
       "files": [
         {
           "path": "public/react/hero.tsx",
-          "type": "registry:component"
-        }
-      ],
-      "meta": {
-        "license": "MIT + Commons Clause",
-        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
-        "credits": []
-      }
-    },
-    {
-      "name": "homeward-voyage",
-      "type": "registry:component",
-      "title": "Homeward Voyage",
-      "description": "A five chapter coastal return narrative with an illustrated route, an intimate reading column, and voyage notes.",
-      "categories": [
-        "sections"
-      ],
-      "files": [
-        {
-          "path": "public/react/homeward-voyage.tsx",
           "type": "registry:component"
         }
       ],
@@ -5960,26 +5800,6 @@
       }
     },
     {
-      "name": "observatory-bulletin",
-      "type": "registry:component",
-      "title": "Observatory Bulletin",
-      "description": "An astronomical field bulletin with an original sky diagram, observing table, equipment notes, and a log disclosure.",
-      "categories": [
-        "sections"
-      ],
-      "files": [
-        {
-          "path": "public/react/observatory-bulletin.tsx",
-          "type": "registry:component"
-        }
-      ],
-      "meta": {
-        "license": "MIT + Commons Clause",
-        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
-        "credits": []
-      }
-    },
-    {
       "name": "oral-history",
       "type": "registry:component",
       "title": "Oral History",
@@ -6060,26 +5880,6 @@
       }
     },
     {
-      "name": "polar-expedition",
-      "type": "registry:component",
-      "title": "Polar Expedition",
-      "description": "A polar field notebook with a route topology, specimen annotations, dispatches, and expedition details.",
-      "categories": [
-        "sections"
-      ],
-      "files": [
-        {
-          "path": "public/react/polar-expedition.tsx",
-          "type": "registry:component"
-        }
-      ],
-      "meta": {
-        "license": "MIT + Commons Clause",
-        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
-        "credits": []
-      }
-    },
-    {
       "name": "pricing",
       "type": "registry:component",
       "title": "Pricing",
@@ -6105,26 +5905,6 @@
             "license": "W3C document"
           }
         ]
-      }
-    },
-    {
-      "name": "public-lecture",
-      "type": "registry:component",
-      "title": "Public Lecture",
-      "description": "A public lecture page with an annotated argument diagram, a thesis, a timed programme, and reservation information.",
-      "categories": [
-        "sections"
-      ],
-      "files": [
-        {
-          "path": "public/react/public-lecture.tsx",
-          "type": "registry:component"
-        }
-      ],
-      "meta": {
-        "license": "MIT + Commons Clause",
-        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
-        "credits": []
       }
     },
     {
@@ -6238,26 +6018,6 @@
       "files": [
         {
           "path": "public/react/sound-practice.tsx",
-          "type": "registry:component"
-        }
-      ],
-      "meta": {
-        "license": "MIT + Commons Clause",
-        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
-        "credits": []
-      }
-    },
-    {
-      "name": "specimen-review",
-      "type": "registry:component",
-      "title": "Specimen Review",
-      "description": "A science and culture review with an original specimen drawing, comparison table and numbered annotations.",
-      "categories": [
-        "sections"
-      ],
-      "files": [
-        {
-          "path": "public/react/specimen-review.tsx",
           "type": "registry:component"
         }
       ],

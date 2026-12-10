@@ -2,6 +2,8 @@
 
 > An expedition dossier with an elevation transect, field observations and a working supply checklist.
 
+Archived from default discovery. Existing files and installation URLs remain available.
+
 Category: ascii. Tags: layout, expedition, field-log. Static. Size: 3.4 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
 
 ## Install

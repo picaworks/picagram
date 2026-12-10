@@ -2,6 +2,8 @@
 
 > A campus guide with a character site map, department selection and accessible visiting directions.
 
+Archived from default discovery. Existing files and installation URLs remain available.
+
 Category: ascii. Tags: layout, directory, campus. Static. Size: 3.4 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
 
 ## Install

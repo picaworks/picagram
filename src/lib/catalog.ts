@@ -15,7 +15,7 @@ export const RELEASES = [
   { id: "motion-materials-2026-10-24", title: "Motion and materials" },
   { id: "components-2026-10-04", title: "Reusable components" },
   { id: "ascii-motion-2026-10-04", title: "ASCII, motion and immersive" },
-  { id: "microsites-2026-10-04", title: "36 microsites" },
+  { id: "microsites-2026-10-04", title: "Microsites" },
 ] as const;
 export type ReleaseFilter = typeof RELEASES[number]["id"] | "all";
 /** NEW identifies the explicit release batches. Membership comes from authored release metadata. */

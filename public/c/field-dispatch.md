@@ -2,6 +2,8 @@
 
 > A travel dispatch with an original route diagram, dated telegrams and a field notebook.
 
+Archived from default discovery. Existing files and installation URLs remain available.
+
 Category: sections. Tags: editorial, field-dispatch, publication, page. Static. Size: 3.7 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
 
 ## Install

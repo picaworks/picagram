@@ -187,6 +187,7 @@ async function main(): Promise<void> {
     title: string;
     slug: string;
     archived?: boolean;
+    release?: string;
     facets: string[];
     tags: string[];
     description: string;
@@ -611,12 +612,20 @@ async function main(): Promise<void> {
     const legacy = catalog.filter((entry) => entry.archived);
     const listedLegacy = await curated.locator(".layers-row .layers-title").allTextContents();
     checks.push({ name: "archived assets are absent from default discovery", ok: legacy.length > 0 && legacy.every((entry) => !listedLegacy.includes(entry.title)), detail: legacy.map((entry) => entry.slug).join(", ") });
-    await curated.goto(`${home}#cyberpunk-hero`);
-    await curated.locator('iframe.frame-live[src="v/cyberpunk-hero.html"]').waitFor();
-    await waitUntil(async () => curated.frame({ url: /cyberpunk-hero\.html/ }) !== null);
-    const legacyFrame = curated.frame({ url: /cyberpunk-hero\.html/ });
-    const legacyReady = legacyFrame ? await legacyFrame.waitForSelector('[data-pica-ready="true"]', { state: "attached" }).then(() => true) : false;
-    checks.push({ name: "an archived hash still loads with an archive notice", ok: legacyReady && await curated.getByText("Archived. Available here for existing links and installations.", { exact: true }).isVisible(), detail: `#cyberpunk-hero ready: ${legacyReady}, notice: ${await curated.getByText("Archived. Available here for existing links and installations.", { exact: true }).isVisible()}` });
+    const microsites = "microsites-2026-10-04";
+    const visibleMicrosites = catalog.filter((entry) => entry.release === microsites && !entry.archived).map((entry) => entry.title).sort();
+    await curated.locator("#catalog-release").selectOption(microsites);
+    await waitUntil(async () => await curated.locator(".layers-row").count() === visibleMicrosites.length);
+    const listedMicrosites = (await curated.locator(".layers-row .layers-title").allTextContents()).sort();
+    checks.push({ name: "the Microsites batch lists only discoverable templates", ok: JSON.stringify(listedMicrosites) === JSON.stringify(visibleMicrosites), detail: `${listedMicrosites.length} templates shown` });
+
+    for (const slug of ["cyberpunk-hero", "city-atlas", "ascii-campus-directory"]) {
+      await curated.goto(`${home}#${slug}`);
+      await curated.locator(`iframe.frame-live[src="v/${slug}.html"]`).contentFrame()
+        .locator('#pica[data-pica-ready="true"]').waitFor({ state: "attached" });
+      const notice = await curated.getByText("Archived. Available here for existing links and installations.", { exact: true }).isVisible();
+      checks.push({ name: "an archived hash still loads with an archive notice", ok: notice, detail: `#${slug} loads, notice: ${notice}` });
+    }
 
     await curated.goto(`${home}#shader-flow`);
     await curated.locator('iframe.frame-live[src="v/shader-flow.html"]').waitFor();

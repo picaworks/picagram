@@ -18,6 +18,7 @@ export const meta: Meta = {
   ],
   wave: 13,
   release: "microsites-2026-10-04",
+  archived: true,
   "animated": false,
   "decorative": false,
   "stage": "flow",

@@ -14,7 +14,6 @@ Install any component with `npx shadcn@latest add https://picagram.dev/r/<slug>.
 - [ASCII Braided Cords](https://picagram.dev/c/ascii-braided-cords.md): Three finite shaded glyph cords braid vertically, leaving clear depth gaps as their crossings travel downward.
 - [Bubble Level](https://picagram.dev/c/ascii-bubble-level.md): A spirit level bubble slides past fixed reference marks and settles after each simulated tilt.
 - [ASCII Cam Follower](https://picagram.dev/c/ascii-cam-follower.md): A finite braille cam lifts a tangent roller and vertical follower through a fixed guide, compressing a return spring above its moving collar.
-- [Campus directory](https://picagram.dev/c/ascii-campus-directory.md): A campus guide with a character site map, department selection and accessible visiting directions.
 - [ASCII Catenary Net](https://picagram.dev/c/ascii-catenary-net.md): Curved braille cables and transverse ties form a finite hanging net between two upright posts, with fixed attachment rings and a low travelling wave.
 - [ASCII Cellular Tape](https://picagram.dev/c/ascii-cellular-tape.md): An elementary cellular automaton unfolds row by row into a numbered ASCII tape, with its rule table and current generation always visible.
 - [ASCII Chain Drive](https://picagram.dev/c/ascii-chain-drive.md): A closed chain of discrete glyph links drives two unequal toothed sprockets through straight connecting runs.
@@ -25,7 +24,6 @@ Install any component with `npx shadcn@latest add https://picagram.dev/r/<slug>.
 - [ASCII Elastic Membrane](https://picagram.dev/c/ascii-elastic-membrane.md): A finite rectangular glyph lattice carries smooth standing modes in an oblique view while its edges stay pinned.
 - [ASCII Exhibition Map](https://picagram.dev/c/ascii-exhibition-map.md): A floor plan drawn in box-drawing glyphs from room rectangles and doors, with a route-ordered room list that selects and fills one room.
 - [ASCII Expanding Truss](https://picagram.dev/c/ascii-expanding-truss.md): A finite circular truss opens through continuous crossed bars, with fine rear links, shared end pins and sliding crossing pins in short slots.
-- [Expedition log](https://picagram.dev/c/ascii-expedition-log.md): An expedition dossier with an elevation transect, field observations and a working supply checklist.
 - [ASCII Folding Fan](https://picagram.dev/c/ascii-folding-fan.md): A finite pleated glyph fan opens gently around a fixed hinge, with alternating shaded faces and visible creases.
 - [ASCII Folio Ledger](https://picagram.dev/c/ascii-folio-ledger.md): A portfolio ledger with a character index, open project register, case disclosures and a practical contact brief.
 - [ASCII Fretboard](https://picagram.dev/c/ascii-fretboard.md): A monospace fretboard maps MIDI string tuning and root-relative scale intervals to real pitches, marking roots with brackets.
@@ -73,7 +71,6 @@ Install any component with `npx shadcn@latest add https://picagram.dev/r/<slug>.
 - [ASCII Spiral Current](https://picagram.dev/c/ascii-spiral-current.md): Broad interleaved glyph ribbons turn slowly around an open center, with measured density across each trace and one accented outer tip.
 - [ASCII String Modes](https://picagram.dev/c/ascii-string-modes.md): Three separated strings oscillate between fixed anchors, with consecutive standing modes, stationary nodes and sparse preceding traces.
 - [ASCII Tension Sail](https://picagram.dev/c/ascii-tension-sail.md): A finite triangular textile saddle stretches between three visible anchors, with bowed edges, a denser near corner and a gentle interior breeze.
-- [ASCII Terminal Journal](https://picagram.dev/c/ascii-terminal-journal.md): An authored reading page with a text mode masthead, chapter links, margin observations and a field note prompt.
 - [ASCII Text](https://picagram.dev/c/ascii-text.md): A headline rastered from a display face, then redrawn as a grid of glyphs chosen by measured ink and shape.
 - [ASCII Topo](https://picagram.dev/c/ascii-topo.md): Contour lines of a slowly drifting noise height field, drawn like a topographic survey in text.
 - [ASCII Tree Rings](https://picagram.dev/c/ascii-tree-rings.md): Annual growth values determine the spacing of nested, irregular ASCII tree rings, with a selected year's band accented.
@@ -83,7 +80,6 @@ Install any component with `npx shadcn@latest add https://picagram.dev/r/<slug>.
 - [ASCII Waves](https://picagram.dev/c/ascii-waves.md): Interference between a few drifting circular wave sources, drawn as glyph density that crosses and beats.
 - [Weather Station](https://picagram.dev/c/ascii-weather-station.md): Historical weather samples with a character wind rose, seven day rainfall plot, and readable measurements.
 - [ASCII Wind Tunnel](https://picagram.dev/c/ascii-wind-tunnel.md): Analytic glyph streamlines bend around a fixed circular obstacle and curl through a drifting wake, with an optional clear center for reading content.
-- [ASCII Workshop Index](https://picagram.dev/c/ascii-workshop-index.md): An open workshop portfolio with character tool studies, a material register, a making sequence and a commission brief.
 
 ## Text mode
 
@@ -328,7 +324,6 @@ Install any component with `npx shadcn@latest add https://picagram.dev/r/<slug>.
 - [Ceramic studio](https://picagram.dev/c/ceramic-studio.md): A ceramic maker collection with original vessel drawings, process notes, and a kiln edition ledger.
 - [Choreographic score](https://picagram.dev/c/choreographic-score.md): A contemporary dance program with original movement notation, a timed instruction score, cast credits, and audience information.
 - [Cinemateque Program](https://picagram.dev/c/cinemateque-program.md): A repertory cinema program with an oversized screening date, asymmetric schedule, and projection notes.
-- [City Atlas](https://picagram.dev/c/city-atlas.md): An urban publication with an original block map, address index and district narratives.
 - [Clay Hero](https://picagram.dev/c/clay-hero.md): Soft inflated forms settle behind the page's own content, shaded in screened tone bands.
 - [Conservation Report](https://picagram.dev/c/conservation-report.md): A restoration case study with a condition elevation, paired intervention drawings, an evidence table, and a treatment timeline.
 - [Contact Panel](https://picagram.dev/c/contact-panel.md): A page section with a contact details list and a short message form that reports a send event.
@@ -340,12 +335,9 @@ Install any component with `npx shadcn@latest add https://picagram.dev/r/<slug>.
 - [Exhibition Labels](https://picagram.dev/c/exhibition-labels.md): A gallery catalogue pairing numbered original abstract studies with varied art proportions and curatorial labels.
 - [Fashion lookbook](https://picagram.dev/c/fashion-lookbook.md): An atelier collection presented through asymmetric folio spreads, original garment silhouettes, and technical drawings.
 - [Festival Route](https://picagram.dev/c/festival-route.md): A neighbourhood arts walk with an original schematic route, ordered venues, and accessible event information.
-- [Field Dispatch](https://picagram.dev/c/field-dispatch.md): A travel dispatch with an original route diagram, dated telegrams and a field notebook.
-- [Folio index](https://picagram.dev/c/folio-index.md): A designer portfolio with a numbered project index, project dossiers, and a practice statement.
 - [Forum Rome](https://picagram.dev/c/forum-rome.md): A Roman civic exhibition with an architectural arch, excavation ledger, and visitor notes.
 - [Glass Hero](https://picagram.dev/c/glass-hero.md): A hero that floats a frosted pane of screened dots over a field drifting behind it.
 - [Hero](https://picagram.dev/c/hero.md): A page hero that adds calls to action and a composed background behind a headline and copy.
-- [Homeward Voyage](https://picagram.dev/c/homeward-voyage.md): A five chapter coastal return narrative with an illustrated route, an intimate reading column, and voyage notes.
 - [Landscape study](https://picagram.dev/c/landscape-study.md): A landscape research page with original contour and transect diagrams, seasonal field measurements, and a reversible land trial.
 - [Letterpress Broadside](https://picagram.dev/c/letterpress-broadside.md): A public announcement composed as a typographic broadside with meeting details, an agenda, and print marks.
 - [Liquid Glass Hero](https://picagram.dev/c/liquid-glass-hero.md): A hero behind a drifting lens slab that bends the printed field beneath its curved edge, screened into tone steps.
@@ -358,21 +350,17 @@ Install any component with `npx shadcn@latest add https://picagram.dev/r/<slug>.
 - [Museum Acquisition](https://picagram.dev/c/museum-acquisition.md): A museum accession record with original object drawings, a provenance timeline, and expandable conservation notes.
 - [Neumorphic Hero](https://picagram.dev/c/neumorphic-hero.md): A soft UI hero that trades blur for screens: a slab and a rail of stat tiles rise from the ground on dithered bevels, and the call to action presses in.
 - [Nocturne Film](https://picagram.dev/c/nocturne-film.md): A fictional noir screening page with a tall typographic poster, screening programme, and film credits.
-- [Observatory Bulletin](https://picagram.dev/c/observatory-bulletin.md): An astronomical field bulletin with an original sky diagram, observing table, equipment notes, and a log disclosure.
 - [Oral History](https://picagram.dev/c/oral-history.md): An interview transcript with alternating speaker labels, a spanning pullquote and a chapter index.
 - [Orbital Log](https://picagram.dev/c/orbital-log.md): A mission documentary with a circular orbital schematic, timestamped observation log, and mission notes.
 - [Photo contact sheet](https://picagram.dev/c/photo-contact-sheet.md): A photography collection with original tonal plates, a numbered contact sheet, and selectable frame commentary.
 - [Pixel Art Hero](https://picagram.dev/c/pixel-art-hero.md): A hero drawn as one low resolution screen: pixel type, snapped frames, and a field that shimmers a cell at a time.
-- [Polar Expedition](https://picagram.dev/c/polar-expedition.md): A polar field notebook with a route topology, specimen annotations, dispatches, and expedition details.
 - [Pricing](https://picagram.dev/c/pricing.md): Pricing tiers with a monthly and yearly switch, each plan a card with its own call to action.
-- [Public Lecture](https://picagram.dev/c/public-lecture.md): A public lecture page with an annotated argument diagram, a thesis, a timed programme, and reservation information.
 - [Quote Band](https://picagram.dev/c/quote-band.md): One pull quote set large between two hairline rules, with its attribution and an optional quiet dot lattice.
 - [Reading Room](https://picagram.dev/c/reading-room.md): A quiet reading portal with a shelf index, long essay surface and annotated bibliography.
 - [Repertory Playbill](https://picagram.dev/c/repertory-playbill.md): A folded theatre playbill with cast billing, an original stage plan, and audience information.
 - [Scrapbook Hero](https://picagram.dev/c/scrapbook-hero.md): A hero assembled like a scrapbook page, with seeded tilts, torn deckle edges, taped corners, and a pasted photocopy print around the page's own copy.
 - [Sketch Hero](https://picagram.dev/c/sketch-hero.md): A hero still being drawn, with hatched fills, overshot construction lines, and working annotations behind the content.
 - [Sound practice](https://picagram.dev/c/sound-practice.md): A sound designer portfolio with original waveform scores, project timelines, and listening annotations.
-- [Specimen Review](https://picagram.dev/c/specimen-review.md): A science and culture review with an original specimen drawing, comparison table and numbered annotations.
 - [Stats KPI](https://picagram.dev/c/stats-kpi.md): A row of key numbers in mono figures, each with a delta glyph and an inline trend sparkline.
 - [Surrealist Hero](https://picagram.dev/c/surrealist-hero.md): A hero behind which a dithered sea stands at two heights, under a sun reflected in the wrong shape.
 - [Swiss Hero](https://picagram.dev/c/swiss-hero.md): A hero set on a strict twelve column grid: flush left type, hairline rules, white space, and one accent.

@@ -2,6 +2,8 @@
 
 > An open workshop portfolio with character tool studies, a material register, a making sequence and a commission brief.
 
+Archived from default discovery. Existing files and installation URLs remain available.
+
 Category: ascii. Tags: ascii, page, layout, workshop-index. Static. Size: 3.7 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
 
 ## Install

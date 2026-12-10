@@ -8,6 +8,7 @@ export const meta: Meta = {
     facets: ["static", "text", "interactive"],
     wave: 13,
   release: "microsites-2026-10-04",
+  archived: true,
     animated: false,
     decorative: false,
     stage: "flow",

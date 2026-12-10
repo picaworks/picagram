@@ -2,6 +2,8 @@
 
 > An authored reading page with a text mode masthead, chapter links, margin observations and a field note prompt.
 
+Archived from default discovery. Existing files and installation URLs remain available.
+
 Category: ascii. Tags: ascii, page, layout, terminal-journal. Static. Size: 3.6 KB gzipped, runtime included. License: MIT + Commons Clause, https://github.com/rishabbalak/picagram/blob/main/LICENSE.md.
 
 ## Install

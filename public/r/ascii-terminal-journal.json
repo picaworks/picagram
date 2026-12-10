@@ -2,7 +2,7 @@
   "$schema": "https://ui.shadcn.com/schema/registry-item.json",
   "name": "ascii-terminal-journal",
   "title": "ASCII Terminal Journal",
-  "description": "An authored reading page with a text mode masthead, chapter links, margin observations and a field note prompt.",
+  "description": "Archived. An authored reading page with a text mode masthead, chapter links, margin observations and a field note prompt.",
   "files": [
     {
       "path": "public/react/ascii-terminal-journal.tsx",
@@ -13,7 +13,8 @@
   "meta": {
     "license": "MIT + Commons Clause",
     "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
-    "credits": []
+    "credits": [],
+    "archived": true
   },
   "categories": [
     "ascii"

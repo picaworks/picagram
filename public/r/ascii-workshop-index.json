@@ -2,7 +2,7 @@
   "$schema": "https://ui.shadcn.com/schema/registry-item.json",
   "name": "ascii-workshop-index",
   "title": "ASCII Workshop Index",
-  "description": "An open workshop portfolio with character tool studies, a material register, a making sequence and a commission brief.",
+  "description": "Archived. An open workshop portfolio with character tool studies, a material register, a making sequence and a commission brief.",
   "files": [
     {
       "path": "public/react/ascii-workshop-index.tsx",
@@ -13,7 +13,8 @@
   "meta": {
     "license": "MIT + Commons Clause",
     "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
-    "credits": []
+    "credits": [],
+    "archived": true
   },
   "categories": [
     "ascii"
