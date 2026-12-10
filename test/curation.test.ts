@@ -49,4 +49,21 @@ describe("curation compatibility", () => {
     expect(presetValues(defaults, current, { src: "", label: "Replacement" })).toMatchObject({ src: "", label: "Replacement" });
     expect(current.seed).toBe(42);
   });
+
+  it("keeps opted in figure content across layout presets and honors explicit replacements", () => {
+    const defaults = { src: "", alt: "Sample", caption: "Sample caption", annotations: [], layout: "rail", density: 1 };
+    const current = {
+      src: "data:image/png;base64,userImage",
+      alt: "Drainage section",
+      caption: "Field section after rain",
+      annotations: [{ id: "a", x: 0.25, y: 0.7, title: "Outlet", note: "Follow this channel." }],
+      layout: "rail",
+      density: 0.5,
+    };
+    const keep = ["alt", "caption", "annotations"];
+    const next = presetValues(defaults, current, { layout: "below" }, keep);
+    expect(next).toEqual({ ...current, layout: "below", density: 1 });
+    expect(presetValues(defaults, current, { caption: "Alternate caption" }, keep).caption).toBe("Alternate caption");
+    expect(presetValues(defaults, current, { layout: "below" }).annotations).toEqual([]);
+  });
 });

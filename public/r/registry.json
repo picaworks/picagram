@@ -84,6 +84,26 @@
       }
     },
     {
+      "name": "ascii-bench-caliper",
+      "type": "registry:component",
+      "title": "Bench Caliper",
+      "description": "A moving jaw crosses a fixed scale until it meets the specimen and its gap reading settles.",
+      "categories": [
+        "ascii"
+      ],
+      "files": [
+        {
+          "path": "public/react/ascii-bench-caliper.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
       "name": "ascii-binary-tide",
       "type": "registry:component",
       "title": "ASCII Binary Tide",
@@ -324,6 +344,26 @@
       }
     },
     {
+      "name": "ascii-escapement",
+      "type": "registry:component",
+      "title": "Escapement",
+      "description": "Two anchor pallets take turns holding a toothed clock wheel and releasing it to the next catch.",
+      "categories": [
+        "ascii"
+      ],
+      "files": [
+        {
+          "path": "public/react/ascii-escapement.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
       "name": "ascii-exhibition-map",
       "type": "registry:component",
       "title": "ASCII Exhibition Map",
@@ -484,6 +524,26 @@
       }
     },
     {
+      "name": "ascii-groundwater-section",
+      "type": "registry:component",
+      "title": "Groundwater Section",
+      "description": "A changing water level crosses fixed geological layers and appears at a bank or in a well.",
+      "categories": [
+        "ascii"
+      ],
+      "files": [
+        {
+          "path": "public/react/ascii-groundwater-section.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
       "name": "ascii-gyroscope",
       "type": "registry:component",
       "title": "ASCII Gyroscope",
@@ -514,6 +574,26 @@
       "files": [
         {
           "path": "public/react/ascii-harmonic-stack.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
+      "name": "ascii-headway-strip",
+      "type": "registry:component",
+      "title": "Headway Strip",
+      "description": "Two vehicles cross a fixed route and close their gap as the leader dwells at a station.",
+      "categories": [
+        "ascii"
+      ],
+      "files": [
+        {
+          "path": "public/react/ascii-headway-strip.tsx",
           "type": "registry:component"
         }
       ],
@@ -1022,6 +1102,26 @@
       }
     },
     {
+      "name": "ascii-punch-card-feed",
+      "type": "registry:component",
+      "title": "Punch Card Feed",
+      "description": "A mechanical head punches a held card one row at a time before the guides feed it forward.",
+      "categories": [
+        "ascii"
+      ],
+      "files": [
+        {
+          "path": "public/react/ascii-punch-card-feed.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
       "name": "ascii-radial-dial",
       "type": "registry:component",
       "title": "ASCII Radial Dial",
@@ -1067,6 +1167,26 @@
             "license": "Cultural reference, no code"
           }
         ]
+      }
+    },
+    {
+      "name": "ascii-rangefinder-patch",
+      "type": "registry:component",
+      "title": "Rangefinder Patch",
+      "description": "Two halves of a glyph drawing slide into register inside a fixed optical finder.",
+      "categories": [
+        "ascii"
+      ],
+      "files": [
+        {
+          "path": "public/react/ascii-rangefinder-patch.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
       }
     },
     {
@@ -2639,6 +2759,26 @@
       }
     },
     {
+      "name": "copy-safe-backdrop",
+      "type": "registry:component",
+      "title": "Copy-Safe Backdrop",
+      "description": "A printed band travels in the margins around a clear area for a direct child marked with data-backdrop-copy.",
+      "categories": [
+        "effects"
+      ],
+      "files": [
+        {
+          "path": "public/react/copy-safe-backdrop.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
       "name": "cylinder-roll",
       "type": "registry:component",
       "title": "Cylinder Roll",
@@ -3615,6 +3755,26 @@
       }
     },
     {
+      "name": "bike-service-stand",
+      "type": "registry:component",
+      "title": "Bike Service Stand",
+      "description": "A bright spoke marker turns with the raised wheel of a bicycle held in a small workshop stand.",
+      "categories": [
+        "immersive"
+      ],
+      "files": [
+        {
+          "path": "public/react/bike-service-stand.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
       "name": "canal-lock",
       "type": "registry:component",
       "title": "Canal Lock",
@@ -3871,6 +4031,26 @@
       }
     },
     {
+      "name": "greenhouse-vent",
+      "type": "registry:component",
+      "title": "Greenhouse Vent",
+      "description": "A hinged vent rises over exposed seed trays and returns to rest on the roof of a small greenhouse.",
+      "categories": [
+        "immersive"
+      ],
+      "files": [
+        {
+          "path": "public/react/greenhouse-vent.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
       "name": "lake-union-float-homes",
       "type": "registry:component",
       "title": "Lake Union Float Homes",
@@ -3881,6 +4061,26 @@
       "files": [
         {
           "path": "public/react/lake-union-float-homes.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
+      "name": "lighthouse-cutaway",
+      "type": "registry:component",
+      "title": "Lighthouse Cutaway",
+      "description": "An open lantern room turns a narrow beam across a finite coast and the water below it.",
+      "categories": [
+        "immersive"
+      ],
+      "files": [
+        {
+          "path": "public/react/lighthouse-cutaway.tsx",
           "type": "registry:component"
         }
       ],
@@ -4186,6 +4386,26 @@
       }
     },
     {
+      "name": "pixel-salmon-ladder",
+      "type": "registry:component",
+      "title": "Salmon Ladder",
+      "description": "A salmon leaps through two open weir slots in a stepped channel and returns through a covered bypass.",
+      "categories": [
+        "immersive"
+      ],
+      "files": [
+        {
+          "path": "public/react/pixel-salmon-ladder.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
       "name": "pixel-snowline-traverse",
       "type": "registry:component",
       "title": "Snowline Traverse",
@@ -4286,6 +4506,26 @@
       }
     },
     {
+      "name": "rooftop-laundry",
+      "type": "registry:component",
+      "title": "Rooftop Laundry",
+      "description": "A passing gust lifts two pinned sheets above a small rooftop terrace.",
+      "categories": [
+        "immersive"
+      ],
+      "files": [
+        {
+          "path": "public/react/rooftop-laundry.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
       "name": "rotary-assembly",
       "type": "registry:component",
       "title": "Rotary Assembly",
@@ -4356,6 +4596,26 @@
       "files": [
         {
           "path": "public/react/shop-lane.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
+      "name": "snowplow-pass",
+      "type": "registry:component",
+      "title": "Snowplow Pass",
+      "description": "A small truck pushes a widening berm along a snowy service lane between two covered vehicle bays.",
+      "categories": [
+        "immersive"
+      ],
+      "files": [
+        {
+          "path": "public/react/snowplow-pass.tsx",
           "type": "registry:component"
         }
       ],
@@ -6326,6 +6586,26 @@
       }
     },
     {
+      "name": "bubble-wrap-compression",
+      "type": "registry:component",
+      "title": "Bubble Wrap Compression",
+      "description": "A moving load flattens molded cells in a swatch of bubble wrap, and the cavities recover as the pressure moves on.",
+      "categories": [
+        "shaders"
+      ],
+      "files": [
+        {
+          "path": "public/react/bubble-wrap-compression.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
       "name": "capillary-ink",
       "type": "registry:component",
       "title": "Capillary Ink",
@@ -6716,6 +6996,26 @@
       }
     },
     {
+      "name": "graphite-burnish",
+      "type": "registry:component",
+      "title": "Graphite Burnish",
+      "description": "Grazing light reveals the polished overlap of graphite strokes on a paper sample.",
+      "categories": [
+        "shaders"
+      ],
+      "files": [
+        {
+          "path": "public/react/graphite-burnish.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
       "name": "hammered-foil",
       "type": "registry:component",
       "title": "Hammered Foil",
@@ -6766,6 +7066,26 @@
       "files": [
         {
           "path": "public/react/knurled-drum.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
+      "name": "laminate-edge",
+      "type": "registry:component",
+      "title": "Laminate Edge",
+      "description": "Grazing light reveals the bonded layers and grain along the cut edge of a finite laminate sample.",
+      "categories": [
+        "shaders"
+      ],
+      "files": [
+        {
+          "path": "public/react/laminate-edge.tsx",
           "type": "registry:component"
         }
       ],
@@ -7164,6 +7484,26 @@
       }
     },
     {
+      "name": "screen-print-pull",
+      "type": "registry:component",
+      "title": "Screen Print Pull",
+      "description": "A squeegee deposits ink through a framed stencil and a fresh sheet feeds in after each pull.",
+      "categories": [
+        "shaders"
+      ],
+      "files": [
+        {
+          "path": "public/react/screen-print-pull.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
       "name": "shader-flow",
       "type": "registry:component",
       "title": "Shader Flow",
@@ -7392,6 +7732,46 @@
             "license": "Paper"
           }
         ]
+      }
+    },
+    {
+      "name": "wet-pavement",
+      "type": "registry:component",
+      "title": "Wet Pavement",
+      "description": "A passing light stretches across a patch of pavement and breaks at its dry islands.",
+      "categories": [
+        "shaders"
+      ],
+      "files": [
+        {
+          "path": "public/react/wet-pavement.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
+      "name": "window-condensation",
+      "type": "registry:component",
+      "title": "Window Condensation",
+      "description": "Water beads merge along one misted edge and leave fine tracks beside a clear area for text.",
+      "categories": [
+        "shaders"
+      ],
+      "files": [
+        {
+          "path": "public/react/window-condensation.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
       }
     },
     {
@@ -7639,6 +8019,26 @@
             "license": "W3C document"
           }
         ]
+      }
+    },
+    {
+      "name": "annotated-figure",
+      "type": "registry:component",
+      "title": "Annotated Figure",
+      "description": "Numbered pins on a fitted picture let readers select captions by keyboard or pointer.",
+      "categories": [
+        "ui"
+      ],
+      "files": [
+        {
+          "path": "public/react/annotated-figure.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
       }
     },
     {
@@ -7912,6 +8312,26 @@
       }
     },
     {
+      "name": "comparison-plate",
+      "type": "registry:component",
+      "title": "Comparison Plate",
+      "description": "A keyboard-operable reveal compares two aligned images, with original geometric studies for use without image files.",
+      "categories": [
+        "ui"
+      ],
+      "files": [
+        {
+          "path": "public/react/comparison-plate.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
       "name": "context-menu",
       "type": "registry:component",
       "title": "Context Menu",
@@ -8033,6 +8453,26 @@
       "files": [
         {
           "path": "public/react/empty-state.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
+      "name": "evidence-key",
+      "type": "registry:component",
+      "title": "Evidence Key",
+      "description": "An accessible legend labels line weights, patterns and symbols that remain distinct in monochrome.",
+      "categories": [
+        "ui"
+      ],
+      "files": [
+        {
+          "path": "public/react/evidence-key.tsx",
           "type": "registry:component"
         }
       ],
@@ -8547,6 +8987,26 @@
       }
     },
     {
+      "name": "specimen-label",
+      "type": "registry:component",
+      "title": "Specimen Label",
+      "description": "A small reusable label combines a title, source, note and optional identifier.",
+      "categories": [
+        "ui"
+      ],
+      "files": [
+        {
+          "path": "public/react/specimen-label.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
       "name": "spinner",
       "type": "registry:component",
       "title": "Spinner",
@@ -8557,6 +9017,26 @@
       "files": [
         {
           "path": "public/react/spinner.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "license": "MIT + Commons Clause",
+        "licenseUrl": "https://github.com/rishabbalak/picagram/blob/main/LICENSE.md",
+        "credits": []
+      }
+    },
+    {
+      "name": "swatch-selector",
+      "type": "registry:component",
+      "title": "Swatch Selector",
+      "description": "Labeled pattern swatches with a keyboard-operable choice and a live sample preview.",
+      "categories": [
+        "ui"
+      ],
+      "files": [
+        {
+          "path": "public/react/swatch-selector.tsx",
           "type": "registry:component"
         }
       ],

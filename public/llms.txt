@@ -10,6 +10,7 @@ Install any component with `npx shadcn@latest add https://picagram.dev/r/<slug>.
 - [Archive tree](https://picagram.dev/c/ascii-archive-tree.md): An expandable archival finding aid with character branch prefixes and editable collection metadata.
 - [ASCII Balance Mobile](https://picagram.dev/c/ascii-balance-mobile.md): An asymmetric suspended mobile carries shaded counterweights on connected rods, with vertical hangers and restrained coupled sways.
 - [ASCII Bellows](https://picagram.dev/c/ascii-bellows.md): A finite pleated bellows expands between two square end plates, with alternating measured face densities and straight corner ribs preserving its depth.
+- [Bench Caliper](https://picagram.dev/c/ascii-bench-caliper.md): A moving jaw crosses a fixed scale until it meets the specimen and its gap reading settles.
 - [ASCII Binary Tide](https://picagram.dev/c/ascii-binary-tide.md): Slow analytic waves gather binary glyphs into broad density bands, with an optional clear center for reading content.
 - [ASCII Braided Cords](https://picagram.dev/c/ascii-braided-cords.md): Three finite shaded glyph cords braid vertically, leaving clear depth gaps as their crossings travel downward.
 - [Bubble Level](https://picagram.dev/c/ascii-bubble-level.md): A spirit level bubble slides past fixed reference marks and settles after each simulated tilt.
@@ -22,6 +23,7 @@ Install any component with `npx shadcn@latest add https://picagram.dev/r/<slug>.
 - [Comparison Grid](https://picagram.dev/c/ascii-comparison-grid.md): An aligned character specimen matrix with selectable columns and readable material measurements.
 - [ASCII Diffraction Screen](https://picagram.dev/c/ascii-diffraction-screen.md): An analytic illustration of two narrow openings and gently breathing glyph fringes around a stable central band, using illustrative units.
 - [ASCII Elastic Membrane](https://picagram.dev/c/ascii-elastic-membrane.md): A finite rectangular glyph lattice carries smooth standing modes in an oblique view while its edges stay pinned.
+- [Escapement](https://picagram.dev/c/ascii-escapement.md): Two anchor pallets take turns holding a toothed clock wheel and releasing it to the next catch.
 - [ASCII Exhibition Map](https://picagram.dev/c/ascii-exhibition-map.md): A floor plan drawn in box-drawing glyphs from room rectangles and doors, with a route-ordered room list that selects and fills one room.
 - [ASCII Expanding Truss](https://picagram.dev/c/ascii-expanding-truss.md): A finite circular truss opens through continuous crossed bars, with fine rear links, shared end pins and sliding crossing pins in short slots.
 - [ASCII Folding Fan](https://picagram.dev/c/ascii-folding-fan.md): A finite pleated glyph fan opens gently around a fixed hinge, with alternating shaded faces and visible creases.
@@ -30,8 +32,10 @@ Install any component with `npx shadcn@latest add https://picagram.dev/r/<slug>.
 - [Garden Plan](https://picagram.dev/c/ascii-garden-plan.md): A fixed character planting bed with seasonal layouts, crop spacing records, and practical notes.
 - [ASCII Gear Train](https://picagram.dev/c/ascii-gear-train.md): Three finite spur gears share one tooth pitch and counterrotate at their tooth count ratios, with open spokes and fixed hub bearings.
 - [ASCII Glyph Carousel](https://picagram.dev/c/ascii-glyph-carousel.md): Upright word panels circle in perspective, with readable front text and dimmer rear panels hidden by nearer faces.
+- [Groundwater Section](https://picagram.dev/c/ascii-groundwater-section.md): A changing water level crosses fixed geological layers and appears at a bank or in a well.
 - [ASCII Gyroscope](https://picagram.dev/c/ascii-gyroscope.md): Three nested glyph wire rings precess around a fixed center, with dim rear arcs and one accent joint revealing their depth.
 - [ASCII Harmonic Stack](https://picagram.dev/c/ascii-harmonic-stack.md): Offset harmonic profiles drift through a measured glyph field, with overlapping silhouettes and one accented front contour.
+- [Headway Strip](https://picagram.dev/c/ascii-headway-strip.md): Two vehicles cross a fixed route and close their gap as the leader dwells at a station.
 - [ASCII Helix Ladder](https://picagram.dev/c/ascii-helix-ladder.md): Two continuous braille strands rotate around evenly spaced rungs, with a fine rear edge and a heavier near edge.
 - [ASCII Image](https://picagram.dev/c/ascii-image.md): An image drawn as a grid of glyphs, each chosen by the ink it actually puts down in the font in use.
 - [Isometric room](https://picagram.dev/c/ascii-isometric-room.md): A fixed-cell character room elevation with a compact mobile plan, object selection and inventory facts.
@@ -55,8 +59,10 @@ Install any component with `npx shadcn@latest add https://picagram.dev/r/<slug>.
 - [ASCII Press Wire](https://picagram.dev/c/ascii-press-wire.md): A local wire edition with a character teletype masthead, lead dispatch, timestamped reports and transparent corrections.
 - [Process map](https://picagram.dev/c/ascii-process-map.md): A decision flow drawn in box-drawing characters, with native choices that trace the selected route.
 - [Proofreader's Margin](https://picagram.dev/c/ascii-proofreaders-margin.md): Carets lead to proofreading corrections in the margins of a fixed printed specimen.
+- [Punch Card Feed](https://picagram.dev/c/ascii-punch-card-feed.md): A mechanical head punches a held card one row at a time before the guides feed it forward.
 - [ASCII Radial Dial](https://picagram.dev/c/ascii-radial-dial.md): Broken concentric glyph rings turn at unequal slow rates around a clear opening, with staggered gaps and one accent arc.
 - [ASCII Rain](https://picagram.dev/c/ascii-rain.md): Columns of glyphs fall at their own speed, each with a bright head and a trail that fades down the measured ramp.
+- [Rangefinder Patch](https://picagram.dev/c/ascii-rangefinder-patch.md): Two halves of a glyph drawing slide into register inside a fixed optical finder.
 - [Release room](https://picagram.dev/c/ascii-release-room.md): A software release page with a character branch graph, version selection and compatibility notes.
 - [ASCII Reveal](https://picagram.dev/c/ascii-reveal.md): Text that resolves from scrambled glyphs into its final characters, left to right.
 - [ASCII Rolling Cube](https://picagram.dev/c/ascii-rolling-cube.md): One solid cube turns through shaded glyph faces with crisp braille edges above a short baseline and an offset contact marker.
@@ -110,6 +116,7 @@ Install any component with `npx shadcn@latest add https://picagram.dev/r/<slug>.
 - [Block Glitch Image](https://picagram.dev/c/block-glitch-image.md): A photograph that sits still, then briefly shows rectangular blocks copied in from the wrong place.
 - [Channel Shift Image](https://picagram.dev/c/channel-shift-image.md): An image split into a dark layer and a light layer, each posterized flat and slid apart along one axis.
 - [Contour Wipe Image](https://picagram.dev/c/contour-wipe-image.md): A progress-controlled monochrome image reveal traverses ordered luminance bands, with a single accent contour tracing the active threshold.
+- [Copy-Safe Backdrop](https://picagram.dev/c/copy-safe-backdrop.md): A printed band travels in the margins around a clear area for a direct child marked with data-backdrop-copy.
 - [Cylinder Roll](https://picagram.dev/c/cylinder-roll.md): Printed stripes turn through a cylindrical projection along the page margin.
 - [Duotone Image](https://picagram.dev/c/duotone-image.md): An image posterized into flat tone bands, each drawn at a stepped opacity in the host's ink color.
 - [Echo Arcs](https://picagram.dev/c/echo-arcs.md): Off centre arc segments expand and decay gradually around a protected reading area.
@@ -179,6 +186,7 @@ Install any component with `npx shadcn@latest add https://picagram.dev/r/<slug>.
 - [Braided Cable](https://picagram.dev/c/braided-cable.md): A finite S shaped cable carries cylindrical braid bundles through visible over and under crossings, with recessed seams and one restrained moving light.
 - [Bristle Nap](https://picagram.dev/c/bristle-nap.md): A moving brush pass turns the fibers of a short pile swatch and leaves a track that slowly relaxes.
 - [Brushed Alloy](https://picagram.dev/c/brushed-alloy.md): Fine directional grooves on a shallow alloy plate catch two broad moving light bands, with ordered tone and a palette-based CSS fallback.
+- [Bubble Wrap Compression](https://picagram.dev/c/bubble-wrap-compression.md): A moving load flattens molded cells in a swatch of bubble wrap, and the cavities recover as the pressure moves on.
 - [Capillary Ink](https://picagram.dev/c/capillary-ink.md): Pigment wicks into directional paper fibers from a fixed edge and leaves an open field for type.
 - [Caustic Field](https://picagram.dev/c/caustic-field.md): The net of bright filaments light draws on a pool floor, refracted through a slow wave surface and dithered on the GPU.
 - [Chainmail Weave](https://picagram.dev/c/chainmail-weave.md): A staggered field of curved metallic rings alternates front and rear crossings beneath a single slow moving light.
@@ -197,9 +205,11 @@ Install any component with `npx shadcn@latest add https://picagram.dev/r/<slug>.
 - [Frost Front](https://picagram.dev/c/frost-front.md): Angular frost stems branch from a cold window edge and leave the center of the pane clear.
 - [Frosted Block](https://picagram.dev/c/frosted-block.md): A finite bevelled glass slab refracts crisp lines through a lightly grained face under slowly moving directional light.
 - [Glass Ripple Lens](https://picagram.dev/c/glass-ripple-lens.md): One offset circular lens refracts a crisp ruled field, with shallow internal ripples, a directional rim highlight, and a quiet outer ground.
+- [Graphite Burnish](https://picagram.dev/c/graphite-burnish.md): Grazing light reveals the polished overlap of graphite strokes on a paper sample.
 - [Hammered Foil](https://picagram.dev/c/hammered-foil.md): Irregular rounded hammer depressions catch a broad directional reflection across a shallow metallic sheet.
 - [Honeycomb Core](https://picagram.dev/c/honeycomb-core.md): A finite stepped slab exposes thick open hexagonal cells, front web rims and shaded interior walls beneath one slow directional light.
 - [Knurled Drum](https://picagram.dev/c/knurled-drum.md): A finite cylindrical drum turns raised diamond facets under one grazing light, bounded by plain machined rings and a visible end face.
+- [Laminate Edge](https://picagram.dev/c/laminate-edge.md): Grazing light reveals the bonded layers and grain along the cut edge of a finite laminate sample.
 - [Lenticular Ridges](https://picagram.dev/c/lenticular-ridges.md): Shallow parallel ridges refract an analytic line field while a slow grazing light reveals their curved faces, with a visible CSS fallback.
 - [Liquid Metal](https://picagram.dev/c/liquid-metal.md): Slow blobs merge and part like drops of mercury, each surface mirroring a two band horizon through summed fields and reflection mapping.
 - [Mesh Gradient](https://picagram.dev/c/mesh-gradient.md): A slow mesh of accent and ink fields, folded together by noise and dithered between a few tone steps on the GPU.
@@ -216,6 +226,7 @@ Install any component with `npx shadcn@latest add https://picagram.dev/r/<slug>.
 - [Sand Ripples](https://picagram.dev/c/sand-ripples.md): A finite low dune patch carries asymmetric windward rises, short sheltered faces and fine sand grain under one slow grazing light.
 - [Satin Ribbon](https://picagram.dev/c/satin-ribbon.md): One finite broad satin ribbon makes a loose S fold and a partial twist, carrying directional fiber sheen between its visible cut edges.
 - [Scan Beam](https://picagram.dev/c/scan-beam.md): A radar plan position display whose accent beam sweeps hairline rings and spokes, lighting seeded echoes that decay in dithered steps.
+- [Screen Print Pull](https://picagram.dev/c/screen-print-pull.md): A squeegee deposits ink through a framed stencil and a fresh sheet feeds in after each pull.
 - [Shader Flow](https://picagram.dev/c/shader-flow.md): Hairline contour bands drift through the ground like a slow current, folded by domain-warped noise on the GPU.
 - [Shadow Lattice](https://picagram.dev/c/shadow-lattice.md): A slowly moving grazing light casts coherent, dithered shadows through shallow crossed ribs, with a palette-based CSS fallback.
 - [Smocked Cloth](https://picagram.dev/c/smocked-cloth.md): Fabric folds gather and relax around fixed stitches inside a narrow sewn hem.
@@ -226,6 +237,8 @@ Install any component with `npx shadcn@latest add https://picagram.dev/r/<slug>.
 - [Tunnel Grid](https://picagram.dev/c/tunnel-grid.md): A slow flight down a tunnel drawn as a hairline grid, mapped by angle and inverse distance into a receding texture.
 - [Twill Weave](https://picagram.dev/c/twill-weave.md): A finite fabric swatch interlaces wide flat bundles in a two over two under twill, with a structural diagonal, fine frayed ends and directional sheen.
 - [Voronoi Drift](https://picagram.dev/c/voronoi-drift.md): A plane divided into territories around slowly drifting sites, each cell a flat dithered accent tone behind a fg hairline.
+- [Wet Pavement](https://picagram.dev/c/wet-pavement.md): A passing light stretches across a patch of pavement and breaks at its dry islands.
+- [Window Condensation](https://picagram.dev/c/window-condensation.md): Water beads merge along one misted edge and leave fine tracks beside a clear area for text.
 - [Worn Enamel](https://picagram.dev/c/worn-enamel.md): Grazing light crosses an enamel plate and picks out the exposed metal along its chipped rim.
 
 ## Motion
@@ -265,6 +278,7 @@ Install any component with `npx shadcn@latest add https://picagram.dev/r/<slug>.
 
 - [Accordion](https://picagram.dev/c/accordion.md): A keyboard navigable set of labeled panels that can open one at a time or independently.
 - [Alert](https://picagram.dev/c/alert.md): A live status callout with a tag, title, and message in four restrained tones.
+- [Annotated Figure](https://picagram.dev/c/annotated-figure.md): Numbered pins on a fitted picture let readers select captions by keyboard or pointer.
 - [Avatar](https://picagram.dev/c/avatar.md): A square hairline avatar that shows a photo when available and centered mono initials while it loads or fails.
 - [Badge](https://picagram.dev/c/badge.md): A compact status label with a solid, outline, or bracket frame.
 - [Breadcrumb](https://picagram.dev/c/breadcrumb.md): A hierarchy trail with native links, a distinct current page, and middle items that expand on demand.
@@ -275,11 +289,13 @@ Install any component with `npx shadcn@latest add https://picagram.dev/r/<slug>.
 - [Collapsible](https://picagram.dev/c/collapsible.md): A native disclosure trigger that instantly shows or hides one block of page content.
 - [Combobox](https://picagram.dev/c/combobox.md): An editable field filters a listbox while preserving typed text during suggestion navigation.
 - [Command Palette](https://picagram.dev/c/command-palette.md): A modal command palette that filters a flat command list and supports keyboard and pointer selection.
+- [Comparison Plate](https://picagram.dev/c/comparison-plate.md): A keyboard-operable reveal compares two aligned images, with original geometric studies for use without image files.
 - [Context Menu](https://picagram.dev/c/context-menu.md): A framed content region with an accessible action menu at the pointer or keyboard anchor.
 - [Crop Window](https://picagram.dev/c/crop-window.md): Four pointer and keyboard edges constrain a normalized crop over child content, with optional pixel aspect ratio and coordinate events.
 - [Dialog](https://picagram.dev/c/dialog.md): A modal dialog on the native dialog element, with focus containment, Escape, and the top layer handled by the browser.
 - [Drawer](https://picagram.dev/c/drawer.md): A native modal panel pinned to the left, right, or bottom edge of the viewport.
 - [Empty State](https://picagram.dev/c/empty-state.md): A measured empty state with a box drawn mark, supporting copy, and one quiet action.
+- [Evidence Key](https://picagram.dev/c/evidence-key.md): An accessible legend labels line weights, patterns and symbols that remain distinct in monochrome.
 - [Field](https://picagram.dev/c/field.md): A label, description, and validation message around a page-owned form control.
 - [Input](https://picagram.dev/c/input.md): A native text field with controlled and uncontrolled values, accessible labeling, and keyboard event reporting.
 - [Input OTP](https://picagram.dev/c/input-otp.md): A one-time code field with roving focus, paste distribution, and controlled or uncontrolled state.
@@ -299,7 +315,9 @@ Install any component with `npx shadcn@latest add https://picagram.dev/r/<slug>.
 - [Separator](https://picagram.dev/c/separator.md): A quiet horizontal or vertical hairline with an optional label on the horizontal rule.
 - [Skeleton](https://picagram.dev/c/skeleton.md): Ghost blocks breathe between two quiet shade glyphs while content is loading.
 - [Slider](https://picagram.dev/c/slider.md): A labelled slider with stepped keyboard and pointer input in horizontal and vertical orientations.
+- [Specimen Label](https://picagram.dev/c/specimen-label.md): A small reusable label combines a title, source, note and optional identifier.
 - [Spinner](https://picagram.dev/c/spinner.md): An inline braille cell run that travels clockwise while work of unknown duration is under way.
+- [Swatch Selector](https://picagram.dev/c/swatch-selector.md): Labeled pattern swatches with a keyboard-operable choice and a live sample preview.
 - [Table](https://picagram.dev/c/table.md): A semantic data table with tabular figures, quiet row rules, and optional three-state sorting.
 - [Tabs](https://picagram.dev/c/tabs.md): A tabbed view for switching between panels, with the active tab following keyboard focus.
 - [Textarea](https://picagram.dev/c/textarea.md): A labelled text field that grows with its content and reports every input.
@@ -375,6 +393,7 @@ Install any component with `npx shadcn@latest add https://picagram.dev/r/<slug>.
 - [Apron Taxi](https://picagram.dev/c/apron-taxi.md): A chunky airplane follows a broad taxi loop past an open hangar and runway holding strip.
 - [Arcade Courtyard](https://picagram.dev/c/arcade-courtyard.md): Open stepped arcades surround a broad court where two calm streams spill from a raised fountain bowl into a lower basin.
 - [Archive aisle](https://picagram.dev/c/archive-aisle.md): A one-point archive aisle on canvas whose camera walks to each collection's bay, with numbered markers, a register and a readable detail.
+- [Bike Service Stand](https://picagram.dev/c/bike-service-stand.md): A bright spoke marker turns with the raised wheel of a bicycle held in a small workshop stand.
 - [Canal Lock](https://picagram.dev/c/canal-lock.md): A compact canal boat rises and falls with the chamber water between two closed pairs of heavy lock gates.
 - [Canal Row](https://picagram.dev/c/canal-row.md): A rigid footbridge lifts between masonry landings above an open canal, unequal townhouse rows and a still waiting boat.
 - [City Grid](https://picagram.dev/c/city-grid.md): A seeded city of blocks on a street grid, seen from above at a fixed tilt and panning slowly past.
@@ -387,7 +406,9 @@ Install any component with `npx shadcn@latest add https://picagram.dev/r/<slug>.
 - [Gas Works Kite Hill](https://picagram.dev/c/gas-works-kite-hill.md): A diamond kite leans into the wind over a cutaway Seattle park with preserved gasworks and a low lake shore.
 - [Geodesic Shell](https://picagram.dev/c/geodesic-shell.md): A subdivided icosahedral dome maps supplied panel records to selectable facets, with camera controls and accessible panel buttons.
 - [Globe](https://picagram.dev/c/globe.md): A dotted globe that turns slowly on a tilted axis, with named places marked on its surface.
+- [Greenhouse Vent](https://picagram.dev/c/greenhouse-vent.md): A hinged vent rises over exposed seed trays and returns to rest on the roof of a small greenhouse.
 - [Lake Union Float Homes](https://picagram.dev/c/lake-union-float-homes.md): Low floating homes share timber walks, deck gardens and a hinged shore gangway above a broad open inlet.
+- [Lighthouse Cutaway](https://picagram.dev/c/lighthouse-cutaway.md): An open lantern room turns a narrow beam across a finite coast and the water below it.
 - [Memory palace](https://picagram.dev/c/memory-palace.md): A museum room plan with spatial selection, object stories and a linear visiting register.
 - [Night Bakery](https://picagram.dev/c/night-bakery.md): An oven door opens onto a lit chamber and loaves roll out along a rail onto a low workbench.
 - [Orbit View](https://picagram.dev/c/orbit-view.md): The Earth's limb seen from a spacecraft, with dotted land below the horizon and a stepped dithered atmosphere.
@@ -402,15 +423,18 @@ Install any component with `npx shadcn@latest add https://picagram.dev/r/<slug>.
 - [Heron Blind](https://picagram.dev/c/pixel-heron-blind.md): A heron steps through a shallow cutaway wetland and plants its toes in a small ripple.
 - [Kelp Canyon](https://picagram.dev/c/pixel-kelp-canyon.md): A passing current bends broad kelp blades above fixed roots on cutaway stone shelves.
 - [Lily Pond](https://picagram.dev/c/pixel-lily-pond.md): A large fish circles broad lily pads and a low cupped lotus in a shallow pond cut into a grassy tile.
+- [Salmon Ladder](https://picagram.dev/c/pixel-salmon-ladder.md): A salmon leaps through two open weir slots in a stepped channel and returns through a covered bypass.
 - [Snowline Traverse](https://picagram.dev/c/pixel-snowline-traverse.md): A skier cuts wide turns across an exposed snowfield with narrow tracks following the slope.
 - [Terraced Garden](https://picagram.dev/c/pixel-terraced-garden.md): Broad crop clumps alternate with bare soil and connected irrigation rills across three deep hillside terraces.
 - [Tidal Shelf](https://picagram.dev/c/pixel-tidal-shelf.md): One connected tide enters coastal cuts, fills exposed pool margins and drains beneath a dry rock ridge.
 - [Wind Grove](https://picagram.dev/c/pixel-wind-grove.md): Uneven foliage clusters sway on attached branches above exposed roots, a hollow stump and a finite island.
 - [Ridge Cableway](https://picagram.dev/c/ridge-cableway.md): An upright glazed cabin travels on an attached hanger between two hillside terminals along a continuous haul cable.
+- [Rooftop Laundry](https://picagram.dev/c/rooftop-laundry.md): A passing gust lifts two pinned sheets above a small rooftop terrace.
 - [Rotary Assembly](https://picagram.dev/c/rotary-assembly.md): Four fixed workpieces index around a broad rotary table, pausing beneath a supported assembly press.
 - [Seattle Market Garden](https://picagram.dev/c/seattle-market-garden.md): Open produce stalls and broad cultivated beds share an urban parcel beneath one slowly rolling cloth awning.
 - [Seattle Rain Terrace](https://picagram.dev/c/seattle-rain-terrace.md): Narrow hillside houses, exposed retaining terraces and a public stair shelter beneath sparse pixel rain.
 - [Shop Lane](https://picagram.dev/c/shop-lane.md): A broad timber screen slides into a visible wall pocket, revealing a counter beside a winding lane of deep roofed shops.
+- [Snowplow Pass](https://picagram.dev/c/snowplow-pass.md): A small truck pushes a widening berm along a snowy service lane between two covered vehicle bays.
 - [Strata Stack](https://picagram.dev/c/strata-stack.md): Supplied geological thicknesses form an exploded stack with adjustable gaps, three views, and accessible layer selection.
 - [Terrace Waterworks](https://picagram.dev/c/terrace-waterworks.md): A submerged radial rake turns beneath a fixed bridge in a round settling tank linked to a pump house and outlet basin.
 - [Terrain Field](https://picagram.dev/c/terrain-field.md): A landscape of profile lines that drift toward the viewer, each ridge hiding the rows behind it.

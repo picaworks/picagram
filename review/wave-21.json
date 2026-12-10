@@ -1,0 +1,122 @@
+{
+  "ascii-rangefinder-patch": {
+    "decision": "keep",
+    "note": "The fixed finder and zero tick make the split motion legible. Clip edges, the shifted upper shape and the offset tick still read at phone width in all three subject presets.",
+    "at": "2026-12-10T06:53:41.311Z"
+  },
+  "rooftop-laundry": {
+    "decision": "keep",
+    "note": "The attached sheets stay distinct from both poles and the roofline. The narrow yard and parallel line layouts remain readable on both grounds, including at phone width.",
+    "at": "2026-12-10T06:57:09.625Z"
+  },
+  "pixel-salmon-ladder": {
+    "decision": "keep",
+    "note": "Visible spill notches join the stepped pools while the fish stays separate in accent. The reviewed motion shows the two leaps and the screened return.",
+    "at": "2026-12-10T06:59:50.600Z"
+  },
+  "window-condensation": {
+    "decision": "keep",
+    "note": "Merged beads, directional trails and edge mist stay readable with useful blank copy space. The narrow side variants keep clearly sized droplets.",
+    "at": "2026-12-10T06:59:50.600Z"
+  },
+  "screen-print-pull": {
+    "decision": "keep",
+    "note": "The attached contact edge separates printed from clear material. Three clean stencil silhouettes work on ink and paper, including on a phone.",
+    "at": "2026-12-10T06:59:50.601Z"
+  },
+  "annotated-figure": {
+    "decision": "keep",
+    "note": "The fitted drainage sketch has visible numbered pins on both grounds. The full caption stays in the preset review frames and native keyboard, controlled state and real raster checks pass.",
+    "at": "2026-12-10T06:59:50.601Z"
+  },
+  "ascii-punch-card-feed": {
+    "decision": "keep",
+    "note": "The held head and step fed card remain visually separate. Actual holes read clearly on paper and ink, with visibly different punched subjects and guide widths.",
+    "at": "2026-12-10T07:00:28.821Z"
+  },
+  "greenhouse-vent": {
+    "decision": "keep",
+    "note": "The hinged panel and its attached actuator read against the open framing and seed trays, with a visually distinct gable and joined twin bay.",
+    "at": "2026-12-10T07:01:05.559Z"
+  },
+  "wet-pavement": {
+    "decision": "keep",
+    "note": "Aggregate and curb stay fixed while a directional reflection remains attached to the wet patch. The curb, crosswalk and shoulder marks make the layouts distinct on both grounds.",
+    "at": "2026-12-10T07:01:05.559Z"
+  },
+  "graphite-burnish": {
+    "decision": "keep",
+    "note": "Sparse graphite strokes retain scratch direction and readable overlapping pressure. The narrow margin and crossed layouts give distinct open and dense areas.",
+    "at": "2026-12-10T07:03:05.357Z"
+  },
+  "ascii-escapement": {
+    "decision": "keep",
+    "note": "The fixed housing and the widening tooth silhouette identify the mechanism. The two moving pallet strokes and tall pendulum still read as separate structures on phone.",
+    "at": "2026-12-10T07:03:05.358Z"
+  },
+  "lighthouse-cutaway": {
+    "decision": "keep",
+    "note": "The review frame now shows the beam sweeping sideways from the lantern. Its footprint stays on the finite sea, and the breakwater and offshore layouts remain distinct.",
+    "at": "2026-12-10T07:04:38.514Z"
+  },
+  "ascii-groundwater-section": {
+    "decision": "keep",
+    "note": "Fixed strata and three different section silhouettes make the moving boundary legible. The confined layout shows changing head in a standpipe rather than moving its whole saturated layer.",
+    "at": "2026-12-10T07:04:38.515Z"
+  },
+  "laminate-edge": {
+    "decision": "keep",
+    "note": "Three clearly different silhouettes reveal the same construction. The animated highlight tracks the exposed bands while their edges stay readable on narrow previews.",
+    "at": "2026-12-10T07:06:31.108Z"
+  },
+  "ascii-bench-caliper": {
+    "decision": "keep",
+    "note": "A fixed scale makes the moving jaw easy to follow. Three distinct objects change where it stops, and the readout follows the gap.",
+    "at": "2026-12-10T07:07:00.964Z"
+  },
+  "snowplow-pass": {
+    "decision": "keep",
+    "note": "The cleared strip follows the blade to the far shelter. The truck disappears behind the buildings, and its cab and blade remain identifiable at phone size.",
+    "at": "2026-12-10T07:07:34.838Z"
+  },
+  "ascii-headway-strip": {
+    "decision": "keep",
+    "note": "Both vehicles and their gap read against a quiet route. The bent and rising presets change the tracks and the layout of the dwell marks.",
+    "at": "2026-12-10T07:07:34.839Z"
+  },
+  "bubble-wrap-compression": {
+    "decision": "keep",
+    "note": "Rounded cavities flatten into creased cells and recover in sequence. The compact preset now leaves a visible seal between the edge bubbles and the lip.",
+    "at": "2026-12-10T07:09:03.430Z"
+  },
+  "comparison-plate": {
+    "decision": "keep",
+    "note": "The two studies remain aligned in the side and top reveals. The paired preset makes both complete views visible. The native slider stays keyboard-operable in both formats.",
+    "at": "2026-12-10T07:09:40.237Z"
+  },
+  "copy-safe-backdrop": {
+    "decision": "keep",
+    "note": "The halftone band leaves a clean margin around each copy placement. Narrow layouts widen that clear area, and wrapped content remains accessible.",
+    "at": "2026-12-10T07:10:28.086Z"
+  },
+  "specimen-label": {
+    "decision": "keep",
+    "note": "The museum, credit, and lab layouts move the same editable content into different reading orders. Small type remains crisp and the note wraps cleanly on a narrow stage.",
+    "at": "2026-12-10T07:10:28.086Z"
+  },
+  "bike-service-stand": {
+    "decision": "keep",
+    "note": "The revised phone layout keeps both rims and the frame triangle visible. The rear-axle brace, workstand and wall mount provide three distinct support silhouettes.",
+    "at": "2026-12-10T07:12:52.875Z"
+  },
+  "swatch-selector": {
+    "decision": "keep",
+    "note": "Printed texture, line finish and material presets combine legible marks with named values. Focus and change events match between the native shapes, including controlled selection.",
+    "at": "2026-12-10T07:12:52.876Z"
+  },
+  "evidence-key": {
+    "decision": "keep",
+    "note": "Solid and dashed lines, fills, points and crosses remain distinct without color. The drawing rail wraps on phones, and the data key holds its two columns.",
+    "at": "2026-12-10T07:12:52.876Z"
+  }
+}

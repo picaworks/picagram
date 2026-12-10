@@ -18,6 +18,10 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Bench Caliper (`ascii-bench-caliper`)
+
+Original to Picagram.
+
 ## ASCII Binary Tide (`ascii-binary-tide`)
 
 Original to Picagram.
@@ -70,6 +74,10 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Escapement (`ascii-escapement`)
+
+Original to Picagram.
+
 ## ASCII Exhibition Map (`ascii-exhibition-map`)
 
 Original to Picagram.
@@ -106,11 +114,19 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Groundwater Section (`ascii-groundwater-section`)
+
+Original to Picagram.
+
 ## ASCII Gyroscope (`ascii-gyroscope`)
 
 Original to Picagram.
 
 ## ASCII Harmonic Stack (`ascii-harmonic-stack`)
+
+Original to Picagram.
+
+## Headway Strip (`ascii-headway-strip`)
 
 Original to Picagram.
 
@@ -208,6 +224,10 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Punch Card Feed (`ascii-punch-card-feed`)
+
+Original to Picagram.
+
 ## ASCII Radial Dial (`ascii-radial-dial`)
 
 Original to Picagram.
@@ -215,6 +235,10 @@ Original to Picagram.
 ## ASCII Rain (`ascii-rain`)
 
 - Technique from [Matrix digital rain](https://en.wikipedia.org/wiki/Matrix_digital_rain) by Simon Whiteley, title design for The Matrix (1999) (Cultural reference, no code).
+
+## Rangefinder Patch (`ascii-rangefinder-patch`)
+
+Original to Picagram.
 
 ## Release room (`ascii-release-room`)
 
@@ -479,6 +503,10 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Copy-Safe Backdrop (`copy-safe-backdrop`)
+
+Original to Picagram.
+
 ## Cylinder Roll (`cylinder-roll`)
 
 Original to Picagram.
@@ -655,6 +683,10 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Bike Service Stand (`bike-service-stand`)
+
+Original to Picagram.
+
 ## Canal Lock (`canal-lock`)
 
 Original to Picagram.
@@ -703,7 +735,15 @@ Original to Picagram.
 
 - Technique from [Evenly distributing points on a sphere](https://extremelearning.com.au/how-to-evenly-distribute-points-on-a-sphere-more-effectively-than-the-canonical-fibonacci-lattice/) by Martin Roberts (Article).
 
+## Greenhouse Vent (`greenhouse-vent`)
+
+Original to Picagram.
+
 ## Lake Union Float Homes (`lake-union-float-homes`)
+
+Original to Picagram.
+
+## Lighthouse Cutaway (`lighthouse-cutaway`)
 
 Original to Picagram.
 
@@ -764,6 +804,10 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Salmon Ladder (`pixel-salmon-ladder`)
+
+Original to Picagram.
+
 ## Snowline Traverse (`pixel-snowline-traverse`)
 
 Original to Picagram.
@@ -784,6 +828,10 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Rooftop Laundry (`rooftop-laundry`)
+
+Original to Picagram.
+
 ## Rotary Assembly (`rotary-assembly`)
 
 Original to Picagram.
@@ -797,6 +845,10 @@ Original to Picagram.
 Original to Picagram.
 
 ## Shop Lane (`shop-lane`)
+
+Original to Picagram.
+
+## Snowplow Pass (`snowplow-pass`)
 
 Original to Picagram.
 
@@ -1212,6 +1264,10 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Bubble Wrap Compression (`bubble-wrap-compression`)
+
+Original to Picagram.
+
 ## Capillary Ink (`capillary-ink`)
 
 Original to Picagram.
@@ -1286,6 +1342,10 @@ Original to Picagram.
 
 Original to Picagram.
 
+## Graphite Burnish (`graphite-burnish`)
+
+Original to Picagram.
+
 ## Hammered Foil (`hammered-foil`)
 
 Original to Picagram.
@@ -1295,6 +1355,10 @@ Original to Picagram.
 Original to Picagram.
 
 ## Knurled Drum (`knurled-drum`)
+
+Original to Picagram.
+
+## Laminate Edge (`laminate-edge`)
 
 Original to Picagram.
 
@@ -1366,6 +1430,10 @@ Original to Picagram.
 
 - Technique from [IEEE Standard for Radar Definitions](https://doi.org/10.1109/IEEESTD.2024.10815038) by IEEE Std 686-2024 (IEEE standard).
 
+## Screen Print Pull (`screen-print-pull`)
+
+Original to Picagram.
+
 ## Shader Flow (`shader-flow`)
 
 - Technique from [Domain warping](https://iquilezles.org/articles/warp/) by Inigo Quilez (Article).
@@ -1407,6 +1475,14 @@ Original to Picagram.
 
 - Technique from [A cellular texture basis function](https://doi.org/10.1145/237170.237267) by Steven Worley (Paper).
 
+## Wet Pavement (`wet-pavement`)
+
+Original to Picagram.
+
+## Window Condensation (`window-condensation`)
+
+Original to Picagram.
+
 ## Worn Enamel (`worn-enamel`)
 
 Original to Picagram.
@@ -1447,6 +1523,10 @@ Original to Picagram.
 ## Alert (`alert`)
 
 - Technique from [Alert pattern](https://www.w3.org/WAI/ARIA/apg/patterns/alert/) by W3C WAI-ARIA Authoring Practices Guide (W3C document).
+
+## Annotated Figure (`annotated-figure`)
+
+Original to Picagram.
 
 ## Avatar (`avatar`)
 
@@ -1490,6 +1570,10 @@ Original to Picagram.
 - Technique from [Combobox pattern](https://www.w3.org/WAI/ARIA/apg/patterns/combobox/) by W3C WAI-ARIA Authoring Practices Guide (W3C document).
 - Technique from [Dialog (modal) pattern](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/) by W3C WAI-ARIA Authoring Practices Guide (W3C document).
 
+## Comparison Plate (`comparison-plate`)
+
+Original to Picagram.
+
 ## Context Menu (`context-menu`)
 
 - Technique from [Menu and menubar pattern](https://www.w3.org/WAI/ARIA/apg/patterns/menubar/) by W3C WAI-ARIA Authoring Practices Guide (W3C document).
@@ -1508,6 +1592,10 @@ Original to Picagram.
 - Technique from [Dialog (modal) pattern](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/) by W3C WAI-ARIA Authoring Practices Guide (W3C document).
 
 ## Empty State (`empty-state`)
+
+Original to Picagram.
+
+## Evidence Key (`evidence-key`)
 
 Original to Picagram.
 
@@ -1591,7 +1679,15 @@ Original to Picagram.
 
 - Technique from [Slider pattern](https://www.w3.org/WAI/ARIA/apg/patterns/slider/) by W3C WAI-ARIA Authoring Practices Guide (W3C document).
 
+## Specimen Label (`specimen-label`)
+
+Original to Picagram.
+
 ## Spinner (`spinner`)
+
+Original to Picagram.
+
+## Swatch Selector (`swatch-selector`)
 
 Original to Picagram.
 

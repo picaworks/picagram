@@ -116,6 +116,8 @@ export interface Meta {
   archived?: boolean;
   /** Named starting points. Applying a preset keeps supplied image data and accessible labels. */
   presets?: readonly Preset[];
+  /** Extra content props the inspector preserves unless the chosen preset sets them explicitly. */
+  preserveOnPreset?: readonly string[];
   animated: boolean;
   /** Decorative components are aria-hidden, unless they wrap content. Others label themselves from a prop. */
   decorative: boolean;
